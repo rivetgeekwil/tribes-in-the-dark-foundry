@@ -1,0 +1,34 @@
+{
+  "_id": "JFVK0CA6mRazGmpD",
+  "name": "Sybarite",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/magdalites.png",
+  "system": {
+    "type": "special",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p>You can <b>increase or decrease the result level</b> (not the effect level) when you indulge in your diversion. Anybody who indulges with you gains the benefit as well. If you indulged your diversion and rolled a 4-5, you could increase the result to 6 or reduce it to a 1-3 (perhaps to avoid overindulgence). Allies that join you don't need to have the same diversion as you, so long as it can be indulged alongside yours.</p><p><em>Who do you prefer to indulge with?</em></p>",
+    "variants": {
+      "downtime": "<p>You do not become obsessed with your diversion unless you have <b>8 or more Stress</b>. Anyone who indulges with you also shares the same benefit.</p><p><em>Who do you prefer to indulge with?</em></p>"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 3500,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!JFVK0CA6mRazGmpD"
+}

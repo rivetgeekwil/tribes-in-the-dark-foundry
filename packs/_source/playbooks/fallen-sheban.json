@@ -1,0 +1,212 @@
+{
+  "_id": "xWXifJ6w6NlH6kxy",
+  "name": "Fallen Sheban",
+  "type": "playbook",
+  "img": "systems/titd/ui/playbooks/fallen-sheban.png",
+  "system": {
+    "tribe": "sheban",
+    "actions": {
+      "study": 2,
+      "survey": 1
+    },
+    "eminences": [
+      "truth",
+      "wisdom"
+    ],
+    "backgrounds": [
+      {
+        "name": "Advocate",
+        "bonuses": "Consort +1, Survey +1, Influence +1",
+        "ability": "Coordinator",
+        "description": "Investigators, researchers, and representatives, Advocates gather facts, prepare cases, and act as prosecution or defense during trials."
+      },
+      {
+        "name": "Judge",
+        "bonuses": "Influence +2, Survey +1",
+        "ability": "Prescience",
+        "description": "Judges make rulings on matters of law and hand out punishments, acting as jury and executioner."
+      },
+      {
+        "name": "Lorekeeper",
+        "bonuses": "Finesse +1, Study +1, Survey +1",
+        "ability": "Lorekeeper",
+        "description": "Scholars, historians, and explorers, Lorekeepers actively seek new knowledge to add to their archives of law and history."
+      },
+      {
+        "name": "Stiltwalker",
+        "bonuses": "Craft +1, Finesse +1, Hunt +1",
+        "ability": "Trailblazer",
+        "description": "Gatherers, fishers, and crafters, the Stiltwalkers make their homes among the flooded ruins known as the Stone Shores."
+      }
+    ],
+    "abilities": [
+      {
+        "id": "wtEo9NTWJhci0KLu",
+        "uuid": "Compendium.titd.abilities.Item.wtEo9NTWJhci0KLu",
+        "name": "Coordinator",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "bNH0poRCefATucr5",
+        "uuid": "Compendium.titd.abilities.Item.bNH0poRCefATucr5",
+        "name": "Investigator",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "sIvDJqyNC4WA8Drn",
+        "uuid": "Compendium.titd.abilities.Item.sIvDJqyNC4WA8Drn",
+        "name": "Lorekeeper",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "kCMOO5zGa5g0ATBW",
+        "uuid": "Compendium.titd.abilities.Item.kCMOO5zGa5g0ATBW",
+        "name": "Mastermind",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "hlTwL9r89fxm8adl",
+        "uuid": "Compendium.titd.abilities.Item.hlTwL9r89fxm8adl",
+        "name": "Midnight Oil",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "UME3tQpQwoyhlYG2",
+        "uuid": "Compendium.titd.abilities.Item.UME3tQpQwoyhlYG2",
+        "name": "Prescience",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "g2xwV3HIDiwG1kDU",
+        "uuid": "Compendium.titd.abilities.Item.g2xwV3HIDiwG1kDU",
+        "name": "Trailblazer",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "zMSBhUmqCIbCR6lJ",
+        "uuid": "Compendium.titd.abilities.Item.zMSBhUmqCIbCR6lJ",
+        "name": "Synthesis",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      }
+    ],
+    "inventory": [
+      {
+        "id": "1l9iXBmaygijVxhH",
+        "uuid": "Compendium.titd.gear.Item.1l9iXBmaygijVxhH",
+        "name": "Books & Journals",
+        "type": "gear",
+        "title": "gear",
+        "docType": "Item"
+      },
+      {
+        "id": "TQtI25kGwuoEyQ4M",
+        "uuid": "Compendium.titd.gear.Item.TQtI25kGwuoEyQ4M",
+        "name": "Fine Robes",
+        "type": "gear",
+        "title": "gear",
+        "docType": "Item"
+      },
+      {
+        "id": "0q1KeKxqhmpOiT1H",
+        "uuid": "Compendium.titd.gear.Item.0q1KeKxqhmpOiT1H",
+        "name": "Lantern Staff",
+        "type": "gear",
+        "title": "gear",
+        "docType": "Item"
+      },
+      {
+        "id": "zff9RCM010wvlvPB",
+        "uuid": "Compendium.titd.gear.Item.zff9RCM010wvlvPB",
+        "name": "Light Exploration Gear",
+        "type": "gear",
+        "title": "gear",
+        "docType": "Item"
+      },
+      {
+        "id": "XjX4cShlOFhtjO1L",
+        "uuid": "Compendium.titd.gear.Item.XjX4cShlOFhtjO1L",
+        "name": "Worn Book",
+        "type": "gear",
+        "title": "gear",
+        "docType": "Item"
+      }
+    ],
+    "contacts": [
+      {
+        "id": "5lxAxnpuEPN9oHgY",
+        "uuid": "Compendium.titd.npcs.Actor.5lxAxnpuEPN9oHgY",
+        "name": "Emulaan the Poet",
+        "type": "npc",
+        "title": "npc",
+        "docType": "Actor"
+      },
+      {
+        "id": "6BFaKCVRNrmBx0AE",
+        "uuid": "Compendium.titd.npcs.Actor.6BFaKCVRNrmBx0AE",
+        "name": "Micah Ben'on",
+        "type": "npc",
+        "title": "npc",
+        "docType": "Actor"
+      },
+      {
+        "id": "FImg8Wrtcgg1KnkV",
+        "uuid": "Compendium.titd.npcs.Actor.FImg8Wrtcgg1KnkV",
+        "name": "Mordecai",
+        "type": "npc",
+        "title": "npc",
+        "docType": "Actor"
+      },
+      {
+        "id": "LxK5FJHl0FokEb6e",
+        "uuid": "Compendium.titd.npcs.Actor.LxK5FJHl0FokEb6e",
+        "name": "Raleigh",
+        "type": "npc",
+        "title": "npc",
+        "docType": "Actor"
+      },
+      {
+        "id": "VGDgvCQe55VY6WNh",
+        "uuid": "Compendium.titd.npcs.Actor.VGDgvCQe55VY6WNh",
+        "name": "Ulysses Ventoux",
+        "type": "npc",
+        "title": "npc",
+        "docType": "Actor"
+      }
+    ],
+    "summary": "A jurist, investigator, and lore keeper",
+    "exp": "You addressed a challenge with investigation or knowledge.",
+    "description": "<p>The Tribe of Tera Sheba the Wise sees itself as the guardian of the laws and traditions of the Seven Tribes. They are respected for their ability to ferret out the truth but scorned for their inability to compromise. Terashebans hold Eminence over Truth and Wisdom.</p><p>Banishment as a practice originated with the Terashebans. Terashebans are expected to abide by even the most obscure or byzantine laws, regardless of position or status. To Tera Sheba, breaking any law is a grave sin, regardless of good intentions or how minor the law is. Those who deliberately defy Tera Sheba's will suffer the harshest punishments, but even those who question her or fail due to carelessness or ignorance may be subject to Banishment.</p><p><em>What is your relationship with Truth? Is it something you consider to be objective, or is it relative to the one speaking it?</em></p><p><strong>XP trigger:</strong> When you play a Fallen Terasheban, you earn XP when you address a challenge with investigation or knowledge. Ask questions, observe what is going on around you, and make your move once you have enough information.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 600,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!xWXifJ6w6NlH6kxy"
+}

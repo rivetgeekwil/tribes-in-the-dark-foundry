@@ -1,0 +1,107 @@
+<form class="{{cssClass}} {{item.type}}" autocomplete="off">
+  <header class="items-header">
+    <img class="item-img" src="{{item.img}}" data-edit="img" title="{{item.name}}" />
+    <div class="header-fields">
+      <h1 class="item-name"><input name="name" type="text" value="{{item.name}}" placeholder="{{localize 'TITD.Item.Name'}}" /></h1>
+      <input class="summary all-width" name="system.summary" type="text" value="{{system.summary}}" placeholder="{{localize 'TITD.Playbook.Summary'}}" />
+      <div class="brief-info">
+        <div class="prop">
+          <label class="prop-label" for="system.tribe">{{localize "TITD.Tribes.Tribe"}}:</label>
+          <select class="clear-select" name="system.tribe">
+            {{selectOptions config.tribes selected=system.tribe localize=true}}
+          </select>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <nav class="sheet-tabs tabs flexrow" data-group="primary">
+    <a class="item" data-tab="general">{{localize 'TITD.Playbook.Tabs.General'}}</a>
+    <a class="item" data-tab="links">{{localize 'TITD.Playbook.Tabs.Links'}}</a>
+  </nav>
+
+  <section class="sheet-body">
+    <div class="tab general" data-group="primary" data-tab="general">
+      <h3>{{localize 'TITD.Playbook.StartingActions'}}</h3>
+      <div class="attribute-block grid-3col">
+        {{#each config.attributeLinks as |attribute key|}}
+          <div class="attribute {{key}}">
+            <h3 class="attribute-name" data-tooltip="{{getLocalize "TITD.Attributes.Description." key}}">{{getLocalize "TITD.Attributes." key}}</h3>
+            {{#each attribute as |action|}}
+              <div class="action {{action}}">
+                <div class="value-step-block" data-value="{{getValue @root.system.actions action}}" data-key="system.actions.{{action}}">
+                  {{#numLoop 3}}<span class="value-step value-dot" data-index="{{this}}"></span>{{/numLoop}}
+                </div>
+                <label class="action-label" data-tooltip="{{getLocalize "TITD.Actions.Description." action}}">{{getLocalize "TITD.Actions." action}}</label>
+              </div>
+            {{/each}}
+          </div>
+        {{/each}}
+      </div>
+
+      <div class="eminence-choices">
+        <h3>{{localize 'TITD.Playbook.Eminences'}}:</h3>
+        <div class="grid-4col">
+          {{#each tribalEminenceOptions as |opt|}}
+            <label class="checkbox-label"><input type="checkbox" class="eminence-toggle" data-key="{{opt.key}}" {{#if opt.checked}}checked{{/if}} /> {{localize opt.label}}</label>
+          {{/each}}
+        </div>
+      </div>
+
+      <div class="exp-clues">
+        <h3>{{localize 'TITD.Playbook.Exp.Clue'}}:</h3>
+        <input class="all-width" name="system.exp" type="text" value="{{system.exp}}" placeholder="{{localize 'TITD.Playbook.Exp.Placeholder'}}" />
+      </div>
+
+      <div class="backgrounds">
+        <h3>{{localize 'TITD.Playbook.Backgrounds'}} <a class="background-add" title="{{localize 'TITD.Playbook.AddBackground'}}"><i class="fas fa-plus"></i></a></h3>
+        <table class="backgrounds-table">
+          <thead>
+            <tr>
+              <th>{{localize 'TITD.Playbook.BackgroundName'}}</th>
+              <th>{{localize 'TITD.Playbook.BackgroundBonuses'}}</th>
+              <th>{{localize 'TITD.Playbook.BackgroundAbility'}}</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody>
+            {{#each system.backgrounds as |bg|}}
+              <tr>
+                <td><input type="text" name="system.backgrounds.{{@index}}.name" value="{{bg.name}}" /></td>
+                <td><input type="text" name="system.backgrounds.{{@index}}.bonuses" value="{{bg.bonuses}}" /></td>
+                <td><input type="text" name="system.backgrounds.{{@index}}.ability" value="{{bg.ability}}" /></td>
+                <td><a class="background-delete" data-index="{{@index}}" title="{{localize 'TITD.Item.Delete'}}"><i class="fas fa-trash"></i></a></td>
+              </tr>
+              <tr class="bg-description">
+                <td colspan="4"><input type="text" name="system.backgrounds.{{@index}}.description" value="{{bg.description}}" placeholder="{{localize 'TITD.Description'}}" /></td>
+              </tr>
+            {{/each}}
+          </tbody>
+        </table>
+      </div>
+
+      {{> "systems/titd/templates/item/parts/description.hbs"}}
+    </div>
+
+    <div class="tab links" data-group="primary" data-tab="links">
+      <div class="abilities-block linked-items" data-array="abilities">
+        <h3>{{localize 'TITD.Ability.Plural'}}</h3>
+        <div class="link-block">
+          {{#each system.abilities}}{{> "systems/titd/templates/item/parts/linked-item.hbs"}}{{/each}}
+        </div>
+      </div>
+      <div class="inventory-block linked-items" data-array="inventory">
+        <h3>{{localize 'TITD.Item.Plural'}}</h3>
+        <div class="link-block">
+          {{#each system.inventory}}{{> "systems/titd/templates/item/parts/linked-item.hbs"}}{{/each}}
+        </div>
+      </div>
+      <div class="contacts-block linked-items" data-array="contacts">
+        <h3>{{localize 'TITD.Contact.AlliesRivals'}}</h3>
+        <div class="link-block">
+          {{#each system.contacts}}{{> "systems/titd/templates/item/parts/linked-item.hbs"}}{{/each}}
+        </div>
+      </div>
+    </div>
+  </section>
+</form>

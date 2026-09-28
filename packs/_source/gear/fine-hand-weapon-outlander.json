@@ -1,0 +1,35 @@
+{
+  "_id": "rwSXkKFnHGZx9In2",
+  "name": "Fine Hand Weapon (Outlander)",
+  "type": "gear",
+  "img": "systems/titd/ui/gear/weapon.svg",
+  "system": {
+    "type": "playbook",
+    "category": "weapon",
+    "fine": true,
+    "loadout": 1,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "equipped": false,
+    "broken": false,
+    "description": "<p>A well-made blade or axe head of Sanjon Keeper steel—a rarity outside the Boarhead Confederacy. <em>How did it end up in your hands—payment, plunder, or something you're not proud of?</em></p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 7900,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!rwSXkKFnHGZx9In2"
+}

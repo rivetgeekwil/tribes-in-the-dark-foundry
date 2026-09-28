@@ -1,0 +1,52 @@
+{
+  "_id": "Q7Hq9HXpJ3ffGGCv",
+  "_key": "!actors!Q7Hq9HXpJ3ffGGCv",
+  "name": "Kallisti the Fair",
+  "type": "npc",
+  "img": "systems/titd/ui/actors/character.svg",
+  "system": {
+    "summary": "A former Evan and a close friend and sometimes lover of Ardatli's, Kallisti was among the Liberator's first followers and helped form a very active Cell called the Eternal Flame. A powerful Dreamer, she tends to overcommit to the visions she receives.",
+    "highlights": "Diplomatic, practical, loyal",
+    "category": "fallen",
+    "tribe": "",
+    "outlook": "lilith",
+    "faction": "",
+    "affiliation": "",
+    "factions": [
+      {
+        "id": "2IH5ABN7PJDGchd7",
+        "uuid": "Compendium.titd.factions.Actor.2IH5ABN7PJDGchd7",
+        "name": "Children of Lilith"
+      }
+    ],
+    "pcs": [],
+    "cells": [],
+    "cellContact": false,
+    "description": ""
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Kallisti the Fair",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/actors/character-token.svg"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 9500,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "_id": "uY6RyFgx4zBTmrSW",
+  "name": "I'm Rubber",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/agnites.png",
+  "system": {
+    "type": "special",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p>You may expend your <b>special armor</b> to resist a social consequence, or push yourself when deflecting blame onto someone else.</p><p><em>How do you always seem to avoid blame? Is it charm, quick thinking, or just knowing the right person to point at?</em></p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 300,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!uY6RyFgx4zBTmrSW"
+}

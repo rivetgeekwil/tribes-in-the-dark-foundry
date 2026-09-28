@@ -1,0 +1,34 @@
+{
+  "_id": "aIFiLzifX4ReSJ9Z",
+  "name": "Trickster's Heart",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/dahlians.png",
+  "system": {
+    "type": "special",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p>You get <b>+1d</b> to rolls when acting while disguised or misdirecting someone. You gain initiative from surprise if you reveal your deception. Remember that you have a fine disguise kit, which increases the effect of your actions to deceive or mislead.</p><p><em>Do you enjoy the thrill of deception, or is it just a means to an end? What's the most elaborate trick you've ever pulled?</em></p>",
+    "variants": {
+      "challenge": "<p>Add <b>+1d to challenge rolls</b> when acting while disguised or misdirecting someone. You gain initiative from surprise if you reveal your deception.</p><p><em>Do you enjoy the thrill of deception, or is it just a means to an end? What's the most elaborate trick you've ever pulled?</em></p>"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 1400,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!aIFiLzifX4ReSJ9Z"
+}

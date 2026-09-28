@@ -1,0 +1,29 @@
+{
+  "_id": "oAZlsBF3J3ua9Ki3",
+  "name": "Lightbringer PCs get one free push per session (Lightbringers)",
+  "type": "boon",
+  "img": "systems/titd/ui/items/boon.svg",
+  "system": {
+    "faction": "Lightbringers",
+    "level": 4,
+    "active": false,
+    "description": "<p>All Lightbringer PCs get one free push per session when using an Outlook Eminence, and can change an Eminence to Conviction or Unity.</p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 411,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!oAZlsBF3J3ua9Ki3"
+}

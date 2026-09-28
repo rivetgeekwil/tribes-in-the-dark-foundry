@@ -1,0 +1,35 @@
+{
+  "_id": "FSP4mkN0CV07TBFa",
+  "name": "Large Weapon",
+  "type": "gear",
+  "img": "systems/titd/ui/gear/weapon.svg",
+  "system": {
+    "type": "basic",
+    "category": "weapon",
+    "fine": false,
+    "loadout": 2,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "equipped": false,
+    "broken": false,
+    "description": "<p>A boar spear, pike, poleaxe, two-handed axe, maul, lance, or similar large weapon.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 1500,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!FSP4mkN0CV07TBFa"
+}

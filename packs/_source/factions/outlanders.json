@@ -1,0 +1,163 @@
+{
+  "_id": "RFtlQaQg8p9NXumP",
+  "_key": "!actors!RFtlQaQg8p9NXumP",
+  "name": "Outlanders",
+  "type": "faction",
+  "img": "systems/titd/ui/factions/ink/outlanders.png",
+  "system": {
+    "tier": {
+      "value": 2,
+      "max": 6
+    },
+    "hold": "strong",
+    "type": "outlanders",
+    "summary": "The non-Tribal peoples of the lands around Vimary",
+    "status": 0,
+    "favor": {
+      "value": 0,
+      "max": 9
+    },
+    "isOutlook": false,
+    "countsForCellTier": true,
+    "tracks": [],
+    "requires": "",
+    "advancement": {
+      "tier1": 0,
+      "tier2": 0,
+      "tier3": 0,
+      "tier4": 0
+    },
+    "territory": {
+      "value": "",
+      "show": false
+    },
+    "assets": {
+      "value": "",
+      "show": false
+    },
+    "quirks": {
+      "value": "",
+      "show": false
+    },
+    "members": [
+      {
+        "id": "tgYF6nO7GuHxSotD",
+        "uuid": "Compendium.titd.npcs.Actor.tgYF6nO7GuHxSotD",
+        "name": "Gab",
+        "show": false
+      },
+      {
+        "id": "8jgt1zumty7SffGX",
+        "uuid": "Compendium.titd.npcs.Actor.8jgt1zumty7SffGX",
+        "name": "Lourie",
+        "show": false
+      },
+      {
+        "id": "JoyaxQhT2oQRfrio",
+        "uuid": "Compendium.titd.npcs.Actor.JoyaxQhT2oQRfrio",
+        "name": "Luther Boarhead",
+        "show": false
+      },
+      {
+        "id": "0GimewnpDqcapman",
+        "uuid": "Compendium.titd.npcs.Actor.0GimewnpDqcapman",
+        "name": "Chief Lum",
+        "show": false
+      },
+      {
+        "id": "PlFVrXdZsWfEz1Ai",
+        "uuid": "Compendium.titd.npcs.Actor.PlFVrXdZsWfEz1Ai",
+        "name": "Korr Ashwake",
+        "show": false
+      }
+    ],
+    "relatedFactions": [],
+    "goals": [],
+    "situation": "",
+    "description": "<p>The Outlanders are the human peoples living beyond the Tribal lands, with their own tribes, confederacies, languages (Gaelish and Fanzay pidgins), and rituals. Some trade with the Fallen; others raid Tribal communities or war among themselves.</p>"
+  },
+  "items": [
+    {
+      "_id": "JWGPGWRLgK1UlFDC",
+      "name": "Barter equal to Cell tier +1",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Outlanders",
+        "level": 1,
+        "active": false,
+        "description": "",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!RFtlQaQg8p9NXumP.JWGPGWRLgK1UlFDC"
+    },
+    {
+      "_id": "YtdCG3gv0z1ww1CW",
+      "name": "+1 resource from quests in the Outlands",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Outlanders",
+        "level": 1,
+        "active": false,
+        "description": "",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 200,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!RFtlQaQg8p9NXumP.YtdCG3gv0z1ww1CW"
+    }
+  ],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Outlanders",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/factions/outlanders.png"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 1600,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

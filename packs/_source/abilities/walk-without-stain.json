@@ -1,0 +1,34 @@
+{
+  "_id": "LbmWsYCLLpDlS1o3",
+  "name": "Walk Without Stain",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/marians.png",
+  "system": {
+    "type": "special",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p>Corruption finds no purchase on you. Take <b>+1d to resist</b> consequences from spiritual or supernatural corruption—Z'bri Atmosphere, the dread of haunted places, the lingering corruption of Hl'kar, the slow erosion of guilt and bloodshed. When you lead a group action to endure or pass through such places, your Cell shares this resistance.</p><p><em>What did Mary teach you about staying clean in a stained world?</em></p>",
+    "variants": {
+      "challenge": "<p>Corruption finds no purchase on you. Take <b>+1d to push to reduce</b> consequences from spiritual or supernatural corruption—Z'bri Atmosphere, the dread of haunted places, the lingering corruption of Hl'kar, the slow erosion of guilt and bloodshed. When you lead a group action to endure or pass through such places, your Cell shares this resistance.</p><p><em>What did Mary teach you about staying clean in a stained world?</em></p>"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 7000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!LbmWsYCLLpDlS1o3"
+}

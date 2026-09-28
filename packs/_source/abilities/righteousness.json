@@ -1,0 +1,32 @@
+{
+  "_id": "zIqd4tvO5pIHQm9N",
+  "name": "Righteousness",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/joanites.png",
+  "system": {
+    "type": "aspect",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p><b>Joanite Aspect.</b> Righteousness emerged during the Liberation, when the Joanites first learned that purity of cause can turn aside corruption as surely as armor turns aside a blade. Righteousness has been known to manifest spontaneously in battle with the Z'bri or in those who devote themselves to wiping out the Z'bri. This Aspect is also known among the Joshuans, Jackers, and Children of Lilith.</p><p>Righteousness costs <b>4 stress</b> to activate and lasts a scene.</p><p>On a successful Synthesis roll, you gain <b>potency on any rolls involving the Z'bri</b> and <b>+1d to resistance rolls</b> against the consequences of Z'bri Sundering or Atmosphere. While Righteousness is in effect, you cannot use Synthesis, and any active Synthesis effects on you end immediately.</p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 9100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!zIqd4tvO5pIHQm9N"
+}

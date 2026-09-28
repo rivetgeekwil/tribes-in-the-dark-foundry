@@ -1,0 +1,34 @@
+{
+  "_id": "ME8WK4ndGKWBc8ag",
+  "name": "Robust",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/evans.png",
+  "system": {
+    "type": "special",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p>You recover from harm faster. Mark an <b>extra tick</b> when taking a recovery downtime action, even if you don't have access to a healer or infirmary.</p><p><em>What keeps you going when others would break? Is it sheer endurance, experience, or something deeper?</em></p>",
+    "variants": {
+      "harm": "<p>Gain a <b>second space to record level 3 Harm</b>. Spend <b>1 less Stress</b> to Power Through.</p><p><em>What keeps you going when others would break? Is it sheer endurance, experience, or something deeper?</em></p>"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 1900,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!ME8WK4ndGKWBc8ag"
+}

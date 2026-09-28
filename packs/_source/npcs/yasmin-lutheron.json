@@ -1,0 +1,52 @@
+{
+  "_id": "pnzAz7xdtPucngyB",
+  "_key": "!actors!pnzAz7xdtPucngyB",
+  "name": "Yasmin Luther'on",
+  "type": "npc",
+  "img": "systems/titd/ui/actors/character.svg",
+  "system": {
+    "summary": "After decades of service, Yasmin was passed over in her bid to become a Templar in favor of Shera Uhan'on. Yasmin has been appointed Commander of the Watch, and is channeling her bitterness into growing it. She is responsible for fostering the Watch's brutal methods.",
+    "highlights": "Bitter, stern, powerful",
+    "category": "tribal",
+    "tribe": "joanite",
+    "outlook": "",
+    "faction": "",
+    "affiliation": "",
+    "factions": [
+      {
+        "id": "GIfeRpdW9eJcv7fB",
+        "uuid": "Compendium.titd.factions.Actor.GIfeRpdW9eJcv7fB",
+        "name": "Joanites"
+      }
+    ],
+    "pcs": [],
+    "cells": [],
+    "cellContact": false,
+    "description": ""
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Yasmin Luther'on",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/actors/character-token.svg"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 4800,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

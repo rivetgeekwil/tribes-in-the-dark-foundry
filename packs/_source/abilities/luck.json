@@ -1,0 +1,32 @@
+{
+  "_id": "JXFtix0hFzhHXyFO",
+  "name": "Luck",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/agnites.png",
+  "system": {
+    "type": "aspect",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p><b>Agnite Aspect.</b> You can give yourself, or another, some of the Totem spirit Hare's luck. The effects are subtle and easily attributed to circumstance: a misstep that doesn't become a fall or a blade that turns at the last moment. Luck is tied to the cycles of the Moon, so it can only be bestowed on an individual once each lunar month.</p><p>Luck costs <b>4 stress</b> to activate and lasts a scene.</p><p>On a successful Synthesis roll, the recipient gains <b>+1d on any desperate roll</b> they make and can <b>re-roll a single failed action</b>.</p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 8000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!JXFtix0hFzhHXyFO"
+}

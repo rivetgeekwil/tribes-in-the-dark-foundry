@@ -1,0 +1,34 @@
+{
+  "_id": "N7gLvaSck3coDrZR",
+  "name": "Show Off",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/agnites.png",
+  "system": {
+    "type": "special",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p>Get <b>+1d when you roll a desperate action</b>. If you resist any consequences that result from that action, the resistance roll is <b>-1d</b>. You wouldn't be a show off if the failure didn't have as much risk as reward.</p>",
+    "variants": {
+      "challenge": "<p>Add <b>+1d to a challenge roll</b> when you face a desperate challenge. If you push yourself to resist any consequences of that action, the push costs <b>1 less Stress</b>.</p>"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 700,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!N7gLvaSck3coDrZR"
+}

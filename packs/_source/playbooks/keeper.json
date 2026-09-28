@@ -1,0 +1,313 @@
+{
+  "_id": "h651EU44Pb1JF9fH",
+  "name": "Keeper",
+  "type": "playbook",
+  "img": "systems/titd/ui/playbooks/keeper.png",
+  "system": {
+    "tribe": "keeper",
+    "actions": {
+      "study": 1,
+      "craft": 2
+    },
+    "eminences": [],
+    "backgrounds": [
+      {
+        "name": "Derelict",
+        "bonuses": "Finesse +1, Hunt +1, Survey +1",
+        "ability": "Rigger",
+        "description": "Living in scattered enclaves within the Duskfall Forest and Rust Wastes, Derelicts survive by salvaging the remnants of the World Before and raiding Tribal and Outlander settlements from smoke-spewing machines. Fiercely independent, they thrive on adaptability and living on the move."
+      },
+      {
+        "name": "Lock Keeper",
+        "bonuses": "Survey +1, Hunt +1, Craft +1",
+        "ability": "Scavenger's Eye",
+        "description": "A dozen locks on the Great River are each ruled by a Keeper family that demands payment in technology for their use, accumulating an enormous store of artifacts. Lock Keepers have a reputation for being insular, paranoid, and condescending toward non-Keepers."
+      },
+      {
+        "name": "Olympus Keeper",
+        "bonuses": "Survey +1, Study +1, Craft +1",
+        "ability": "Legacy of the Fall",
+        "description": "Dreamers and engineers from the fortified stadium of Olympus in the Rust Wastes, striving to halt the Rust Plague and restore humanity's past. Olympus is the closest Keeper enclave to Hom."
+      },
+      {
+        "name": "Sanjon Keeper",
+        "bonuses": "Craft +1, Study +1, Survey +1",
+        "ability": "Junker's Ingenuity",
+        "description": "Renowned sailors and traders from Fonland, at the mouth of the Great River, who blend relic technology with seafaring tradition. Their culture prizes hospitality, yet they guard their deepest secrets fiercely."
+      }
+    ],
+    "abilities": [
+      {
+        "id": "avpuvm2hGbFYhR1J",
+        "uuid": "Compendium.titd.abilities.Item.avpuvm2hGbFYhR1J",
+        "name": "Awakened Dreamer",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "IJepaZLa7lHLBMyR",
+        "uuid": "Compendium.titd.abilities.Item.IJepaZLa7lHLBMyR",
+        "name": "Junker's Ingenuity",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "CRqIjGvSFSgj4yOb",
+        "uuid": "Compendium.titd.abilities.Item.CRqIjGvSFSgj4yOb",
+        "name": "Legacy of the Fall",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "sqxXOYXwF3bFvekr",
+        "uuid": "Compendium.titd.abilities.Item.sqxXOYXwF3bFvekr",
+        "name": "Resourceful",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "iG85xrl8YViLjyCO",
+        "uuid": "Compendium.titd.abilities.Item.iG85xrl8YViLjyCO",
+        "name": "Rigger",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "QlJ5PDJLfB9rgSTB",
+        "uuid": "Compendium.titd.abilities.Item.QlJ5PDJLfB9rgSTB",
+        "name": "Scavenger's Eye",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "xCon02998FpHJGhn",
+        "uuid": "Compendium.titd.abilities.Item.xCon02998FpHJGhn",
+        "name": "Scrounger's Resilience",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "jrqbTCYiHADATon4",
+        "uuid": "Compendium.titd.abilities.Item.jrqbTCYiHADATon4",
+        "name": "Technosmithing",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      }
+    ],
+    "inventory": [
+      {
+        "id": "tGjcY59mV4TLPUTf",
+        "uuid": "Compendium.titd.gear.Item.tGjcY59mV4TLPUTf",
+        "name": "Electroprod",
+        "type": "gear",
+        "title": "gear",
+        "docType": "Item"
+      },
+      {
+        "id": "xoLoQCIBlTeLVBgr",
+        "uuid": "Compendium.titd.gear.Item.xoLoQCIBlTeLVBgr",
+        "name": "Explosives",
+        "type": "gear",
+        "title": "gear",
+        "docType": "Item"
+      },
+      {
+        "id": "7F6VqgrVinR24Pbq",
+        "uuid": "Compendium.titd.gear.Item.7F6VqgrVinR24Pbq",
+        "name": "Pocket Box",
+        "type": "gear",
+        "title": "gear",
+        "docType": "Item"
+      },
+      {
+        "id": "BeoBhGCIiM1dQoco",
+        "uuid": "Compendium.titd.gear.Item.BeoBhGCIiM1dQoco",
+        "name": "Remote Drone",
+        "type": "gear",
+        "title": "gear",
+        "docType": "Item"
+      },
+      {
+        "id": "gKEJDpEsaCcSKoBJ",
+        "uuid": "Compendium.titd.gear.Item.gKEJDpEsaCcSKoBJ",
+        "name": "Fine Semi-Automatic Firearm",
+        "type": "gear",
+        "title": "gear",
+        "docType": "Item"
+      },
+      {
+        "id": "QbrBwMEmem5erT5r",
+        "uuid": "Compendium.titd.gear.Item.QbrBwMEmem5erT5r",
+        "name": "Camping Gear",
+        "type": "gear",
+        "title": "gear",
+        "docType": "Item"
+      },
+      {
+        "id": "qqmVjC95fHTlZR0Q",
+        "uuid": "Compendium.titd.gear.Item.qqmVjC95fHTlZR0Q",
+        "name": "Compass & Maps (Keeper)",
+        "type": "gear",
+        "title": "gear",
+        "docType": "Item"
+      },
+      {
+        "id": "sHYD3lGDu7UzOt9E",
+        "uuid": "Compendium.titd.gear.Item.sHYD3lGDu7UzOt9E",
+        "name": "Documents (Keeper)",
+        "type": "gear",
+        "title": "gear",
+        "docType": "Item"
+      },
+      {
+        "id": "BTZFkL5yDDh7daRD",
+        "uuid": "Compendium.titd.gear.Item.BTZFkL5yDDh7daRD",
+        "name": "Rations (Keeper)",
+        "type": "gear",
+        "title": "gear",
+        "docType": "Item"
+      },
+      {
+        "id": "dS9VOgebxbmZiXlW",
+        "uuid": "Compendium.titd.gear.Item.dS9VOgebxbmZiXlW",
+        "name": "Survival Gear (Keeper)",
+        "type": "gear",
+        "title": "gear",
+        "docType": "Item"
+      },
+      {
+        "id": "9ZBG0qC0R9Jlw2pC",
+        "uuid": "Compendium.titd.gear.Item.9ZBG0qC0R9Jlw2pC",
+        "name": "Diagnostic Kit",
+        "type": "gear",
+        "title": "gear",
+        "docType": "Item"
+      },
+      {
+        "id": "nIWOsG81xuxYOxWi",
+        "uuid": "Compendium.titd.gear.Item.nIWOsG81xuxYOxWi",
+        "name": "Exploration Tools (Keeper)",
+        "type": "gear",
+        "title": "gear",
+        "docType": "Item"
+      },
+      {
+        "id": "QS2GFRG1F7AIwHD7",
+        "uuid": "Compendium.titd.gear.Item.QS2GFRG1F7AIwHD7",
+        "name": "Forager's Kit",
+        "type": "gear",
+        "title": "gear",
+        "docType": "Item"
+      },
+      {
+        "id": "DNih032WyxAQVcCe",
+        "uuid": "Compendium.titd.gear.Item.DNih032WyxAQVcCe",
+        "name": "Restoration Kit",
+        "type": "gear",
+        "title": "gear",
+        "docType": "Item"
+      },
+      {
+        "id": "2qEQvb7YOEPoX4KD",
+        "uuid": "Compendium.titd.gear.Item.2qEQvb7YOEPoX4KD",
+        "name": "Security Tools",
+        "type": "gear",
+        "title": "gear",
+        "docType": "Item"
+      },
+      {
+        "id": "2RQgMAM2oDzSt2tQ",
+        "uuid": "Compendium.titd.gear.Item.2RQgMAM2oDzSt2tQ",
+        "name": "Salvager's Rig",
+        "type": "gear",
+        "title": "gear",
+        "docType": "Item"
+      },
+      {
+        "id": "rzjkLNmu4E48UaDs",
+        "uuid": "Compendium.titd.gear.Item.rzjkLNmu4E48UaDs",
+        "name": "Tech Tools",
+        "type": "gear",
+        "title": "gear",
+        "docType": "Item"
+      },
+      {
+        "id": "cI1NOM7mgHFgkTm9",
+        "uuid": "Compendium.titd.gear.Item.cI1NOM7mgHFgkTm9",
+        "name": "Gun",
+        "type": "gear",
+        "title": "gear",
+        "docType": "Item"
+      }
+    ],
+    "contacts": [
+      {
+        "id": "Qbu6gCwiZDRumJ7R",
+        "uuid": "Compendium.titd.npcs.Actor.Qbu6gCwiZDRumJ7R",
+        "name": "Edison Leichardt",
+        "type": "npc",
+        "title": "npc",
+        "docType": "Actor"
+      },
+      {
+        "id": "qgsNbmL1Ngzqu3BA",
+        "uuid": "Compendium.titd.npcs.Actor.qgsNbmL1Ngzqu3BA",
+        "name": "Felix Iago",
+        "type": "npc",
+        "title": "npc",
+        "docType": "Actor"
+      },
+      {
+        "id": "sgBLjOWAUE64G2z0",
+        "uuid": "Compendium.titd.npcs.Actor.sgBLjOWAUE64G2z0",
+        "name": "Jethro the Junker",
+        "type": "npc",
+        "title": "npc",
+        "docType": "Actor"
+      },
+      {
+        "id": "D8szc9BP9hYOhAFS",
+        "uuid": "Compendium.titd.npcs.Actor.D8szc9BP9hYOhAFS",
+        "name": "Khronos",
+        "type": "npc",
+        "title": "npc",
+        "docType": "Actor"
+      },
+      {
+        "id": "5c7bfsom0sTAk1dG",
+        "uuid": "Compendium.titd.npcs.Actor.5c7bfsom0sTAk1dG",
+        "name": "Parys",
+        "type": "npc",
+        "title": "npc",
+        "docType": "Actor"
+      }
+    ],
+    "summary": "A scholar and salvager of the World Before",
+    "exp": "You discovered, preserved, or exploited knowledge, relics, or secrets of the World Before, or used them to solve a problem in a way no one else could.",
+    "description": "<p>While the Seven Tribes depend on their Fatimas for spiritual guidance and protection, the Keepers are scions of the World Before. Driven by the imperative to rediscover and preserve human knowledge in the hope of someday rebuilding, Keepers safeguard and decipher relics, lore, and technology of the World Before. Yet Keepers also preserve some of the worst of humanity's past—including bigotry, intolerance, and xenophobia—and some realize they must break with the past before a better future can be built.</p><p>Some Fallen value your knowledge and willingness to ally with them. This acceptance creates complex loyalties, and you must balance your mission of preserving and restoring humanity's past with the realities of the Fallen's survival.</p><p><em>What compelled you to leave your community? Do you carry a secret burden—a dangerous truth or a powerful artifact—that weighs on your conscience? Among the Fallen, how carefully do you guard your knowledge, and what does it take for you to trust others with secrets they might misuse or misunderstand?</em></p><p><strong>Actions:</strong> When Keepers <b>Craft</b>, they tinker with, repair, repurpose, activate, or disable relics or technology from the World Before; intuit something's purpose, function, and danger; and improvise technical solutions under pressure. When Keepers <b>Dream</b>, they access ancestral memories and residual \"echoes\" in the River of Dream: reading the imprints left by past events, gaining insight into a place or thing's history, and connecting patterns between past events and the present. Keepers retain these uses of Dream even after they have been Awakened.</p><p><strong>Awakening:</strong> Keepers connect with the River of Dream through Technosmithing rather than Synthesis. They partially Awaken among the Fallen: choose an Outlook and one Outlook Eminence, but no Tribal Eminence and no Synthesis. The <b>Awakened Dreamer</b> special ability grants a second Outlook Eminence from the same Outlook (a second Outlook row appears on the sheet once the ability is ticked) and unlocks Synthesis, which replaces Technosmithing.</p><p><strong>The Break:</strong> Instead of a Crime, record a Break: exile, defector, orphaned, refugee, wayfarer, or write in your own.</p><p><strong>Gear:</strong> Keepers have their own basic gear, listed with their playbook items. Unlike Tribal gear, Keeper gear cannot be easily replaced or sourced from common materials: when an item's uses are marked off, or an item is broken or lost, the Keeper must scavenge for replacement parts or acquire them through an Acquire Asset downtime activity, a long-term project, or scavenging during a quest.</p><p><strong>XP trigger:</strong> When you play a Keeper, earn XP when you discover, preserve, or exploit knowledge, relics, or secrets of the World Before, or when you use them to solve a problem in a way no one else could.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 900,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!h651EU44Pb1JF9fH"
+}

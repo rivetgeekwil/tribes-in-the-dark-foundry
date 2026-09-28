@@ -1,0 +1,251 @@
+{
+  "_id": "lehgNMY5Qw2vnv8n",
+  "_key": "!actors!lehgNMY5Qw2vnv8n",
+  "name": "Keepers",
+  "type": "faction",
+  "img": "systems/titd/ui/factions/ink/keepers.png",
+  "system": {
+    "tier": {
+      "value": 2,
+      "max": 6
+    },
+    "hold": "strong",
+    "type": "keepers",
+    "summary": "Remnants of the World Before who hoard relic knowledge and practice Technosmithing",
+    "status": 0,
+    "favor": {
+      "value": 0,
+      "max": 9
+    },
+    "isOutlook": false,
+    "countsForCellTier": true,
+    "tracks": [],
+    "requires": "",
+    "advancement": {
+      "tier1": 0,
+      "tier2": 0,
+      "tier3": 0,
+      "tier4": 0
+    },
+    "territory": {
+      "value": "",
+      "show": false
+    },
+    "assets": {
+      "value": "",
+      "show": false
+    },
+    "quirks": {
+      "value": "",
+      "show": false
+    },
+    "members": [
+      {
+        "id": "GywdKZBY3Lo3jwuP",
+        "uuid": "Compendium.titd.npcs.Actor.GywdKZBY3Lo3jwuP",
+        "name": "Hagbard",
+        "show": false
+      },
+      {
+        "id": "VGDgvCQe55VY6WNh",
+        "uuid": "Compendium.titd.npcs.Actor.VGDgvCQe55VY6WNh",
+        "name": "Ulysses Ventoux",
+        "show": false
+      },
+      {
+        "id": "hjuTB4FMIMkH2Dt1",
+        "uuid": "Compendium.titd.npcs.Actor.hjuTB4FMIMkH2Dt1",
+        "name": "Madame Curie",
+        "show": false
+      },
+      {
+        "id": "93KIpOi7EeAQLHo1",
+        "uuid": "Compendium.titd.npcs.Actor.93KIpOi7EeAQLHo1",
+        "name": "Arcturius",
+        "show": false
+      },
+      {
+        "id": "fDD6X7PjPyjTdngV",
+        "uuid": "Compendium.titd.npcs.Actor.fDD6X7PjPyjTdngV",
+        "name": "John Paxton",
+        "show": false
+      },
+      {
+        "id": "Qbu6gCwiZDRumJ7R",
+        "uuid": "Compendium.titd.npcs.Actor.Qbu6gCwiZDRumJ7R",
+        "name": "Edison Leichardt",
+        "show": false
+      },
+      {
+        "id": "qgsNbmL1Ngzqu3BA",
+        "uuid": "Compendium.titd.npcs.Actor.qgsNbmL1Ngzqu3BA",
+        "name": "Felix Iago",
+        "show": false
+      },
+      {
+        "id": "sgBLjOWAUE64G2z0",
+        "uuid": "Compendium.titd.npcs.Actor.sgBLjOWAUE64G2z0",
+        "name": "Jethro the Junker",
+        "show": false
+      },
+      {
+        "id": "D8szc9BP9hYOhAFS",
+        "uuid": "Compendium.titd.npcs.Actor.D8szc9BP9hYOhAFS",
+        "name": "Khronos",
+        "show": false
+      },
+      {
+        "id": "5c7bfsom0sTAk1dG",
+        "uuid": "Compendium.titd.npcs.Actor.5c7bfsom0sTAk1dG",
+        "name": "Parys",
+        "show": false
+      }
+    ],
+    "relatedFactions": [],
+    "goals": [],
+    "situation": "",
+    "description": "<p>The Keepers cling to the science and engineering of the World Before, though their grasp of it is rarely enough to make machines work. Instead many subconsciously tap into the River of Dream through Technosmithing to power relics, jury-rig devices, and instinctively understand technology. Their explorers and chroniclers range across Vimary and the Outlands.</p>"
+  },
+  "items": [
+    {
+      "_id": "095GkgME35S0BR8r",
+      "name": "Potency when Studying objects from the World Before",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Keepers",
+        "level": 1,
+        "active": false,
+        "description": "",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!lehgNMY5Qw2vnv8n.095GkgME35S0BR8r"
+    },
+    {
+      "_id": "RrMcpw174gnx48es",
+      "name": "Barter equal to Cell tier +1",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Keepers",
+        "level": 1,
+        "active": false,
+        "description": "",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 200,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!lehgNMY5Qw2vnv8n.RrMcpw174gnx48es"
+    },
+    {
+      "_id": "WBYaB8IaERLPqb0j",
+      "name": "+1d on acquire relic assets (firearms, explosives, transport, medicine, etc.)",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Keepers",
+        "level": 1,
+        "active": false,
+        "description": "",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 300,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!lehgNMY5Qw2vnv8n.WBYaB8IaERLPqb0j"
+    },
+    {
+      "_id": "LGqKPM8ZjEAD9pes",
+      "name": "Leader takes 1 less stress from journey rolls in the Outlands",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Keepers",
+        "level": 1,
+        "active": false,
+        "description": "",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 400,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!lehgNMY5Qw2vnv8n.LGqKPM8ZjEAD9pes"
+    }
+  ],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Keepers",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/factions/keepers.png"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 1500,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

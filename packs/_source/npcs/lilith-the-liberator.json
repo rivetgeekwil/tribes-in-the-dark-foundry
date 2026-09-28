@@ -1,0 +1,52 @@
+{
+  "_id": "yehw83bGiCDuRSfh",
+  "_key": "!actors!yehw83bGiCDuRSfh",
+  "name": "Lilith the Liberator",
+  "type": "npc",
+  "img": "systems/titd/ui/actors/character.svg",
+  "system": {
+    "summary": "Lilith the Liberator is towering, alien, and powerful. Her Eminences are Force and Vengeance, and her presence fills the room. She believes herself to be a true Fatima and Joshua's heir, come to fulfill his prophecy. Lilith's body is composed of fragments of Joshua's remains. The head of Joshua's great hammer forms her head, and portions of the Ravager's face, including his massive eye patch, make up her torso. She carries a great staff that she later reshapes into a massive spear.",
+    "highlights": "",
+    "category": "other",
+    "tribe": "",
+    "outlook": "",
+    "faction": "Children of Lilith",
+    "affiliation": "",
+    "factions": [
+      {
+        "id": "2IH5ABN7PJDGchd7",
+        "uuid": "Compendium.titd.factions.Actor.2IH5ABN7PJDGchd7",
+        "name": "Children of Lilith"
+      }
+    ],
+    "pcs": [],
+    "cells": [],
+    "cellContact": false,
+    "description": ""
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Lilith the Liberator",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/actors/character-token.svg"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 9200,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "_id": "XWvdZh2GadtOBatG",
+  "_key": "!actors!XWvdZh2GadtOBatG",
+  "name": "Cana Nan'on",
+  "type": "npc",
+  "img": "systems/titd/ui/actors/character.svg",
+  "system": {
+    "summary": "One of the oldest living Marians, Cana Nan'on is the de facto leader of the Tribe and works tirelessly to ensure that her Tribe and Mary's vision endure. Cana's biggest concern is that the schisms within the Tribe could be its undoing, and she has vowed to do what it takes to heal the rift.",
+    "highlights": "Visionary, prudent, solemn",
+    "category": "tribal",
+    "tribe": "marian",
+    "outlook": "",
+    "faction": "",
+    "affiliation": "",
+    "factions": [
+      {
+        "id": "jiFz9RnQtAsmFZFT",
+        "uuid": "Compendium.titd.factions.Actor.jiFz9RnQtAsmFZFT",
+        "name": "Marians"
+      }
+    ],
+    "pcs": [],
+    "cells": [],
+    "cellContact": false,
+    "description": ""
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Cana Nan'on",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/actors/character-token.svg"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 8800,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

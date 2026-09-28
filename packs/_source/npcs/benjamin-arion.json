@@ -1,0 +1,52 @@
+{
+  "_id": "TY3Lq6qaIq4B6CFP",
+  "_key": "!actors!TY3Lq6qaIq4B6CFP",
+  "name": "Benjamin Ari'on",
+  "type": "npc",
+  "img": "systems/titd/ui/actors/character.svg",
+  "system": {
+    "summary": "Griffentowne's success under Benjamin's guidance and leadership earned him the Evan seat on the Grand Council. However, the young leader's views rankled more conservative Evans, and the friction between Benjamin's ideas and Eva's decrees forced him out of the council and placed him under house arrest.",
+    "highlights": "Noble, wise, contemplative",
+    "category": "tribal",
+    "tribe": "evan",
+    "outlook": "",
+    "faction": "",
+    "affiliation": "",
+    "factions": [
+      {
+        "id": "VrhGfcQhAEZAT0fh",
+        "uuid": "Compendium.titd.factions.Actor.VrhGfcQhAEZAT0fh",
+        "name": "Evans"
+      }
+    ],
+    "pcs": [],
+    "cells": [],
+    "cellContact": false,
+    "description": ""
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Benjamin Ari'on",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/actors/character-token.svg"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 4300,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

@@ -1,0 +1,76 @@
+<div class="harm harm-alt">
+  <div class="titd-header harm-header">
+    <h3>{{localize "TITD.Fallen.Harms.Harm"}}</h3>
+    <span class="harm-tools">
+      {{#if altHarm.discount}}
+        <span class="discount" data-tooltip="{{localize 'TITD.Fallen.Harms.Alt.DiscountHint'}}">{{localize 'TITD.Fallen.Harms.Alt.Discount' n=altHarm.discount}}</span>
+      {{/if}}
+      {{#if altHarm.superficialCount}}
+        <a class="harm-downtime" title="{{localize 'TITD.Fallen.Harms.Alt.Downtime'}}"><i class="fas fa-broom"></i></a>
+      {{/if}}
+      {{#if altHarm.hasSession}}
+        <a class="harm-new-session" title="{{localize 'TITD.Fallen.Harms.Alt.NewSession'}}"><i class="fas fa-rotate-left"></i></a>
+      {{/if}}
+    </span>
+  </div>
+
+  <div class="harm-table alt">
+    {{#each altHarm.rows as |row|}}
+      <div class="harm-level" data-tooltip="{{localize row.levelLabel}}">
+        {{#if row.first}}{{row.level}}{{/if}}
+        {{#if row.addable}}
+          <a class="harm-add" data-list="superficial" title="{{localize 'TITD.Fallen.Harms.Alt.AddSuperficial'}}"><i class="fas fa-plus"></i></a>
+        {{/if}}
+      </div>
+      <div class="harm-name{{#if row.powered}} powered{{/if}}">
+        <input class="clear-input" name="{{row.input}}" type="text" value="{{row.name}}"
+          placeholder="{{#if row.placeholder}}{{localize row.placeholder}}{{/if}}" />
+      </div>
+      <div class="harm-controls">
+        {{#if row.filled}}
+          {{#if row.powered}}
+            <span class="powered-mark" data-tooltip="{{localize 'TITD.Fallen.Harms.Alt.PoweredHint'}}">{{localize 'TITD.Fallen.Harms.Alt.Powered'}}</span>
+          {{else}}
+            <a class="harm-invoke" data-key="{{row.key}}" title="{{#if row.superficial}}{{localize 'TITD.Fallen.Harms.Alt.InvokeSuperficial'}}{{else}}{{localize 'TITD.Fallen.Harms.Alt.Invoke'}}{{/if}}"><i class="fas fa-bolt"></i></a>
+            <a class="harm-power" data-key="{{row.key}}" title="{{#if row.superficial}}{{localize 'TITD.Fallen.Harms.Alt.PowerThroughSuperficial' cost=row.cost}}{{else}}{{localize 'TITD.Fallen.Harms.Alt.PowerThrough' cost=row.cost}}{{/if}}"><i class="fas fa-hand-fist"></i></a>
+            {{#if row.stabilize}}
+              <a class="harm-stabilize" title="{{localize 'TITD.Fallen.Harms.Alt.Stabilize'}}"><i class="fas fa-heart-pulse"></i></a>
+            {{/if}}
+          {{/if}}
+        {{/if}}
+        {{#if row.removable}}
+          <a class="harm-remove" data-key="{{row.key}}" title="{{localize 'TITD.Fallen.Harms.Alt.Remove'}}"><i class="fas fa-times"></i></a>
+        {{/if}}
+      </div>
+    {{/each}}
+  </div>
+
+  <div class="healing">
+    <span class="healing-label" data-tooltip="{{localize 'TITD.Fallen.Harms.Alt.HealingHint'}}">{{localize 'TITD.Fallen.Harms.Alt.Healing'}}</span>
+    <div class="value-step-block" data-value="{{altHarm.healing.value}}" data-key="system.altHarm.healing.value">
+      {{#numLoop altHarm.healing.max}}<span class="value-step value-box{{#iff this "<" @root.altHarm.healing.permanent}} permanent{{/iff}}" data-index="{{this}}"></span>{{/numLoop}}
+    </div>
+    <a class="harm-heal" title="{{localize 'TITD.Fallen.Harms.Alt.Heal'}}"><i class="fas fa-bed"></i></a>
+  </div>
+
+  <div class="scars">
+    <div class="item-header titd-header">
+      <a class="item-control harm-add" data-list="scars" title="{{localize 'TITD.Fallen.Harms.Alt.AddScar'}}"><i class="fas fa-plus"></i></a>
+      <h4>{{localize 'TITD.Fallen.Harms.Alt.Scars'}}</h4>
+    </div>
+    {{#each altHarm.scars as |scar|}}
+      <div class="scar{{#if scar.invoked}} invoked{{/if}}">
+        <input class="clear-input" name="system.altHarm.scars.{{scar.index}}" type="text" value="{{scar.name}}"
+          placeholder="{{localize 'TITD.Fallen.Harms.Alt.ScarPlaceholder'}}" />
+        {{#if scar.name}}
+          {{#if scar.invoked}}
+            <span class="powered-mark">{{localize 'TITD.Fallen.Harms.Alt.ScarInvoked'}}</span>
+          {{else}}
+            <a class="scar-invoke" data-index="{{scar.index}}" title="{{localize 'TITD.Fallen.Harms.Alt.ScarInvoke'}}"><i class="fas fa-bolt"></i></a>
+          {{/if}}
+        {{/if}}
+        <a class="scar-remove" data-index="{{scar.index}}" title="{{localize 'TITD.Fallen.Harms.Alt.ScarRemove'}}"><i class="fas fa-times"></i></a>
+      </div>
+    {{/each}}
+  </div>
+</div>

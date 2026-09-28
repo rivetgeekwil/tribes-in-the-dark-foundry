@@ -1,0 +1,30 @@
+<form class="{{cssClass}} {{item.type}}" autocomplete="off">
+  <header class="items-header">
+    <img class="item-img" src="{{item.img}}" data-edit="img" title="{{item.name}}" />
+    <div class="header-fields">
+      <h1 class="item-name"><input name="name" type="text" value="{{item.name}}" placeholder="{{localize 'TITD.Item.Name'}}" /></h1>
+      <div class="brief-info">
+        <div class="prop">
+          <label class="prop-label" for="system.focus">{{localize "TITD.Upgrade.Focus"}}:</label>
+          <select class="clear-select" name="system.focus">
+            {{selectOptions config.cell.focuses selected=system.focus localize=true}}
+          </select>
+        </div>
+        <div class="prop" data-tooltip="{{localize 'TITD.Upgrade.GroupHint'}}">
+          <label class="prop-label" for="system.group">{{localize "TITD.Upgrade.Group"}}:</label>
+          <input class="prop-input clear-input" type="text" name="system.group" value="{{system.group}}" />
+        </div>
+        <div class="prop uses" data-tooltip="{{localize 'TITD.Upgrade.BoxesHint'}}">
+          <label class="prop-label">{{localize "TITD.Upgrade.Boxes"}}:</label>
+          <input class="prop-input clear-input" type="number" name="system.boxes.value" value="{{system.boxes.value}}" min="0" />
+          <span>/</span>
+          <input class="prop-input clear-input" type="number" name="system.boxes.max" value="{{system.boxes.max}}" min="1" />
+        </div>
+      </div>
+    </div>
+  </header>
+  <section class="sheet-body">
+    <hr />
+    {{> "systems/titd/templates/item/parts/description.hbs"}}
+  </section>
+</form>

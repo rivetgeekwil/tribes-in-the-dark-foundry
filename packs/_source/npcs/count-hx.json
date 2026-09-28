@@ -1,0 +1,52 @@
+{
+  "_id": "K8cTHJ6F5taHj2N1",
+  "_key": "!actors!K8cTHJ6F5taHj2N1",
+  "name": "Count H'x",
+  "type": "npc",
+  "img": "systems/titd/ui/actors/character.svg",
+  "system": {
+    "summary": "Count H'x is a shadowy power broker, and has arranged an alliance with powerful Melanis to help bring down the Baron. He seeks to depose the Baron's favorite, Sl'Onis, and take his place.",
+    "highlights": "Manipulative, vengeful, lecherous",
+    "category": "other",
+    "tribe": "",
+    "outlook": "",
+    "faction": "House Sangis",
+    "affiliation": "",
+    "factions": [
+      {
+        "id": "fapl27FH9jWyqHrB",
+        "uuid": "Compendium.titd.factions.Actor.fapl27FH9jWyqHrB",
+        "name": "House Sangis"
+      }
+    ],
+    "pcs": [],
+    "cells": [],
+    "cellContact": false,
+    "description": ""
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Count H'x",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/actors/character-token.svg"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 7600,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

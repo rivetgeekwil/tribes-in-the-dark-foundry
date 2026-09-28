@@ -1,0 +1,29 @@
+{
+  "_id": "txZryWOHQLQkYHF3",
+  "name": "Gain a new raider cadre or a Joanite Cell contact (Children of Lilith)",
+  "type": "boon",
+  "img": "systems/titd/ui/items/boon.svg",
+  "system": {
+    "faction": "Children of Lilith",
+    "level": 3,
+    "active": false,
+    "description": "",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 508,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!txZryWOHQLQkYHF3"
+}

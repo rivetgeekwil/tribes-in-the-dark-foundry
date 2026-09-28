@@ -1,0 +1,182 @@
+{
+  "_id": "vikm54Nt0lIhAQFU",
+  "_key": "!actors!vikm54Nt0lIhAQFU",
+  "name": "House Flemis",
+  "type": "faction",
+  "img": "systems/titd/ui/factions/ink/house-flemis.png",
+  "system": {
+    "tier": {
+      "value": 3,
+      "max": 6
+    },
+    "hold": "strong",
+    "type": "zbri",
+    "summary": "Z'bri House of the Architects, whose corruption shapes Hl'kar",
+    "status": 0,
+    "favor": {
+      "value": 0,
+      "max": 9
+    },
+    "isOutlook": false,
+    "countsForCellTier": true,
+    "tracks": [],
+    "requires": "",
+    "advancement": {
+      "tier1": 0,
+      "tier2": 0,
+      "tier3": 0,
+      "tier4": 0
+    },
+    "territory": {
+      "value": "",
+      "show": false
+    },
+    "assets": {
+      "value": "",
+      "show": false
+    },
+    "quirks": {
+      "value": "",
+      "show": false
+    },
+    "members": [
+      {
+        "id": "hva0tDZps4nPrb8D",
+        "uuid": "Compendium.titd.npcs.Actor.hva0tDZps4nPrb8D",
+        "name": "Prince H'pakht",
+        "show": false
+      },
+      {
+        "id": "0NqzC6HRzeH8QXR4",
+        "uuid": "Compendium.titd.npcs.Actor.0NqzC6HRzeH8QXR4",
+        "name": "Prince Skrr",
+        "show": false
+      },
+      {
+        "id": "mrtBifbTIPyI9CmP",
+        "uuid": "Compendium.titd.npcs.Actor.mrtBifbTIPyI9CmP",
+        "name": "Ambassador Ult'maht",
+        "show": false
+      }
+    ],
+    "relatedFactions": [],
+    "goals": [],
+    "situation": "",
+    "description": "<p>House Flemis are the Architects among the Z'bri, remaking flesh and land alike in the corrupted region of Hl'kar. Their Atmosphere and Sundering aspects warp everything around them.</p>"
+  },
+  "items": [
+    {
+      "_id": "OnFslbQP4jYiCFrA",
+      "name": "Leader takes 1 less stress from journey rolls in Hl'kar",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "House Flemis",
+        "level": 1,
+        "active": false,
+        "description": "",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!vikm54Nt0lIhAQFU.OnFslbQP4jYiCFrA"
+    },
+    {
+      "_id": "vGpMfDJmWb4VRuc7",
+      "name": "Barter equal to Cell tier +1",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "House Flemis",
+        "level": 1,
+        "active": false,
+        "description": "",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 200,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!vikm54Nt0lIhAQFU.vGpMfDJmWb4VRuc7"
+    },
+    {
+      "_id": "oLLlqPjHaiPcB1IG",
+      "name": "+1d to resist Flemis Atmosphere",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "House Flemis",
+        "level": 1,
+        "active": false,
+        "description": "",
+        "variants": {
+          "challenge": "<p>+1d to push to reduce consequences from Flemis Atmosphere</p>"
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 300,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!vikm54Nt0lIhAQFU.oLLlqPjHaiPcB1IG"
+    }
+  ],
+  "effects": [],
+  "prototypeToken": {
+    "name": "House Flemis",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/factions/house-flemis.png"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 1700,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

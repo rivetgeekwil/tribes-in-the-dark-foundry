@@ -1,0 +1,182 @@
+{
+  "_id": "9WLLSXijp5rGypOT",
+  "_key": "!actors!9WLLSXijp5rGypOT",
+  "name": "House Koleris",
+  "type": "faction",
+  "img": "systems/titd/ui/factions/ink/house-koleris.png",
+  "system": {
+    "tier": {
+      "value": 4,
+      "max": 6
+    },
+    "hold": "strong",
+    "type": "zbri",
+    "summary": "Z'bri House of warlords and the Phalanx",
+    "status": 0,
+    "favor": {
+      "value": 0,
+      "max": 9
+    },
+    "isOutlook": false,
+    "countsForCellTier": true,
+    "tracks": [],
+    "requires": "",
+    "advancement": {
+      "tier1": 0,
+      "tier2": 0,
+      "tier3": 0,
+      "tier4": 0
+    },
+    "territory": {
+      "value": "",
+      "show": false
+    },
+    "assets": {
+      "value": "",
+      "show": false
+    },
+    "quirks": {
+      "value": "",
+      "show": false
+    },
+    "members": [
+      {
+        "id": "2XoAKT4nF680yPhx",
+        "uuid": "Compendium.titd.npcs.Actor.2XoAKT4nF680yPhx",
+        "name": "Prince K'rk'oom",
+        "show": false
+      },
+      {
+        "id": "ZWqBvNjbUjn096U1",
+        "uuid": "Compendium.titd.npcs.Actor.ZWqBvNjbUjn096U1",
+        "name": "Kynit",
+        "show": false
+      },
+      {
+        "id": "JhzEOVPiIIFnLXDq",
+        "uuid": "Compendium.titd.npcs.Actor.JhzEOVPiIIFnLXDq",
+        "name": "Sk'ksul",
+        "show": false
+      }
+    ],
+    "relatedFactions": [],
+    "goals": [],
+    "situation": "",
+    "description": "<p>House Koleris are the warriors of the Z'bri, fielding the Phalanx and armored Serfs. Their Atmosphere inflames rage and violence.</p>"
+  },
+  "items": [
+    {
+      "_id": "40yNUQAYowKOFwHW",
+      "name": "Obtain Koleris heavy armor (heavy armor, 1 load). The armor is obviously of Z'bri origin.",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "House Koleris",
+        "level": 1,
+        "active": false,
+        "description": "",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!9WLLSXijp5rGypOT.40yNUQAYowKOFwHW"
+    },
+    {
+      "_id": "oQHcwk0fbLH431pn",
+      "name": "Barter equal to Cell tier +1",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "House Koleris",
+        "level": 1,
+        "active": false,
+        "description": "",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 200,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!9WLLSXijp5rGypOT.oQHcwk0fbLH431pn"
+    },
+    {
+      "_id": "WZOGBrFbEG6aBuTH",
+      "name": "+1d to resist Koleris Atmosphere",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "House Koleris",
+        "level": 1,
+        "active": false,
+        "description": "",
+        "variants": {
+          "challenge": "<p>+1d to push to reduce consequences from Koleris Atmosphere</p>"
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 300,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!9WLLSXijp5rGypOT.WZOGBrFbEG6aBuTH"
+    }
+  ],
+  "effects": [],
+  "prototypeToken": {
+    "name": "House Koleris",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/factions/house-koleris.png"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 1800,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

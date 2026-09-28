@@ -1,0 +1,35 @@
+{
+  "_id": "JTtFf5EyVdbU2PAJ",
+  "name": "Fine Bow (Joshuan)",
+  "type": "gear",
+  "img": "systems/titd/ui/gear/weapon.svg",
+  "system": {
+    "type": "playbook",
+    "category": "weapon",
+    "fine": true,
+    "loadout": 1,
+    "uses": {
+      "value": 0,
+      "max": 3
+    },
+    "equipped": false,
+    "broken": false,
+    "description": "<p>The signature weapon of Joshuan Outrunners, this powerful recurve bow is made from layered wood, sinew, and salvaged materials. It is more accurate and has a greater range than a standard bow. <b>3 uses.</b> <em>Did you make it yourself, or was it passed down to you? What's the farthest shot you've ever made?</em></p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 5400,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!JTtFf5EyVdbU2PAJ"
+}

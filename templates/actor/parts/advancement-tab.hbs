@@ -1,0 +1,64 @@
+<div class="advancement-container actor-grid">
+  <div class="xp-side">
+    {{#if rules.advancementClocks}}
+      {{> "systems/titd/templates/actor/parts/advancement.hbs"}}
+    {{else}}
+      <div class="xp-tracks">
+        <h3 class="titd-header" data-tooltip="{{localize 'TITD.Fallen.Advancement.TracksHint'}}">{{localize 'TITD.Fallen.Advancement.Tracks'}}</h3>
+        {{#each config.attributeLinks as |attribute key|}}
+          <div class="xp-row">
+            <label data-tooltip="{{getLocalize 'TITD.Attributes.Description.' key}}">{{getLocalize "TITD.Attributes." key}}</label>
+            <div class="value-step-block exp-block" data-value="{{getValue @root.system.attributes (concat key '.exp.value')}}"
+              data-key="system.attributes.{{key}}.exp.value">
+              {{#numLoop (getValue @root.system.attributes (concat key ".exp.max"))}}
+                <span class="value-step value-tooth simple-red-tooth" data-index="{{this}}"></span>
+              {{/numLoop}}
+            </div>
+          </div>
+        {{/each}}
+        <div class="xp-row">
+          <label>{{localize 'TITD.Fallen.Exp.Playbook'}}</label>
+          <div class="value-step-block exp-block" data-value="{{system.exp.value}}" data-key="system.exp.value">
+            {{#numLoop system.exp.max}}
+              <span class="value-step value-tooth simple-red-tooth" data-index="{{this}}"></span>
+            {{/numLoop}}
+          </div>
+        </div>
+        <div class="xp-row">
+          <label>{{#if technosmith}}{{localize 'TITD.Fallen.Technosmithing.Title'}}{{else}}{{localize 'TITD.Fallen.Synthesis.Title'}}{{/if}}</label>
+          <div class="value-step-block exp-block" data-value="{{system.synthesis.exp.value}}" data-key="system.synthesis.exp.value">
+            {{#numLoop system.synthesis.exp.max}}
+              <span class="value-step value-tooth simple-red-tooth dream-tooth" data-index="{{this}}"></span>
+            {{/numLoop}}
+          </div>
+        </div>
+      </div>
+    {{/if}}
+  </div>
+
+  <div class="experience rules">
+    <h3 class="titd-header">{{localize 'TITD.Fallen.Exp.XP'}}</h3>
+    <p>{{localize 'TITD.Fallen.Exp.DesperateRoll'}}</p>
+    <p>{{localize 'TITD.Fallen.Exp.HowItWorks'}}</p>
+    <ul class="rule-tips">
+      {{#if xpTrigger}}<li><b>{{playbook.name}}:</b> {{xpTrigger}}</li>{{/if}}
+      {{#if outlookXpTrigger}}<li><b>{{outlook.name}}:</b> {{outlookXpTrigger}}</li>{{/if}}
+      <li>{{localize 'TITD.Fallen.Exp.Drives'}}</li>
+      {{#if rules.trauma}}
+        <li>{{localize 'TITD.Fallen.Exp.StruggleAlt'}}</li>
+      {{else}}
+        <li>{{localize 'TITD.Fallen.Exp.Struggle'}}</li>
+      {{/if}}
+      <li>{{localize 'TITD.Fallen.Exp.Other'}}</li>
+    </ul>
+    {{#if rules.trauma}}
+      <p>{{localize 'TITD.Fallen.Exp.TraumaInvoke'}}</p>
+    {{/if}}
+    {{#if rules.harm}}
+      <p>{{localize 'TITD.Fallen.Exp.HarmInvoke'}}</p>
+    {{/if}}
+    {{#if rules.advancementClocks}}
+      <p>{{localize 'TITD.Fallen.Exp.AdvancementClocks'}}</p>
+    {{/if}}
+  </div>
+</div>

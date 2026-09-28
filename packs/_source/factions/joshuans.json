@@ -1,0 +1,98 @@
+{
+  "_id": "FBuzgFUFjENHZPj5",
+  "_key": "!actors!FBuzgFUFjENHZPj5",
+  "name": "Joshuans",
+  "type": "faction",
+  "img": "systems/titd/ui/factions/ink/joshuans.png",
+  "system": {
+    "tier": {
+      "value": 1,
+      "max": 6
+    },
+    "hold": "strong",
+    "type": "tribe",
+    "summary": "The Lost Tribe of Joshua the Ravager: fatalistic warriors who guard the Outlands and the roads from Vimary",
+    "status": 0,
+    "favor": {
+      "value": 0,
+      "max": 9
+    },
+    "isOutlook": false,
+    "countsForCellTier": true,
+    "tracks": [],
+    "requires": "",
+    "advancement": {
+      "tier1": 0,
+      "tier2": 0,
+      "tier3": 0,
+      "tier4": 0
+    },
+    "territory": {
+      "value": "",
+      "show": false
+    },
+    "assets": {
+      "value": "",
+      "show": false
+    },
+    "quirks": {
+      "value": "",
+      "show": false
+    },
+    "members": [
+      {
+        "id": "ISwuNHQomTV65h3V",
+        "uuid": "Compendium.titd.npcs.Actor.ISwuNHQomTV65h3V",
+        "name": "Erihka the Troubled",
+        "show": false
+      },
+      {
+        "id": "s3PjbG0Gkyy1WnZw",
+        "uuid": "Compendium.titd.npcs.Actor.s3PjbG0Gkyy1WnZw",
+        "name": "Torren",
+        "show": false
+      },
+      {
+        "id": "G1LgImwvariPD707",
+        "uuid": "Compendium.titd.npcs.Actor.G1LgImwvariPD707",
+        "name": "Lotti Esther'on",
+        "show": false
+      },
+      {
+        "id": "RcOU09yQ6OR80oVt",
+        "uuid": "Compendium.titd.npcs.Actor.RcOU09yQ6OR80oVt",
+        "name": "Adam Ishmaelkin",
+        "show": false
+      }
+    ],
+    "relatedFactions": [],
+    "goals": [],
+    "situation": "",
+    "description": "<p>In the days and weeks following Joshua's death, the Joshuans were lost. Many Joshuans took out their rage and anguish on themselves and others, and hundreds wandered into the Outlands, dazed and directionless. Mary's efforts to comfort the Joshuans were unsuccessful, and Joan's offer to accept them as her own was rebuffed.</p><p>Over time, the Joshuans in the Outlands found one another and, bound by their continued devotion to Joshua and his ideals, took on the mantle of protectors of Vimary. Today, the Joshuans remain vigilant against threats from the Z'bri, Outlanders, and others. The Joshuans also believe they must protect the roads that lead from Vimary, knowing that one day the Tribes will venture forth into the world. They want to leave that world prepared for them, by any means necessary.</p><p><b>Starting Tier:</b> I. <b>Location:</b> The Outlands. <b>Allies:</b> Few. <b>Enemies:</b> Many.</p><h3>Current Situation</h3><p>The decades of living in the Outlands have taken their toll on the Joshuans. For many summers, the Joshuans have been fighting a war against Luther Boarhead, even as the Tribes remain ignorant of the threat the warlord poses. The Tribe suffers too many losses and doesn't grow fast enough, and within a generation or two, they will be wiped out. The Vanguard is divided as to what to do about it. Some believe that this is their Tribe's fate and that there is nothing to be done. Others think the Tribe could attempt to reintegrate with the Nation, or even throw their support to the Fallen.</p><h3>Starting Goals</h3><ul><li>Break Luther Boarhead's Confederacy before the war of attrition wipes out the Tribe.</li><li>Settle the Vanguard's quarrel over whether the Fallen are the true inheritors of Joshua's prophecy, and whether the Tribe stands with them, with the Nation, or alone.</li><li>Safeguard the surviving relics of Joshua and recover those lost in the fighting between settlements.</li></ul><h3>Quest Seeds</h3><ul><li>A young man washes up on Hom. His body is a lattice of ritual scars, and his tattoos mark him as a Joshuan. When he wakes, he doesn't remember his name, his people, or how he wound up in the Great River. Finding out who he is and where he came from gets complicated when someone (or something) shows up on Hom hunting him.</li><li>Outlander traders from the north tell stories of a brutal warlord named Luther Boarhead burning Outlander villages, capturing women and children, and putting men to the sword—and of the unknown warriors who oppose him. The traders make outrageous claims that these warriors can summon lightning from the sky and knock over laden wagons or horses with a touch.</li><li>One or more PCs are having dreams and visions of the lost spirit of a spectral warrior. The warrior bears Joshuan markings. If they track the spirit through the River of Dream, they discover a slain Joshuan warrior and learn that Baba Yaga will not take this spirit across the Fold. The spirit can only find its final rest if its remains are taken to a place in the Outlands called Dead Peaks.</li></ul><h3>Faces</h3><ul><li><b>Erihka the Troubled</b> is a young but highly skilled Outrunner who has explored all over the Outlands and Vimary. She is deeply curious about her people's myths and is especially intrigued by the Fallen. Her father, a respected Vanguard, disapproves of her curiosity. In her rite of passage, she received a disturbing vision of dying in the Z'bri stronghold of Capal. <i>Highlights:</i> Stealthy, passionate, coy.</li><li><b>Lotti Esther'on</b> is a recently Bloodied Joshuan who is leading a group of her tribeswomen to investigate the Fallen. She is cool and detached, some would say haughty, but it is a mask to cover her fear that her Tribe will die with her generation. She is determined at all costs to save them from this fate. <i>Highlights:</i> Cold, driven, broken.</li><li><b>Adam Ishmaelkin</b> is a young man who was groomed to join the ranks of the Vanguard, but in recent months, he has walked away from the Tribe and become a Lamentor. He claims to have visions of Joshua rising like a specter across the Outlands. <i>Highlights:</i> Prophetic, dark, wild.</li></ul>"
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Joshuans",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/factions/joshuans.png"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 1300,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

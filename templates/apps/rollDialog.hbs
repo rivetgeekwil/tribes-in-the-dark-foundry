@@ -1,0 +1,264 @@
+<div>
+  <div class="inputs-block">
+    <div class="roll-type">
+      <label for="roll-type">{{localize "TITD.Roll.Type.Title"}}: </label>
+      <select id="roll-type" class="optional-listen dice-listen" name="rollType">
+        {{selectOptions rollConfig.type selected=rollConfig.defaults.type localize=true}}
+      </select>
+    </div>
+
+    <div class="general-info">
+      <div class="roll-as optional" data-connected="information">
+        <label for="roll-as">{{localize "TITD.Roll.GatherInformation.RollAs"}}: </label>
+        <select id="roll-as" class="optional-listen dice-listen" name="rollAs">
+          {{selectOptions rollConfig.rollAs selected="action" localize=true}}
+        </select>
+      </div>
+
+      <div class="attributes optional" data-connected="resistance">
+        <label for="attribute">{{localize "TITD.Attributes.Attribute"}}: </label>
+        <select id="attribute" class="dice-listen" name="attribute">
+          {{selectOptions config.attributes selected=rollConfig.defaults.attribute localize=true}}
+        </select>
+      </div>
+
+      <div class="action optional" data-connected="actionBased,action">
+        <label for="action">{{localize "TITD.Actions.Action"}}: </label>
+        <select id="action" class="dice-listen" name="action">
+          {{selectOptions config.actions selected=rollConfig.defaults.action localize=true}}
+        </select>
+      </div>
+
+      <div class="preparation-inputs optional" data-connected="preparation">
+        {{#if rules.challenge}}
+          <label for="prep-participants">{{localize "TITD.Roll.Preparation.Alt.Participants"}}:</label>
+          <input id="prep-participants" name="prepParticipants" type="number" value="0" min="0" step="1" />
+        {{else}}
+          {{#if prepMembers.length}}
+            <span class="prep-label">{{localize "TITD.Roll.Preparation.Members"}}:</span>
+            <div class="prep-members">
+              {{#each prepMembers as |m|}}
+                {{#if m.leader}}
+                  <label class="checkbox-label"><input type="checkbox" checked disabled /> {{m.name}} ({{localize "TITD.Roll.Preparation.Leader"}})</label>
+                {{else}}
+                  <label class="checkbox-label"><input name="prepMember-{{m.id}}" type="checkbox" checked /> {{m.name}}</label>
+                {{/if}}
+              {{/each}}
+            </div>
+          {{else}}
+            <p class="hint">{{localize "TITD.Roll.Preparation.NoCell"}}</p>
+          {{/if}}
+        {{/if}}
+      </div>
+    </div>
+
+    <div class="grid-2col roll-dice">
+      <div class="dice-number">
+        <label for="dice-number">{{localize "TITD.Roll.DiceNumber"}}: </label>
+        <input id="dice-number" name="diceNumber" type="number" value="{{rollConfig.defaults.dice}}" min="0" />
+      </div>
+      <div class="modifier">
+        <label for="modifier" data-tooltip="{{localize 'TITD.Roll.ModifierHint'}}">{{localize "TITD.Roll.Modifier"}}: </label>
+        <input id="modifier" name="modifier" type="number" value="0" />
+      </div>
+    </div>
+
+    {{#if rules.challenge}}
+      <div class="challenge-inputs optional" data-connected="challenge">
+        <div class="challenge-row">
+          <label for="challenge-pool">{{localize "TITD.Roll.Challenge.Pool"}}:</label>
+          <select id="challenge-pool" class="dice-listen" name="pool">
+            <optgroup label="{{localize 'TITD.Actions.Action'}}">
+              {{#each pools as |p|}}{{#iff p.group "===" "actions"}}<option value="{{p.value}}"{{#if p.selected}} selected{{/if}}>{{p.label}}</option>{{/iff}}{{/each}}
+            </optgroup>
+            <optgroup label="{{localize 'TITD.Attributes.Attribute'}}">
+              {{#each pools as |p|}}{{#iff p.group "===" "attributes"}}<option value="{{p.value}}"{{#if p.selected}} selected{{/if}}>{{p.label}}</option>{{/iff}}{{/each}}
+            </optgroup>
+            <optgroup label="{{localize 'TITD.Roll.Challenge.OtherPools'}}">
+              {{#each pools as |p|}}{{#iff p.group "===" "other"}}<option value="{{p.value}}"{{#if p.selected}} selected{{/if}}>{{p.label}}</option>{{/iff}}{{/each}}
+            </optgroup>
+          </select>
+          <label for="challenge-effect">{{localize "TITD.Roll.Effect.Title"}}:</label>
+          <select id="challenge-effect" name="challengeEffect">
+            {{selectOptions rollConfig.effect selected="standard" localize=true}}
+          </select>
+        </div>
+        <div class="challenge-row synthesis-magnitude">
+          <label for="challenge-magnitude">{{localize "TITD.Roll.Magnitude"}}:</label>
+          <input id="challenge-magnitude" name="challengeMagnitude" type="number" value="1" min="0" max="7" />
+          <span class="hint">/ {{maxMagnitude}} — {{localize "TITD.Roll.Challenge.SynthesisHint"}}</span>
+        </div>
+        <h4>{{localize "TITD.Roll.Challenge.Challenges"}}</h4>
+        <div class="challenge-list">
+          {{#each challengeRows as |row|}}
+            <div class="challenge-row">
+              <input name="challenge{{row.index}}" type="text" placeholder="{{#if row.first}}{{localize 'TITD.Roll.Challenge.FirstPlaceholder'}}{{else}}{{localize 'TITD.Roll.Challenge.MorePlaceholder'}}{{/if}}" />
+              <label class="checkbox-label desperate-label"><input name="desperate{{row.index}}" type="checkbox" /> {{localize "TITD.Roll.Position.Desperate"}}</label>
+            </div>
+          {{/each}}
+        </div>
+        <h4>{{localize "TITD.Roll.Bonus.AddDice"}}</h4>
+        <div class="bonus-grid">
+          <label class="checkbox-label"><input name="challengeAssistance" type="checkbox" /> {{localize "TITD.Roll.Bonus.Assistance"}}</label>
+          <label class="checkbox-label"><input name="temptFate" type="checkbox" /> {{localize "TITD.Roll.Challenge.TemptFate"}}</label>
+          <input class="fate-challenge" name="fateChallenge" type="text" placeholder="{{localize 'TITD.Roll.Challenge.TemptFatePlaceholder'}}" />
+          {{#if isFallen}}
+            <label class="checkbox-label"><input name="eminenceEdge" type="checkbox" /> {{localize "TITD.Roll.Challenge.EminenceEdge"}} ({{eminenceUses.value}}/{{eminenceUses.max}})</label>
+            <label class="checkbox-label spend-edge">{{localize "TITD.Roll.Challenge.SpendEdge"}} <input name="spendEdge" type="number" value="0" min="0" max="{{edge}}" /> / {{edge}}</label>
+          {{/if}}
+        </div>
+      </div>
+
+      <div class="push-inputs optional" data-connected="push">
+        <div class="challenge-row">
+          <label for="push-purpose">{{localize "TITD.Roll.Push.PurposeTitle"}}:</label>
+          <select id="push-purpose" class="dice-listen" name="pushPurpose">
+            <option value="resist">{{localize "TITD.Roll.Push.Purpose.Resist"}}</option>
+            <option value="effect">{{localize "TITD.Roll.Push.Purpose.Effect"}}</option>
+            <option value="ability">{{localize "TITD.Roll.Push.Purpose.Ability"}}</option>
+          </select>
+          <label for="push-attribute">{{localize "TITD.Attributes.Attribute"}}:</label>
+          <select id="push-attribute" class="dice-listen" name="pushAttribute">
+            {{selectOptions config.attributes selected=rollConfig.defaults.pushAttribute localize=true}}
+          </select>
+        </div>
+        {{#if isFallen}}
+          <label class="checkbox-label"><input name="pushEminence" type="checkbox" /> {{localize "TITD.Roll.Push.EminenceFree"}} ({{eminenceUses.value}}/{{eminenceUses.max}})</label>
+        {{/if}}
+        <p class="hint">{{#if fixedCostPushes}}{{localize "TITD.Roll.Push.HintFixed"}}{{else}}{{localize "TITD.Roll.Push.Hint"}}{{/if}}</p>
+      </div>
+    {{/if}}
+
+    <div class="bonus-dice optional" data-connected="bonusDice">
+      <h4>{{localize "TITD.Roll.Bonus.AddDice"}}</h4>
+      <div class="bonus-grid">
+        <label class="checkbox-label"><input id="assistance" name="assistance" type="checkbox" /> {{localize "TITD.Roll.Bonus.Assistance"}}</label>
+        <label class="checkbox-label"><input id="pushDice" name="pushDice" type="checkbox" /> {{localize "TITD.Roll.Bonus.Push"}}</label>
+        <label class="checkbox-label"><input id="devilsBargain" name="devilsBargain" type="checkbox" /> {{#if rules.challenge}}{{localize "TITD.Roll.Challenge.TemptFateDie"}}{{else}}{{localize "TITD.Roll.Bonus.DevilsBargain"}}{{/if}}</label>
+        {{#if isFallen}}
+          <label class="checkbox-label"><input id="eminenceUse" name="eminenceUse" type="checkbox" /> {{localize "TITD.Roll.Bonus.EminenceUse"}} ({{eminenceUses.value}}/{{eminenceUses.max}})</label>
+        {{/if}}
+        <label class="checkbox-label optional" data-connected="positionEffect"><input id="pushEffect" name="pushEffect" type="checkbox" /> {{localize "TITD.Roll.Bonus.PushEffect"}}</label>
+      </div>
+    </div>
+
+    <div class="position-and-effect optional" data-connected="positionEffect">
+      <h4>{{localize "TITD.Roll.PositionEffect"}}</h4>
+      <div class="position">
+        <label>{{localize "TITD.Roll.Position.Title"}}:</label>
+        <select id="position" name="position">
+          {{selectOptions rollConfig.position selected="risky" localize=true}}
+        </select>
+      </div>
+      <div class="effect">
+        <label>{{localize "TITD.Roll.Effect.Title"}}:</label>
+        <select id="effect" name="effect">
+          {{selectOptions rollConfig.effect selected="standard" localize=true}}
+        </select>
+      </div>
+    </div>
+
+    {{#if entanglements.length}}
+      <div class="entanglement-pick optional" data-connected="entanglement">
+        <label for="entanglement">{{localize "TITD.Roll.Entanglement.Clock"}}</label>
+        <select id="entanglement" name="entanglement">
+          <option value="">{{localize "TITD.Roll.Entanglement.NoClock"}}</option>
+          {{#each entanglements as |e|}}
+            <option value="{{e.index}}">{{e.name}} ({{e.clock.value}}/{{e.clock.max}})</option>
+          {{/each}}
+        </select>
+      </div>
+    {{/if}}
+    {{#if isFallen}}
+      <div class="project-pick optional" data-connected="project">
+        <label for="project">{{localize "TITD.Roll.Project.Clock"}}</label>
+        <select id="project" name="project">
+          <option value="">{{localize "TITD.Roll.Project.NoClock"}}</option>
+          {{#each projects as |p|}}
+            <option value="{{p.index}}"{{#if p.selected}} selected{{/if}}>{{p.name}} ({{p.clock.value}}/{{p.clock.max}})</option>
+          {{/each}}
+          <option value="new">{{localize "TITD.Fallen.Downtime.Projects.New"}}</option>
+        </select>
+        <input name="projectName" type="text" placeholder="{{localize 'TITD.Roll.Project.NamePlaceholder'}}" />
+      </div>
+    {{/if}}
+    {{#if cellActor}}
+      <div class="asset-new optional" data-connected="asset">
+        <label for="assetName">{{localize "TITD.Roll.AcquireAsset.Name"}}</label>
+        <input id="assetName" name="assetName" type="text" placeholder="{{localize 'TITD.Roll.AcquireAsset.NamePlaceholder'}}" />
+      </div>
+      <div class="entanglement-new optional" data-connected="entanglementStart">
+        <label for="entanglementName">{{localize "TITD.Roll.EntanglementStart.Name"}}</label>
+        <input id="entanglementName" name="entanglementName" type="text" placeholder="{{localize 'TITD.Roll.EntanglementStart.NamePlaceholder'}}" />
+        <select name="entanglementSize">
+          {{#each clockSizes as |n|}}<option value="{{n}}"{{#iff n "===" 6}} selected{{/iff}}>{{n}}</option>{{/each}}
+        </select>
+      </div>
+    {{/if}}
+
+    {{#if hasHarm}}
+      <div class="harm optional" data-connected="positionEffect,synthesis,ritual,information">
+        <label>{{localize "TITD.Fallen.Harms.Harm"}}</label>
+        <multi-select id="harm" name="harm">
+          {{selectOptions harm}}
+        </multi-select>
+      </div>
+    {{/if}}
+
+    <div class="synthesis-inputs optional" data-connected="synthesis">
+      <div class="grid-3col">
+        <div>
+          <label for="magnitude">{{localize "TITD.Roll.Magnitude"}}:</label>
+          <input id="magnitude" name="magnitude" type="number" value="1" min="0" max="7" />
+          <span class="hint">/ {{maxMagnitude}}</span>
+        </div>
+        <div>
+          <label for="eminence">{{localize "TITD.Roll.Eminence"}}:</label>
+          <select id="eminence" name="eminence">
+            {{eminenceOptions eminenceOptions ""}}
+          </select>
+        </div>
+        <div>
+          <label for="payWith">{{localize "TITD.Roll.PayWith"}}:</label>
+          <select id="payWith" name="payWith">
+            <option value="stress">{{localize "TITD.Roll.PayStress"}}</option>
+            <option value="eminence">{{localize "TITD.Roll.PayEminence"}}</option>
+          </select>
+        </div>
+      </div>
+      <ul class="magnitude-table">
+        {{#each config.magnitude}}<li>{{localize this}}</li>{{/each}}
+      </ul>
+    </div>
+
+    <div class="ritual-inputs optional" data-connected="ritual">
+      <label for="participants">{{localize "TITD.Roll.Participants"}}:</label>
+      <input id="participants" name="participants" type="number" value="0" min="0" />
+      <span class="hint">{{localize "TITD.Cell.Focuses.Vision"}}: {{vision}}</span>
+    </div>
+
+    <div class="useful-info">
+      <ul class="optional" data-connected="engagement">{{{localize "TITD.Roll.Engagement.Factors"}}}</ul>
+      <ul class="optional" data-connected="entanglementStart">{{{localize "TITD.Roll.EntanglementStart.Factors"}}}</ul>
+      <p class="optional" data-connected="preparation">{{#if rules.challenge}}{{localize "TITD.Roll.Preparation.Alt.Hint"}}{{else}}{{localize "TITD.Roll.Preparation.Hint"}}{{/if}}</p>
+      <p class="optional" data-connected="synthesis">{{localize "TITD.Roll.Synthesis.Hint"}}</p>
+      <p class="optional" data-connected="ritual">{{localize "TITD.Roll.Ritual.Hint"}}</p>
+      <p class="optional" data-connected="diversion">{{#if rules.downtime}}{{localize "TITD.Roll.Diversion.Alt.Hint"}}{{else}}{{localize "TITD.Roll.Diversion.Hint"}}{{/if}}</p>
+      <p class="optional" data-connected="asset">{{localize "TITD.Roll.AcquireAsset.Hint"}}</p>
+      <p class="optional" data-connected="challenge">{{localize "TITD.Roll.Challenge.Hint"}}</p>
+      <p class="optional" data-connected="information">{{#if rules.challenge}}{{localize "TITD.Roll.GatherInformation.ChallengeHint"}}{{else}}{{localize "TITD.Roll.GatherInformation.Hint"}}{{/if}}</p>
+    </div>
+  </div>
+
+  <div class="roll-summary">
+    <hr />
+    <h4>{{localize "TITD.Roll.Summary"}}</h4>
+    <div class="grid-3col">
+      <div class="summary-item"><span>{{localize "TITD.Roll.DiceNumber"}}:</span> <span id="summary-dice">0</span></div>
+      <div class="summary-item"><span>{{localize "TITD.Roll.Stress"}}:</span> <span id="summary-stress">0</span></div>
+      <div class="summary-item optional" data-connected="positionEffect,challenge"><span>{{localize "TITD.Roll.Effect.Title"}}:</span> <span id="summary-effect"></span></div>
+    </div>
+  </div>
+
+  <button type="submit"><i class="fas fa-dice"></i> {{localize "TITD.Roll.Submit"}}</button>
+</div>

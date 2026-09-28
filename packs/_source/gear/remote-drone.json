@@ -1,0 +1,35 @@
+{
+  "_id": "BeoBhGCIiM1dQoco",
+  "name": "Remote Drone",
+  "type": "gear",
+  "img": "systems/titd/ui/gear/gear.svg",
+  "system": {
+    "type": "playbook",
+    "category": "gear",
+    "fine": false,
+    "loadout": 2,
+    "uses": {
+      "value": 0,
+      "max": 1
+    },
+    "equipped": false,
+    "broken": false,
+    "description": "<p>A hovering or wheeled drone, guided by a handheld controller with a tiny screen that provides a grainy visual feed. It can enter tight spaces, relay signals, or distract enemies. Drones are not autonomous, are noisy, have short-lived power supplies that must be replaced or charged, are prone to breaking, and are easily lost. <b>1 use.</b> Holding the controller by itself is 1 load.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 6200,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!BeoBhGCIiM1dQoco"
+}

@@ -1,0 +1,35 @@
+{
+  "_id": "R8Bqww8JvAT1XIni",
+  "name": "Small Relic Gadget",
+  "type": "gear",
+  "img": "systems/titd/ui/gear/gear.svg",
+  "system": {
+    "type": "playbook",
+    "category": "gear",
+    "fine": false,
+    "loadout": 1,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "equipped": false,
+    "broken": false,
+    "description": "<p>A small functional relic device. Choose one function: pocket flashlight — multi-tool — digital recorder. <em>What did you use it for last?</em></p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 2300,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!R8Bqww8JvAT1XIni"
+}

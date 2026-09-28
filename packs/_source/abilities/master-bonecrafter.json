@@ -1,0 +1,34 @@
+{
+  "_id": "5Mue6vRti402Uthj",
+  "name": "Master Bonecrafter",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/yagans.png",
+  "system": {
+    "type": "special",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p>When you craft a bone item, take <b>+1 result level</b> to your roll. You know how to Craft one bone item to start, and can learn how to Craft more by undertaking a long-term project. Knowing how to Craft more than one type of bone item allows you to swap out your fine bone items between quests. Bone items are always fine quality, often have special properties that reflect the nature of the bone used to create them, and are prized within the Seven Tribes and beyond.</p><p><em>What was the first bone item you ever made, and what happened to it? What kind of bones do you prefer to work with, and why?</em></p>",
+    "variants": {
+      "downtime": "<p>You know how to Craft one bone item, which you can do during a long-term project. You can learn how to Craft additional bone items by undertaking a long-term project.</p><p><em>What was the first bone item you ever made, and what happened to it? What kind of bones do you prefer to work with, and why?</em></p>"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 4600,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!5Mue6vRti402Uthj"
+}

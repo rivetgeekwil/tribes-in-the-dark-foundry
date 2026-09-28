@@ -1,0 +1,35 @@
+{
+  "_id": "XHg8WmIIB1ZGY3bT",
+  "name": "Load: Tools & Kits",
+  "type": "upgrade",
+  "img": "systems/titd/ui/items/upgrade.svg",
+  "system": {
+    "focus": "supply",
+    "key": "",
+    "group": "",
+    "boxes": {
+      "value": 0,
+      "max": 1
+    },
+    "description": "<p>The Cell gains one extra load capacity for tools and kits (up to 4 load for light, 6 for normal, 7 for heavy, and 10 for encumbered).</p>",
+    "variants": {
+      "load": "<p>Carry two free load for that category of item, including a heavy item when your load level is Light, or regardless of Resources for Resource-Driven Load.</p>"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 12,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!XHg8WmIIB1ZGY3bT"
+}

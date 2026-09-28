@@ -1,0 +1,29 @@
+{
+  "_id": "g2Y554kFWNperQK1",
+  "name": "+1d engagement against the Z'bri (Jackers)",
+  "type": "boon",
+  "img": "systems/titd/ui/items/boon.svg",
+  "system": {
+    "faction": "Jackers",
+    "level": 1,
+    "active": false,
+    "description": "",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 302,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!g2Y554kFWNperQK1"
+}

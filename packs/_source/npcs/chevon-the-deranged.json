@@ -1,0 +1,52 @@
+{
+  "_id": "kp8TZChWB2o4WZSh",
+  "_key": "!actors!kp8TZChWB2o4WZSh",
+  "name": "Chevon the Deranged",
+  "type": "npc",
+  "img": "systems/titd/ui/actors/character.svg",
+  "system": {
+    "summary": "When the prophet Yfette and dozens of Doomsayers took their lives, Yfette's partner, Chevon, did not have the courage to follow her. Wracked by grief and shame, her mental health has spiraled in the months after.",
+    "highlights": "Prophetic, haunted, psychotic",
+    "category": "fallen",
+    "tribe": "",
+    "outlook": "doomsayer",
+    "faction": "",
+    "affiliation": "",
+    "factions": [
+      {
+        "id": "1FIjhhIoK2d9tj44",
+        "uuid": "Compendium.titd.factions.Actor.1FIjhhIoK2d9tj44",
+        "name": "Doomsayers"
+      }
+    ],
+    "pcs": [],
+    "cells": [],
+    "cellContact": false,
+    "description": ""
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Chevon the Deranged",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/actors/character-token.svg"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 5800,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

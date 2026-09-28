@@ -1,0 +1,34 @@
+{
+  "_id": "sIvDJqyNC4WA8Drn",
+  "name": "Lorekeeper",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/terashebans.png",
+  "system": {
+    "type": "special",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p>You have extensive academic knowledge of Tribal lore and esoterica concerning The World Before (though not as deep as a Keeper's). You can read and write Tribal; Keepspeak (the language Keepers speak); and Gaelish and Fanzay (the pidgin languages that form the basis of many Outlander dialects). Gain <b>+1d</b> when you gather information through Study and when resisting with Insight.</p><p><em>How did you gain your knowledge? Do you see it as a duty, a passion, or a burden?</em></p>",
+    "variants": {
+      "challenge": "<p>You have extensive academic knowledge of Tribal lore and esoterica, as well as knowledge of the World Before and the Outlands. You can read and write Tribal, Keepspeak, and Fanzay. Gain <b>+1d when you push yourself</b> using Insight related to your knowledge.</p><p><em>How did you gain your knowledge? Do you see it as a duty, a passion, or a burden?</em></p>"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 3900,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!sIvDJqyNC4WA8Drn"
+}

@@ -1,0 +1,35 @@
+{
+  "_id": "RYNapj78l2WJ02mW",
+  "name": "Training: Resolve",
+  "type": "upgrade",
+  "img": "systems/titd/ui/items/upgrade.svg",
+  "system": {
+    "focus": "sanctuary",
+    "key": "",
+    "group": "",
+    "boxes": {
+      "value": 0,
+      "max": 1
+    },
+    "description": "<p>You have access to resources and someone to train the Cell. When you train the Resolve XP track, you mark 2 XP instead of 1.</p>",
+    "variants": {
+      "downtime": "<p>You always have access to a <b>veteran instructor (quality 3)</b> for Resolve actions. With Mastery the instructor is quality 4.</p>"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 42,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!RYNapj78l2WJ02mW"
+}

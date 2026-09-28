@@ -1,0 +1,32 @@
+{
+  "_id": "EKzZ7C45yvlXRPAm",
+  "name": "Fixer",
+  "type": "cadre",
+  "img": "systems/titd/ui/items/expert.svg",
+  "system": {
+    "type": "expert",
+    "cadreTypes": [],
+    "specialty": "Fixer",
+    "edges": "",
+    "flaws": "",
+    "harm": 0,
+    "qualityBonus": 0,
+    "description": "<p>Good at locating people and resources that the Cell might want or need. (Community: Associate.)</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 800,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!EKzZ7C45yvlXRPAm"
+}

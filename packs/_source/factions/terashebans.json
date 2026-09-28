@@ -1,0 +1,186 @@
+{
+  "_id": "3vRmFiTFwyMMcVKv",
+  "_key": "!actors!3vRmFiTFwyMMcVKv",
+  "name": "Terashebans",
+  "type": "faction",
+  "img": "systems/titd/ui/factions/ink/terashebans.png",
+  "system": {
+    "tier": {
+      "value": 4,
+      "max": 6
+    },
+    "hold": "strong",
+    "type": "tribe",
+    "summary": "The Tribe of Tera Sheba the Wise: judges, advocates, and lorekeepers who guard the laws",
+    "status": 0,
+    "favor": {
+      "value": 0,
+      "max": 9
+    },
+    "isOutlook": false,
+    "countsForCellTier": true,
+    "tracks": [],
+    "requires": "",
+    "advancement": {
+      "tier1": 0,
+      "tier2": 0,
+      "tier3": 0,
+      "tier4": 0
+    },
+    "territory": {
+      "value": "",
+      "show": false
+    },
+    "assets": {
+      "value": "",
+      "show": false
+    },
+    "quirks": {
+      "value": "",
+      "show": false
+    },
+    "members": [
+      {
+        "id": "VAbStfa1CAxg7rD2",
+        "uuid": "Compendium.titd.npcs.Actor.VAbStfa1CAxg7rD2",
+        "name": "Marshal Bartholomew Medi'on",
+        "show": false
+      },
+      {
+        "id": "U132L8PyAQegBZeN",
+        "uuid": "Compendium.titd.npcs.Actor.U132L8PyAQegBZeN",
+        "name": "High Judge Cylix Seth'on",
+        "show": false
+      },
+      {
+        "id": "rFEiiHVb3uBTnaCF",
+        "uuid": "Compendium.titd.npcs.Actor.rFEiiHVb3uBTnaCF",
+        "name": "Inquisitor Mezat Ever'on",
+        "show": false
+      },
+      {
+        "id": "YDmroUpafG6a67af",
+        "uuid": "Compendium.titd.npcs.Actor.YDmroUpafG6a67af",
+        "name": "Sable Rivka'on",
+        "show": false
+      }
+    ],
+    "relatedFactions": [],
+    "goals": [],
+    "situation": "",
+    "description": "<p>The Tribe of Tera Sheba the Wise sees itself as the guardian of the laws and traditions of the Seven Tribes, respected for their ability to ferret out the truth but scorned for their inability to compromise. Holding Eminence over Truth and Wisdom, their Judges rule on matters of law and hand out punishments, including Banishment, a practice that originated with them.</p>"
+  },
+  "items": [
+    {
+      "_id": "mavKLDz9ffZKTp2z",
+      "name": "+1 effect level to gather information on Tribal law or history",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Terashebans",
+        "level": 1,
+        "active": false,
+        "description": "",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!3vRmFiTFwyMMcVKv.mavKLDz9ffZKTp2z"
+    },
+    {
+      "_id": "HViDFdx3rKsSRBhG",
+      "name": "Barter equal to Cell tier +1",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Terashebans",
+        "level": 1,
+        "active": false,
+        "description": "",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 200,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!3vRmFiTFwyMMcVKv.HViDFdx3rKsSRBhG"
+    },
+    {
+      "_id": "d2xiUFa5c8NAbFke",
+      "name": "+1d on Entanglement rolls",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Terashebans",
+        "level": 1,
+        "active": false,
+        "description": "",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 300,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!3vRmFiTFwyMMcVKv.d2xiUFa5c8NAbFke"
+    }
+  ],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Terashebans",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/factions/terashebans.png"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 1100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

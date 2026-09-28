@@ -1,0 +1,57 @@
+<div class="downtime">
+  <div class="titd-header downtime-header">
+    <h3 data-tooltip="{{#if rules.downtime}}{{localize 'TITD.Fallen.Downtime.Hint'}}{{else}}{{localize 'TITD.Fallen.Downtime.HintCore'}}{{/if}}">{{localize 'TITD.Fallen.Downtime.Title'}}</h3>
+    <span class="activities" data-tooltip="{{localize 'TITD.Fallen.Downtime.ActivitiesHint'}}">
+      <label>{{localize 'TITD.Fallen.Downtime.Activities'}}</label>
+      <div class="value-step-block" data-value="{{system.downtime.activities.value}}" data-key="system.downtime.activities.value">
+        {{#numLoop system.downtime.activities.max}}<span class="value-step value-box" data-index="{{this}}"></span>{{/numLoop}}
+      </div>
+      <a class="downtime-extra" title="{{#if rules.downtime}}{{localize 'TITD.Fallen.Downtime.Extra'}}{{else}}{{localize 'TITD.Fallen.Downtime.ExtraCore'}}{{/if}}"><i class="fas fa-plus"></i></a>
+    </span>
+  </div>
+  {{#if system.downtime.mustRecover}}
+    <p class="downtime-warning">{{localize 'TITD.Fallen.Downtime.MustRecover'}}</p>
+  {{/if}}
+  <div class="downtime-actions">
+    <a class="downtime-begin" title="{{localize 'TITD.Fallen.Downtime.BeginHint'}}"><i class="fas fa-sun"></i> {{localize 'TITD.Fallen.Downtime.Begin'}}</a>
+    <a class="downtime-activity free" data-kind="diversion" title="{{#if rules.downtime}}{{localize 'TITD.Fallen.Downtime.DiversionHint'}}{{else}}{{localize 'TITD.Fallen.Downtime.DiversionHintCore'}}{{/if}}"><i class="fas fa-wine-glass"></i> {{localize 'TITD.Fallen.Downtime.Diversion'}}</a>
+    <a class="downtime-activity" data-kind="asset" title="{{#if rules.downtime}}{{localize 'TITD.Fallen.Downtime.AssetHint'}}{{else}}{{localize 'TITD.Fallen.Downtime.AssetHintCore'}}{{/if}}"><i class="fas fa-box-open"></i> {{localize 'TITD.Fallen.Downtime.Asset'}}</a>
+    {{#unless rules.downtime}}
+      <a class="downtime-activity" data-kind="project" title="{{localize 'TITD.Fallen.Downtime.ProjectHint'}}"><i class="fas fa-diagram-project"></i> {{localize 'TITD.Fallen.Downtime.Project'}}</a>
+      <a class="downtime-activity" data-kind="resources" title="{{localize 'TITD.Fallen.Downtime.ResourcesHint'}}"><i class="fas fa-sack-dollar"></i> {{localize 'TITD.Fallen.Downtime.Resources'}}</a>
+    {{/unless}}
+    <a class="downtime-activity" data-kind="recover" title="{{#if rules.downtime}}{{localize 'TITD.Fallen.Downtime.RecoverHint'}}{{else}}{{localize 'TITD.Fallen.Downtime.RecoverHintCore'}}{{/if}}"><i class="fas fa-bed"></i> {{localize 'TITD.Fallen.Downtime.Recover'}}</a>
+    <a class="downtime-activity" data-kind="entanglement" title="{{#if rules.downtime}}{{localize 'TITD.Fallen.Downtime.EntanglementHint'}}{{else}}{{localize 'TITD.Fallen.Downtime.EntanglementHintCore'}}{{/if}}"><i class="fas fa-link-slash"></i> {{localize 'TITD.Fallen.Downtime.Entanglement'}}</a>
+    <a class="downtime-activity" data-kind="ritual" title="{{localize 'TITD.Fallen.Downtime.RitualHint'}}"><i class="fas fa-moon"></i> {{localize 'TITD.Fallen.Downtime.Ritual'}}</a>
+    <a class="downtime-activity" data-kind="train" title="{{#if rules.downtime}}{{localize 'TITD.Fallen.Downtime.TrainHint'}}{{else}}{{localize 'TITD.Fallen.Downtime.TrainHintCore'}}{{/if}}"><i class="fas fa-graduation-cap"></i> {{localize 'TITD.Fallen.Downtime.Train'}}</a>
+    {{#if rules.downtime}}
+      <a class="downtime-activity" data-kind="work" title="{{localize 'TITD.Fallen.Downtime.WorkHint'}}"><i class="fas fa-hammer"></i> {{localize 'TITD.Fallen.Downtime.Work'}}</a>
+      <a class="downtime-activity" data-kind="mission" title="{{localize 'TITD.Fallen.Downtime.MissionHint'}}"><i class="fas fa-hands-praying"></i> {{localize 'TITD.Fallen.Downtime.Mission'}}</a>
+    {{/if}}
+  </div>
+
+  <div class="projects">
+    <div class="item-header titd-subheader">
+      <a class="add-project" title="{{localize 'TITD.Fallen.Downtime.Projects.Add'}}"><i class="fas fa-plus"></i></a>
+      <h4 data-tooltip="{{localize 'TITD.Fallen.Downtime.Projects.Hint'}}">{{localize 'TITD.Fallen.Downtime.Projects.Title'}}</h4>
+    </div>
+    {{#each projects as |p|}}
+      <div class="project{{#if p.full}} full{{/if}}">
+        <input class="clear-input project-field" type="text" data-index="{{p.index}}" data-field="name" value="{{p.name}}" placeholder="{{localize 'TITD.Fallen.Downtime.Projects.DefaultName'}}" />
+        <select class="clear-select project-field project-size" data-index="{{p.index}}" data-field="size" title="{{localize 'TITD.Fallen.Downtime.Projects.Size'}}">
+          {{#each @root.clockSizes as |n|}}<option value="{{n}}"{{#iff n "===" p.clock.max}} selected{{/iff}}>{{n}}</option>{{/each}}
+        </select>
+        <div class="supply-block project-clock" data-index="{{p.index}}">
+          <a class="project-clear" data-index="{{p.index}}" title="{{localize 'TITD.Track.Clear'}}"><i class="fas fa-rotate-left"></i></a>
+          {{#numLoop p.clock.max}}<span class="supply-step value-box{{#iff this "<" p.clock.value}} active{{/iff}}" data-index="{{this}}"></span>{{/numLoop}}
+        </div>
+        {{#unless @root.rules.downtime}}
+          <a class="project-roll" data-index="{{p.index}}" title="{{localize 'TITD.Fallen.Downtime.Projects.Roll'}}"><i class="fas fa-dice"></i></a>
+        {{/unless}}
+        <a class="project-delete" data-index="{{p.index}}" title="{{localize 'TITD.Fallen.Downtime.Projects.Delete'}}"><i class="fas fa-times"></i></a>
+      </div>
+    {{else}}
+      <p class="hint">{{localize 'TITD.Fallen.Downtime.Projects.Empty'}}</p>
+    {{/each}}
+  </div>
+</div>

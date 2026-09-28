@@ -1,0 +1,29 @@
+{
+  "_id": "WNjvFowT7h8Zuu1M",
+  "name": "+3 Barter (Lightbringers)",
+  "type": "boon",
+  "img": "systems/titd/ui/items/boon.svg",
+  "system": {
+    "faction": "Lightbringers",
+    "level": 3,
+    "active": false,
+    "description": "<p>The Cell gains 3 barter.</p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 406,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!WNjvFowT7h8Zuu1M"
+}

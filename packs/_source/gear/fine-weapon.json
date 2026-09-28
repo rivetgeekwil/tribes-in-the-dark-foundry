@@ -1,0 +1,35 @@
+{
+  "_id": "zarpmdwZPnYUHHU2",
+  "name": "Fine Weapon",
+  "type": "gear",
+  "img": "systems/titd/ui/gear/weapon.svg",
+  "system": {
+    "type": "playbook",
+    "category": "weapon",
+    "fine": true,
+    "loadout": 1,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "equipped": false,
+    "broken": false,
+    "description": "<p>A blade, axe, hammer, or other one-handed weapon maintained with obsessive care. Joshuan weapons are plain and brutal, built for function over beauty. <em>What is it, and whose hand held it before yours?</em></p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 5500,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!zarpmdwZPnYUHHU2"
+}

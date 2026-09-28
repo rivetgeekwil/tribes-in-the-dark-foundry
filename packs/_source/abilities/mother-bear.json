@@ -1,0 +1,34 @@
+{
+  "_id": "ISYLHHyYU0RpIUPF",
+  "name": "Mother Bear",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/evans.png",
+  "system": {
+    "type": "special",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p>When you protect an ally, resist with <b>+1d</b>. When you assist someone, their pushes cost only <b>one stress</b>. When you assist an ally, you can still resist consequences for them as if you were protecting them.</p><p><em>What makes you so protective of your Cell? Have you always been this way, or did something in your past shape you?</em></p>",
+    "variants": {
+      "challenge": "<p>Get <b>+1d when you push yourself</b> to reduce a consequence for an ally.</p><p><em>What makes you so protective of your Cell? Have you always been this way, or did something in your past shape you?</em></p>"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 1700,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!ISYLHHyYU0RpIUPF"
+}

@@ -1,0 +1,52 @@
+{
+  "_id": "ISwuNHQomTV65h3V",
+  "_key": "!actors!ISwuNHQomTV65h3V",
+  "name": "Erihka the Troubled",
+  "type": "npc",
+  "img": "systems/titd/ui/actors/character.svg",
+  "system": {
+    "summary": "Erihka is a young but highly skilled Outrunner who has explored all over the Outlands and Vimary. She is deeply curious about her people's myths and is especially intrigued by the Fallen. Her father, a respected Vanguard, disapproves of her curiosity. In her rite of passage, she received a disturbing vision of dying in the Z'bri stronghold of Capal.",
+    "highlights": "Stealthy, passionate, coy",
+    "category": "tribal",
+    "tribe": "joshuan",
+    "outlook": "",
+    "faction": "",
+    "affiliation": "",
+    "factions": [
+      {
+        "id": "FBuzgFUFjENHZPj5",
+        "uuid": "Compendium.titd.factions.Actor.FBuzgFUFjENHZPj5",
+        "name": "Joshuans"
+      }
+    ],
+    "pcs": [],
+    "cells": [],
+    "cellContact": false,
+    "description": ""
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Erihka the Troubled",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/actors/character-token.svg"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 7800,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

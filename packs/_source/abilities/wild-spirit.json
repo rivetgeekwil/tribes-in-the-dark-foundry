@@ -1,0 +1,34 @@
+{
+  "_id": "dHoz5Qjwx1S6VbPh",
+  "name": "Wild Spirit",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/evans.png",
+  "system": {
+    "type": "special",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p>Your position or effect (or those of anyone participating in a group action you lead) is <b>never reduced due to unfavorable factors in a natural environment</b>. Take <b>+1d</b> to navigate through natural areas. Position or effect factors in the wild might be weather, terrain, or other naturally occurring conditions. You get no benefit within the River of Dream or unnatural areas such as the Rust Wastes or Hl'kar.</p><p><em>What is your relationship with the wild? Do you see yourself as part of it, a protector of it, or merely someone who knows how to survive in it?</em></p>",
+    "variants": {
+      "challenge": "<p>You gain <b>+1d to pushing</b> due to unfavorable factors in a natural environment, including when you push for teammates in a group action. This special ability does not apply when in the Rust Wastes or Hl'kar.</p><p><em>What is your relationship with the wild? Do you see yourself as part of it, a protector of it, or merely someone who knows how to survive in it?</em></p>"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 2100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!dHoz5Qjwx1S6VbPh"
+}

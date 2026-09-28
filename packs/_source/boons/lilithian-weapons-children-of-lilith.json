@@ -1,0 +1,29 @@
+{
+  "_id": "cYr0YZDEdJvw5ZMo",
+  "name": "Lilithian weapons (Children of Lilith)",
+  "type": "boon",
+  "img": "systems/titd/ui/items/boon.svg",
+  "system": {
+    "faction": "Children of Lilith",
+    "level": 4,
+    "active": false,
+    "description": "<p>Cells with a Child of Lilith can obtain Lilithian weapons—fine weapons with potency against Z'bri. <b>Locked</b> until The Forge milestone is complete.</p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 510,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!cYr0YZDEdJvw5ZMo"
+}

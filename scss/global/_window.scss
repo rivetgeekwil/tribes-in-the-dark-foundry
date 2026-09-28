@@ -1,0 +1,71 @@
+@use "utils/variables" as vars;
+
+input.clear-input {
+  -webkit-box-shadow: none;
+  -moz-box-shadow: none;
+  box-shadow: none;
+  border-width: 0;
+  border-radius: 0;
+  background-image: none;
+  background-color: transparent;
+  --color-shadow-primary: none;
+}
+
+input.clear-input:focus {
+  outline: none;
+}
+
+select.clear-select {
+  border: none;
+  background: none;
+}
+
+.window-app {
+  font-family: vars.$font-primary;
+}
+
+.window-content {
+  input[type="number"] {
+    max-width: 35px;
+    font-family: vars.$font-primary;
+  }
+
+  input[type="text"] {
+    width: auto;
+  }
+}
+
+.titd-header,
+.titd-header > h3 {
+  margin: 0;
+  border: none;
+  background-color: vars.$light-black;
+  padding: 0 3px;
+  color: vars.$light-white;
+  font-weight: bold;
+  font-size: medium;
+  font-family: vars.$font-secondary;
+  text-transform: uppercase;
+
+  input {
+    color: vars.$light-white;
+  }
+}
+
+.titd-subheader {
+  margin-top: 0;
+  background-color: vars.$bone-dark;
+  color: vars.$ink;
+}
+
+.journal-entry.journal-sheet {
+  .journal-entry-page h1,
+  .journal-entry-page h2,
+  .journal-entry-page h3,
+  .journal-entry-page h4,
+  .journal-entry-page h5,
+  .journal-entry-page h6 {
+    font-weight: bold;
+    font-family: vars.$font-secondary;
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "_id": "QNIWsfvm25zXq7Bm",
+  "name": "Curse of Dream",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/yagans.png",
+  "system": {
+    "type": "aspect",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p><b>Yagan Aspect.</b> The Yagans are feared across Vimary for their curses, from minor ones that result in changing the target's hair color, giving them bad breath, or embarrassing occurrences, to potentially fatal afflictions or bad luck.</p><p>The stress cost of the Curse of Dream depends on the desired severity of the curse:</p><ul><li><b>3 stress:</b> Lesser harm. A minor curse, such as a cosmetic change, an annoyance, or an inconvenience.</li><li><b>5 stress:</b> Moderate harm. A serious curse, bad luck, haunted by ghosts, lessened effect, debilitating illness.</li><li><b>7 stress:</b> Severe harm (or fatal, on a critical). A debilitating curse, fatal accident, illness, or bad luck.</li></ul><p>On a successful Synthesis roll, the target suffers the curse you describe. A critical allows you to inflict a fatal curse, if you paid 7 stress. Curses last for approximately four weeks, or until they are lifted.</p><p>On an unsuccessful roll, the curse is turned on the caster, and for one week, rolling multiple 6s does not count as a critical.</p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 10100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!QNIWsfvm25zXq7Bm"
+}

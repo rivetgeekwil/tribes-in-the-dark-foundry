@@ -1,0 +1,28 @@
+{
+  "_id": "SHGAk2bK7Gj5OIdm",
+  "name": "Protection",
+  "type": "ritual",
+  "img": "systems/titd/ui/items/ritual.svg",
+  "system": {
+    "ritualType": "protection",
+    "eminence": "",
+    "magnitude": 0,
+    "description": "<p>Your rituals can remove supernatural effects, banish spirits, or protect you against a specific danger or threat. The quality of the ritual needs to be equal to or greater than the tier of the spirit or magnitude of the effect that the ritual is supposed to protect against.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 600,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!SHGAk2bK7Gj5OIdm"
+}

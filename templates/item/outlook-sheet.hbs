@@ -1,0 +1,46 @@
+<form class="{{cssClass}} {{item.type}}" autocomplete="off">
+  <header class="items-header">
+    <img class="item-img" src="{{item.img}}" data-edit="img" title="{{item.name}}" />
+    <div class="header-fields">
+      <h1 class="item-name"><input name="name" type="text" value="{{item.name}}" placeholder="{{localize 'TITD.Item.Name'}}" /></h1>
+      <input class="summary all-width" name="system.summary" type="text" value="{{system.summary}}" placeholder="{{localize 'TITD.Summary'}}" />
+      <div class="brief-info">
+        <div class="prop">
+          <label class="prop-label" for="system.key">{{localize "TITD.Outlooks.Outlook"}}:</label>
+          <select class="clear-select" name="system.key">
+            <option value=""></option>
+            {{selectOptions config.outlooks selected=system.key localize=true}}
+          </select>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="sheet-body">
+    <div class="exp-clues">
+      <h3>{{localize 'TITD.Outlook.Exp'}}:</h3>
+      <input class="all-width" name="system.exp" type="text" value="{{system.exp}}" placeholder="{{localize 'TITD.Playbook.Exp.Placeholder'}}" />
+    </div>
+
+    <div class="eminence-choices">
+      <h3>{{localize 'TITD.Outlook.Eminences'}}:</h3>
+      <div class="grid-4col">
+        {{#each outlookEminenceOptions as |opt|}}
+          <label class="checkbox-label"><input type="checkbox" class="eminence-toggle" data-key="{{opt.key}}" {{#if opt.checked}}checked{{/if}} /> {{localize opt.label}}</label>
+        {{/each}}
+      </div>
+    </div>
+
+    <div class="traits-block linked-items" data-array="traits">
+      <h3>{{localize 'TITD.Outlook.Traits'}}</h3>
+      <p class="hint">{{localize 'TITD.Outlook.TraitsHint'}}</p>
+      <div class="link-block">
+        {{#each system.traits}}
+          {{> "systems/titd/templates/item/parts/linked-item.hbs"}}
+        {{/each}}
+      </div>
+    </div>
+
+    {{> "systems/titd/templates/item/parts/description.hbs"}}
+  </section>
+</form>

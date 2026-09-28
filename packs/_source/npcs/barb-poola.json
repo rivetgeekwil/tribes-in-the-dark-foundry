@@ -1,0 +1,52 @@
+{
+  "_id": "Hf3caobsdwe8LtkT",
+  "_key": "!actors!Hf3caobsdwe8LtkT",
+  "name": "Barb Poola",
+  "type": "npc",
+  "img": "systems/titd/ui/actors/character.svg",
+  "system": {
+    "summary": "A Barren, Barb currently occupies the Agnites' seat on the Grand Council because no other Agnites want to do it. Barb is trying to gain support from the other Councilors, particularly the Evan and Yagan representatives, but she struggles with the other Councilors taking her seriously.",
+    "highlights": "Young, ambitious, overachiever",
+    "category": "tribal",
+    "tribe": "agnite",
+    "outlook": "",
+    "faction": "",
+    "affiliation": "",
+    "factions": [
+      {
+        "id": "PnBOBS4pOG6c7OJG",
+        "uuid": "Compendium.titd.factions.Actor.PnBOBS4pOG6c7OJG",
+        "name": "Agnites"
+      }
+    ],
+    "pcs": [],
+    "cells": [],
+    "cellContact": false,
+    "description": ""
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Barb Poola",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/actors/character-token.svg"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 4000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

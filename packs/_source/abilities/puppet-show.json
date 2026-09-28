@@ -1,0 +1,32 @@
+{
+  "_id": "9shpnnpNuhzWlOt0",
+  "name": "Puppet Show",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/dahlians.png",
+  "system": {
+    "type": "aspect",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p><b>Dahlian Aspect.</b> You can make the target's deepest fears real. Dahlians use this Aspect during Liberation Plays to lend their productions an intensity they could not otherwise. Puppet Show can also be used as a very potent weapon.</p><p>Puppet Show costs <b>4 stress</b> to activate and lasts a few minutes.</p><p>On a successful Synthesis roll, the target is caught in a waking nightmare of their deepest fears. You gain <b>potency</b> for actions related to the target. If used against a PC, they can suffer lesser harm \"Seized by Terror\" (which, of course, can be resisted).</p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 8600,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!9shpnnpNuhzWlOt0"
+}

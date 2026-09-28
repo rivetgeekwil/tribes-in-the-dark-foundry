@@ -1,0 +1,52 @@
+{
+  "_id": "GywdKZBY3Lo3jwuP",
+  "_key": "!actors!GywdKZBY3Lo3jwuP",
+  "name": "Hagbard",
+  "type": "npc",
+  "img": "systems/titd/ui/npcs/ink/hagbard.png",
+  "system": {
+    "summary": "The quintessential Keeper, Hagbard is an explorer and adventurer with a thirst for finding newer and more exotic relics. He frequently organizes expeditions to find undiscovered sites from the World Before on Vimary and in the Outlands.",
+    "highlights": "Clever, impetuous, overconfident",
+    "category": "other",
+    "tribe": "",
+    "outlook": "",
+    "faction": "Keepers",
+    "affiliation": "",
+    "factions": [
+      {
+        "id": "lehgNMY5Qw2vnv8n",
+        "uuid": "Compendium.titd.factions.Actor.lehgNMY5Qw2vnv8n",
+        "name": "Keepers"
+      }
+    ],
+    "pcs": [],
+    "cells": [],
+    "cellContact": false,
+    "description": ""
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Hagbard",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/npcs/hagbard.png"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

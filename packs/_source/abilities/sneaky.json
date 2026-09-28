@@ -1,0 +1,34 @@
+{
+  "_id": "ciCd2CjhdLyfCqEz",
+  "name": "Sneaky",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/agnites.png",
+  "system": {
+    "type": "special",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p>When you gather information without drawing attention to yourself, you have <b>+1 effect</b>. When you find and prepare a place to hide, you get <b>+1d</b> to rolls to avoid being seen.</p><p><em>Do people simply overlook you when you're around, or are you naturally good at being stealthy?</em></p>",
+    "variants": {
+      "challenge": "<p>When you Gather Information without drawing attention to yourself, you get detailed answers to these questions: <i>What's the safest way to approach this situation? What is the best escape route? What person or thing is the weak link in this situation?</i> When you find and prepare a place to hide, you gain a <b>+1d bonus</b> to your rolls.</p><p><em>Do people simply overlook you when you're around, or are you naturally good at being stealthy?</em></p>"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 800,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!ciCd2CjhdLyfCqEz"
+}

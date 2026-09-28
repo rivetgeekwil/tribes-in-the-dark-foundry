@@ -1,0 +1,219 @@
+{
+  "_id": "2esKhWos8iCB65oa",
+  "name": "Fallen Evan",
+  "type": "playbook",
+  "img": "systems/titd/ui/playbooks/fallen-evan.png",
+  "system": {
+    "tribe": "evan",
+    "actions": {
+      "consort": 1,
+      "dream": 1,
+      "hunt": 1
+    },
+    "eminences": [
+      "empathy",
+      "life"
+    ],
+    "backgrounds": [
+      {
+        "name": "Matron",
+        "bonuses": "Consort +1, Dream +1, Influence +1",
+        "ability": "Shepherd",
+        "description": "Each Evan family and clan has a Matron at its head. They are the day-to-day leaders of the tribe."
+      },
+      {
+        "name": "Nanny",
+        "bonuses": "Fight +1, Force +1, Hunt +1",
+        "ability": "Mother Bear",
+        "description": "Hunters and protectors, Nannies work in the fields alongside the Tenders but are always ready to spring into action to protect their charges."
+      },
+      {
+        "name": "Nurse",
+        "bonuses": "Finesse +2, Study +1",
+        "ability": "Comfort",
+        "description": "Nurses are healers, midwives, and counselors."
+      },
+      {
+        "name": "Shaman",
+        "bonuses": "Dream +1, Influence +2",
+        "ability": "Synthesis",
+        "description": "Spiritual leaders chosen by Eva for their aptitude in Dream and Synthesis."
+      },
+      {
+        "name": "Tender",
+        "bonuses": "Force +2, Finesse +1",
+        "ability": "Robust",
+        "description": "Able-bodied and hard-working, Tenders work the fields and perform other skilled labor required by the Tribe."
+      }
+    ],
+    "abilities": [
+      {
+        "id": "FnmWjSTtbuwDQiwg",
+        "uuid": "Compendium.titd.abilities.Item.FnmWjSTtbuwDQiwg",
+        "name": "Comfort",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "ISYLHHyYU0RpIUPF",
+        "uuid": "Compendium.titd.abilities.Item.ISYLHHyYU0RpIUPF",
+        "name": "Mother Bear",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "K8EvcQsG84sUA1Bl",
+        "uuid": "Compendium.titd.abilities.Item.K8EvcQsG84sUA1Bl",
+        "name": "Nature's Bounty",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "ME8WK4ndGKWBc8ag",
+        "uuid": "Compendium.titd.abilities.Item.ME8WK4ndGKWBc8ag",
+        "name": "Robust",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "HArg7pMIYE1tLdw5",
+        "uuid": "Compendium.titd.abilities.Item.HArg7pMIYE1tLdw5",
+        "name": "Shepherd",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "dHoz5Qjwx1S6VbPh",
+        "uuid": "Compendium.titd.abilities.Item.dHoz5Qjwx1S6VbPh",
+        "name": "Wild Spirit",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "lpyzUvqX0furlkEn",
+        "uuid": "Compendium.titd.abilities.Item.lpyzUvqX0furlkEn",
+        "name": "Z'bri Hunter",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "zMSBhUmqCIbCR6lJ",
+        "uuid": "Compendium.titd.abilities.Item.zMSBhUmqCIbCR6lJ",
+        "name": "Synthesis",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      }
+    ],
+    "inventory": [
+      {
+        "id": "Xu8mCnGetDoDXcJ6",
+        "uuid": "Compendium.titd.gear.Item.Xu8mCnGetDoDXcJ6",
+        "name": "Camouflage Gear",
+        "type": "gear",
+        "title": "gear",
+        "docType": "Item"
+      },
+      {
+        "id": "EQRRTpi9hhhrI2yA",
+        "uuid": "Compendium.titd.gear.Item.EQRRTpi9hhhrI2yA",
+        "name": "Farming Implements",
+        "type": "gear",
+        "title": "gear",
+        "docType": "Item"
+      },
+      {
+        "id": "RkmFvLX1EOB3qsVr",
+        "uuid": "Compendium.titd.gear.Item.RkmFvLX1EOB3qsVr",
+        "name": "Evan Token",
+        "type": "gear",
+        "title": "gear",
+        "docType": "Item"
+      },
+      {
+        "id": "umydRra5ojxuS9j4",
+        "uuid": "Compendium.titd.gear.Item.umydRra5ojxuS9j4",
+        "name": "Hunting Companion",
+        "type": "gear",
+        "title": "gear",
+        "docType": "Item"
+      },
+      {
+        "id": "Sq33yi55cTXouE5F",
+        "uuid": "Compendium.titd.gear.Item.Sq33yi55cTXouE5F",
+        "name": "Medicine Satchel",
+        "type": "gear",
+        "title": "gear",
+        "docType": "Item"
+      }
+    ],
+    "contacts": [
+      {
+        "id": "DyV4RgqHDMUii5zb",
+        "uuid": "Compendium.titd.npcs.Actor.DyV4RgqHDMUii5zb",
+        "name": "Barber",
+        "type": "npc",
+        "title": "npc",
+        "docType": "Actor"
+      },
+      {
+        "id": "MM7EhlIbxhJrgKmG",
+        "uuid": "Compendium.titd.npcs.Actor.MM7EhlIbxhJrgKmG",
+        "name": "Cora Moira'on",
+        "type": "npc",
+        "title": "npc",
+        "docType": "Actor"
+      },
+      {
+        "id": "mFBERbiobmdIOYRt",
+        "uuid": "Compendium.titd.npcs.Actor.mFBERbiobmdIOYRt",
+        "name": "Mari-Anne Melina",
+        "type": "npc",
+        "title": "npc",
+        "docType": "Actor"
+      },
+      {
+        "id": "IUQxA5njC2dMfvcD",
+        "uuid": "Compendium.titd.npcs.Actor.IUQxA5njC2dMfvcD",
+        "name": "Red Cub",
+        "type": "npc",
+        "title": "npc",
+        "docType": "Actor"
+      },
+      {
+        "id": "wXJ9s9nAToC5AARC",
+        "uuid": "Compendium.titd.npcs.Actor.wXJ9s9nAToC5AARC",
+        "name": "Wind-Chaser",
+        "type": "npc",
+        "title": "npc",
+        "docType": "Actor"
+      }
+    ],
+    "summary": "A caretaker and hard worker",
+    "exp": "You addressed a challenge with empathy or teamwork.",
+    "description": "<p>Evans connect to their Eminences of Empathy and Life not only through their Fatima, Eva the Mother, but through their way of life. Evans are the farmers, healers, and midwives of the Tribes. Hard workers and very sociable, among the other Tribes Evans are often seen as busybodies and meddlers. Evans believe others need their guidance, and they aren't shy about letting them know.</p><p>Failure to nurture and cherish life is perhaps the greatest crime for an Evan. Killing without reason, torture, and any behavior considered \"unnatural\" are common grounds for Banishment. Eva demands obedience from her children, and rebellion is met with severe consequences.</p><p><em>You've spent your entire life knowing your family, clan, Tribe, and Eva herself were watching over you. Absent that safety net, are you the one seeking the safety of your Cell or trying to provide it?</em></p><p><strong>XP trigger:</strong> When you play a Fallen Evan, you earn XP when you address a challenge with empathy or teamwork. Find ways to bring people together or help them through difficult times. Your solutions and advice are for their own good, even if they don't realize it.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 300,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!2esKhWos8iCB65oa"
+}

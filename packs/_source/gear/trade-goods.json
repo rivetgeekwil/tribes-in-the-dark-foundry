@@ -1,0 +1,35 @@
+{
+  "_id": "0F4Sf4ci3qBShGLA",
+  "name": "Trade Goods",
+  "type": "gear",
+  "img": "systems/titd/ui/gear/gear.svg",
+  "system": {
+    "type": "playbook",
+    "category": "gear",
+    "fine": false,
+    "loadout": 1,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "equipped": false,
+    "broken": false,
+    "description": "<p>A bundle of furs, beads, dried herbs, or small crafted trinkets. Leox traders and Eastern Hills clans use these to grease every negotiation. <em>What's the one item in this bundle you'd never actually part with?</em></p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 8100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!0F4Sf4ci3qBShGLA"
+}

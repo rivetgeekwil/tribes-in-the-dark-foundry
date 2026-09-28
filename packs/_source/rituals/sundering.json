@@ -1,0 +1,28 @@
+{
+  "_id": "iSSntOF6Ba3FWdA8",
+  "name": "Sundering",
+  "type": "ritual",
+  "img": "systems/titd/ui/items/ritual.svg",
+  "system": {
+    "ritualType": "sundering",
+    "eminence": "",
+    "magnitude": 0,
+    "description": "<p>You can perform rituals that manifest a single Sundering effect. Performing these rituals is not without consequences, and only a Z'bri boon can grant knowledge of a Sundering ritual.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 900,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!iSSntOF6Ba3FWdA8"
+}

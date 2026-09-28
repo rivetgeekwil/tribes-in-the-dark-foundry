@@ -1,0 +1,24 @@
+<form class="settings">
+  <div class="general-settings grid-2col">
+    <div>
+      <label for="system.tier.max">{{localize "TITD.Cell.Settings.TierMax"}}:</label>
+      <input class="clear-input" type="number" name="system.tier.max" value="{{system.tier.max}}" min="1" />
+    </div>
+    <div>
+      <label for="system.resources.max">{{localize "TITD.Cell.Settings.ResourcesMax"}}:</label>
+      <input class="clear-input" type="number" name="system.resources.max" value="{{system.resources.max}}" min="1" max="12" />
+    </div>
+  </div>
+
+  <h3>{{localize "TITD.Cell.Settings.FocusMax"}}</h3>
+  <div class="grid-4col">
+    {{#each system.focuses as |focus key|}}
+      <div>
+        <label>{{getLocalize "TITD.Cell.Focuses." key}}:</label>
+        <input class="clear-input" type="number" name="system.focuses.{{key}}.max" value="{{focus.max}}" min="1" />
+      </div>
+    {{/each}}
+  </div>
+
+  <button type="submit"><i class="fa-solid fa-check"></i> {{localize "TITD.Settings.Submit"}}</button>
+</form>

@@ -1,0 +1,34 @@
+{
+  "_id": "CSiRYCKetW6630Uv",
+  "name": "Hard to Kill",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/joanites.png",
+  "system": {
+    "type": "special",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p>Reduce the <b>penalties from harm by one level</b>. The actual level of harm remains, and fatal harm is still fatal. Severe harm doesn't incapacitate you; instead, you take -1d to your rolls, as if it were moderate harm. Moderate harm affects you as if it were lesser harm, and lesser harm does not affect you. You still must recover the actual harm level taken.</p><p><em>What keeps you standing when others would fall? Is it sheer toughness, stubborn will, or the refusal to die before your work is done?</em></p>",
+    "variants": {
+      "harm": "<p>Permanently mark <b>one tick on your healing clock</b>. When you suffer a mortal wound, you may <b>mark 3 Stress to stabilize it</b> and stay alive.</p><p><em>What keeps you standing when others would fall? Is it sheer toughness, stubborn will, or the refusal to die before your work is done?</em></p>"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 2600,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!CSiRYCKetW6630Uv"
+}

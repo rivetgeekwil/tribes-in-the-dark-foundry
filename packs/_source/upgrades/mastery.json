@@ -1,0 +1,35 @@
+{
+  "_id": "09DSVThJH2DojYHC",
+  "name": "Mastery",
+  "type": "upgrade",
+  "img": "systems/titd/ui/items/upgrade.svg",
+  "system": {
+    "focus": "sanctuary",
+    "key": "mastery",
+    "group": "",
+    "boxes": {
+      "value": 0,
+      "max": 1
+    },
+    "description": "<p>Your characters' maximum action ratings increase from 3 to 4. While this box is marked, the fourth action dot on each linked Fallen's sheet is unlocked.</p>",
+    "variants": {
+      "downtime": "<p>Your characters' maximum action ratings increase from 3 to 4, and the Training upgrades provide a <b>quality 4 instructor</b>. While this box is marked, the fourth action dot on each linked Fallen's sheet is unlocked.</p>"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 44,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!09DSVThJH2DojYHC"
+}

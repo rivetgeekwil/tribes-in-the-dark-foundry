@@ -1,0 +1,459 @@
+{
+  "_id": "1FIjhhIoK2d9tj44",
+  "_key": "!actors!1FIjhhIoK2d9tj44",
+  "name": "Doomsayers",
+  "type": "faction",
+  "img": "systems/titd/ui/factions/ink/doomsayers.png",
+  "system": {
+    "tier": {
+      "value": 0,
+      "max": 6
+    },
+    "hold": "strong",
+    "type": "outlook",
+    "summary": "Advisers, priests, prophets, and historians of the Fallen, preoccupied with Joshua's prophecy",
+    "status": 0,
+    "favor": {
+      "value": 0,
+      "max": 9
+    },
+    "isOutlook": true,
+    "countsForCellTier": true,
+    "tracks": [],
+    "requires": "",
+    "advancement": {
+      "tier1": 0,
+      "tier2": 0,
+      "tier3": 0,
+      "tier4": 0
+    },
+    "territory": {
+      "value": "",
+      "show": false
+    },
+    "assets": {
+      "value": "",
+      "show": false
+    },
+    "quirks": {
+      "value": "",
+      "show": false
+    },
+    "members": [
+      {
+        "id": "82CuLeAXDofTfBoa",
+        "uuid": "Compendium.titd.npcs.Actor.82CuLeAXDofTfBoa",
+        "name": "Petra",
+        "show": false
+      },
+      {
+        "id": "MM7EhlIbxhJrgKmG",
+        "uuid": "Compendium.titd.npcs.Actor.MM7EhlIbxhJrgKmG",
+        "name": "Cora Moira'on",
+        "show": false
+      },
+      {
+        "id": "zeolEV0DgF3uabv4",
+        "uuid": "Compendium.titd.npcs.Actor.zeolEV0DgF3uabv4",
+        "name": "Havark",
+        "show": false
+      },
+      {
+        "id": "IwWepoXVhjAIASsh",
+        "uuid": "Compendium.titd.npcs.Actor.IwWepoXVhjAIASsh",
+        "name": "Veruka the Wraith",
+        "show": false
+      },
+      {
+        "id": "u9Ripf5PRhVQenZJ",
+        "uuid": "Compendium.titd.npcs.Actor.u9Ripf5PRhVQenZJ",
+        "name": "Jonhur the Chosen",
+        "show": false
+      },
+      {
+        "id": "kp8TZChWB2o4WZSh",
+        "uuid": "Compendium.titd.npcs.Actor.kp8TZChWB2o4WZSh",
+        "name": "Chevon the Deranged",
+        "show": false
+      }
+    ],
+    "relatedFactions": [],
+    "goals": [],
+    "situation": "",
+    "description": "<p>The Doomsayers are the smallest Outlook. They are the Fallen's advisers, priests, prophets, counselors, and historians, preoccupied with prophecy and the future, spending much of their time debating and interpreting the prophecy of Joshua.</p><p><b>Eminences:</b> Mystery or Shadow.</p>"
+  },
+  "items": [
+    {
+      "_id": "FI6iRQLgLLfraJN9",
+      "name": "+1 Barter",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Doomsayers",
+        "level": 1,
+        "active": false,
+        "description": "<p>The Cell gains 1 barter.</p>",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!1FIjhhIoK2d9tj44.FI6iRQLgLLfraJN9"
+    },
+    {
+      "_id": "5MjPxXcWWufL4uiq",
+      "name": "Doomsayer PCs check a new Outlook trait",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Doomsayers",
+        "level": 1,
+        "active": false,
+        "description": "<p>Each Doomsayer PC in the Cell may choose an additional Outlook trait.</p>",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 200,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!1FIjhhIoK2d9tj44.5MjPxXcWWufL4uiq"
+    },
+    {
+      "_id": "NWNHiQpoOLO0Lhp5",
+      "name": "+1d engagement on quests involving Joshua's prophecy",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Doomsayers",
+        "level": 1,
+        "active": false,
+        "description": "",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 300,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!1FIjhhIoK2d9tj44.NWNHiQpoOLO0Lhp5"
+    },
+    {
+      "_id": "nfeGxBUdPhkDCz5Z",
+      "name": "+2 Barter",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Doomsayers",
+        "level": 2,
+        "active": false,
+        "description": "<p>The Cell gains 2 barter.</p>",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 400,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!1FIjhhIoK2d9tj44.nfeGxBUdPhkDCz5Z"
+    },
+    {
+      "_id": "OgWaHmwDmR52dGRO",
+      "name": "+1d to gather information from spirits or summoning rituals",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Doomsayers",
+        "level": 2,
+        "active": false,
+        "description": "",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 500,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!1FIjhhIoK2d9tj44.OgWaHmwDmR52dGRO"
+    },
+    {
+      "_id": "NbXFVJkEbprNglOb",
+      "name": "Gain a ritual under the Vision Focus",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Doomsayers",
+        "level": 2,
+        "active": false,
+        "description": "",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 600,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!1FIjhhIoK2d9tj44.NbXFVJkEbprNglOb"
+    },
+    {
+      "_id": "6KokwWMOwF7ES1Zp",
+      "name": "+3 Barter",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Doomsayers",
+        "level": 3,
+        "active": false,
+        "description": "<p>The Cell gains 3 barter.</p>",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 700,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!1FIjhhIoK2d9tj44.6KokwWMOwF7ES1Zp"
+    },
+    {
+      "_id": "Ya1W3upEC2bSFS3D",
+      "name": "Gain a new adept cadre",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Doomsayers",
+        "level": 3,
+        "active": false,
+        "description": "",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 800,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!1FIjhhIoK2d9tj44.Ya1W3upEC2bSFS3D"
+    },
+    {
+      "_id": "FQKO4QKwb3gCOXCt",
+      "name": "1 additional Eminence use per session",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Doomsayers",
+        "level": 3,
+        "active": false,
+        "description": "",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 900,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!1FIjhhIoK2d9tj44.FQKO4QKwb3gCOXCt"
+    },
+    {
+      "_id": "Bpb5OwIuZ9fofVCU",
+      "name": "+4 Barter",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Doomsayers",
+        "level": 4,
+        "active": false,
+        "description": "<p>The Cell gains 4 barter.</p>",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 1000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!1FIjhhIoK2d9tj44.Bpb5OwIuZ9fofVCU"
+    },
+    {
+      "_id": "vSXTgj45OV0VI53W",
+      "name": "+1 max Synthesis magnitude",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Doomsayers",
+        "level": 4,
+        "active": false,
+        "description": "",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 1100,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!1FIjhhIoK2d9tj44.vSXTgj45OV0VI53W"
+    },
+    {
+      "_id": "aT8obu1VMsAc5p9Z",
+      "name": "Doomsayer PCs get one free push per session",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Doomsayers",
+        "level": 4,
+        "active": false,
+        "description": "<p>All Doomsayer PCs get one free push per session when using an Outlook Eminence, and can change an Eminence to Mystery or Shadow.</p>",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 1200,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!1FIjhhIoK2d9tj44.aT8obu1VMsAc5p9Z"
+    }
+  ],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Doomsayers",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/factions/doomsayers.png"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

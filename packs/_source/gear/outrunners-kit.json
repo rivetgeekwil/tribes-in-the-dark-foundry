@@ -1,0 +1,35 @@
+{
+  "_id": "dATlrqW48Q1meSoI",
+  "name": "Outrunner's Kit",
+  "type": "gear",
+  "img": "systems/titd/ui/gear/tool.svg",
+  "system": {
+    "type": "playbook",
+    "category": "tool",
+    "fine": false,
+    "loadout": 1,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "equipped": false,
+    "broken": false,
+    "description": "<p>A battered satchel containing the tools of a Joshuan pathfinder—hand-drawn maps, a sighting glass, a knotted cord for measuring distance, and charcoal sticks for sketching terrain. An experienced Outrunner can read another's trail markers like a language, and the routes they chart through the Outlands are among the Joshuans' most closely guarded secrets. <em>What's the most dangerous route you've mapped?</em></p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 5600,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!dATlrqW48Q1meSoI"
+}

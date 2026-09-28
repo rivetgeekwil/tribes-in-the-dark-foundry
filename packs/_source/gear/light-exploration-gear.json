@@ -1,0 +1,35 @@
+{
+  "_id": "zff9RCM010wvlvPB",
+  "name": "Light Exploration Gear",
+  "type": "gear",
+  "img": "systems/titd/ui/gear/tool.svg",
+  "system": {
+    "type": "playbook",
+    "category": "tool",
+    "fine": false,
+    "loadout": 1,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "equipped": false,
+    "broken": false,
+    "description": "<p>Light rope, pitons, mallet, small steel pry-bar, folding grapnel, and reusable light source. <em>What is the most memorable place you have explored?</em></p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 4700,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!zff9RCM010wvlvPB"
+}

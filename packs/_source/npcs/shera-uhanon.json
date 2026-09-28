@@ -1,0 +1,52 @@
+{
+  "_id": "7dBve2uqVQRi8eMy",
+  "_key": "!actors!7dBve2uqVQRi8eMy",
+  "name": "Shera Uhan'on",
+  "type": "npc",
+  "img": "systems/titd/ui/actors/character.svg",
+  "system": {
+    "summary": "A prominent and highly respected Templar, Shera feels that her Tribe has lost its way. She is part of an inquisition dedicated to rooting out traitors who have forsaken their duty to their Tribe and Joan. With her partner Valerie Ben'on, she wants to rid the Tribe of dishonorable elements and rekindle Joan's purpose by mounting a Crusade against the Z'bri.",
+    "highlights": "Deadly, passionate, charismatic",
+    "category": "tribal",
+    "tribe": "joanite",
+    "outlook": "",
+    "faction": "",
+    "affiliation": "",
+    "factions": [
+      {
+        "id": "GIfeRpdW9eJcv7fB",
+        "uuid": "Compendium.titd.factions.Actor.GIfeRpdW9eJcv7fB",
+        "name": "Joanites"
+      }
+    ],
+    "pcs": [],
+    "cells": [],
+    "cellContact": false,
+    "description": ""
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Shera Uhan'on",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/actors/character-token.svg"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 4700,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

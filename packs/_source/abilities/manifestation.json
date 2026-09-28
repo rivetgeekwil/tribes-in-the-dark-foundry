@@ -1,0 +1,32 @@
+{
+  "_id": "Z75ffCl62ri45NFI",
+  "name": "Manifestation",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/magdalites.png",
+  "system": {
+    "type": "aspect",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p><b>Magdalite Aspect.</b> You can change your physical characteristics. This can be anything from small tweaks to your appearance, to a complete change of appearance, mannerisms, gait, voice, etc. You can take on the appearance of someone you know, or a completely fictitious person.</p><p>Manifestation costs <b>4 stress</b> to activate and lasts for a scene. The Aspect has an additional stress cost based on how extensive the appearance changes are.</p><ul><li><b>+0 stress:</b> Hiding, changing, or adding minor features such as small tattoos, blemishes, etc., or changing eye, hair, or skin color.</li><li><b>+1 stress:</b> Making major changes such as changing facial features, multiple tattoos, or increasing or decreasing height or weight.</li><li><b>+2 stress:</b> Changing physical characteristics (appearance, voice, posture, body language, etc.) to someone you know intimately (a family member, close friend, lover, etc.).</li><li><b>+3 stress:</b> Changing physical characteristics to match someone you have only seen a few times.</li><li><b>+4 stress:</b> Changing physical characteristics into a completely new person.</li></ul><p>On a successful Synthesis roll, you take on the appearance, voice, gait, and mannerisms of your chosen subject. Gain <b>potency on Influence, Consort, Trick, and Finesse</b> rolls that rely on the disguise. On a mixed result for the Synthesis roll, the disguise has obvious flaws that limit the effect level of actions you take when under scrutiny. Potential consequences of the actions you take include others becoming suspicious or seeing through the disguise. Manifestation doesn't grant any special knowledge about <em>how</em> to act like the chosen target.</p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 9500,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!Z75ffCl62ri45NFI"
+}

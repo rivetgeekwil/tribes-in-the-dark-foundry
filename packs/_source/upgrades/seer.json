@@ -1,0 +1,33 @@
+{
+  "_id": "KAEhJESth7SuTEzY",
+  "name": "Seer",
+  "type": "upgrade",
+  "img": "systems/titd/ui/items/upgrade.svg",
+  "system": {
+    "focus": "vision",
+    "key": "",
+    "group": "Adepts",
+    "boxes": {
+      "value": 0,
+      "max": 2
+    },
+    "description": "<p>Your Cell has an NPC member who is an <b>Expert</b>: a Seer can interpret omens, prophecies, and portents. Each Adept costs two upgrades.</p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 12,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!KAEhJESth7SuTEzY"
+}

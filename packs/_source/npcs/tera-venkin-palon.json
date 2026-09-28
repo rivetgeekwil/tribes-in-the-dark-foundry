@@ -1,0 +1,52 @@
+{
+  "_id": "moDHyoPAJWOMVqjQ",
+  "_key": "!actors!moDHyoPAJWOMVqjQ",
+  "name": "Tera Venkin Pal'on",
+  "type": "npc",
+  "img": "systems/titd/ui/actors/character.svg",
+  "system": {
+    "summary": "A close friend and ally of Benjamin Ari'on's, Tera is an ardent believer that most Fallen do not deserve the treatment that they have received. She secretly undertakes a dangerous journey every new moon to tend to the sick and injured in Hom.",
+    "highlights": "Compassionate, idealistic, a martyr",
+    "category": "tribal",
+    "tribe": "evan",
+    "outlook": "",
+    "faction": "",
+    "affiliation": "",
+    "factions": [
+      {
+        "id": "VrhGfcQhAEZAT0fh",
+        "uuid": "Compendium.titd.factions.Actor.VrhGfcQhAEZAT0fh",
+        "name": "Evans"
+      }
+    ],
+    "pcs": [],
+    "cells": [],
+    "cellContact": false,
+    "description": ""
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Tera Venkin Pal'on",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/actors/character-token.svg"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 4500,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

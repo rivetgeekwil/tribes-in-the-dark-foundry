@@ -1,0 +1,34 @@
+{
+  "_id": "npCSS7xpAUSObKbn",
+  "name": "Second Sight",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/yagans.png",
+  "system": {
+    "type": "special",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p>You are always aware of spirits and the spirit world around you. Take <b>+1d when you gather information about the spirit world</b>. Your awareness of the spirits around you and the state of the spirit world is constant. Even with entities that can shroud their presence, you may be able to pick up signs of their presence or passage. This ability does not apply to the Z'bri or things that have been created or corrupted by them.</p><p><em>How do spirits appear to you? How do you distinguish helpful spirits from harmful ones?</em></p>",
+    "variants": {
+      "challenge": "<p>You're always aware of supernatural entities in your presence. When you Gather Information about spirits, you can ask and get detailed answers to these questions: <i>What kind of supernatural forces are here? What should I do to avoid, neutralize or control them? If I sense recent traces of living beings' spirits here, what do I see them doing? Can I easily sense who they are and where they've gone, or are they somehow obscured?</i></p><p><em>How do spirits appear to you? How do you distinguish helpful spirits from harmful ones?</em></p>"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 4800,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!npCSS7xpAUSObKbn"
+}

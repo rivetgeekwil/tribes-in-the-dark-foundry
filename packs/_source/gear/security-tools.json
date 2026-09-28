@@ -1,0 +1,35 @@
+{
+  "_id": "2qEQvb7YOEPoX4KD",
+  "name": "Security Tools",
+  "type": "gear",
+  "img": "systems/titd/ui/gear/tool.svg",
+  "system": {
+    "type": "playbook",
+    "category": "tool",
+    "fine": false,
+    "loadout": 1,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "equipped": false,
+    "broken": false,
+    "description": "<p><em>Keeper basic gear.</em> Compact lock picks; wax or putty for impression casting; listening device for hearing tumblers click; compact pliers and screwdrivers. Used to crack World Before locks.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 7300,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!2qEQvb7YOEPoX4KD"
+}

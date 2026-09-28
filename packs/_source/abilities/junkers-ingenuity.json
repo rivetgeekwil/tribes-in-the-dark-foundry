@@ -1,0 +1,32 @@
+{
+  "_id": "IJepaZLa7lHLBMyR",
+  "name": "Junker's Ingenuity",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/keepers.png",
+  "system": {
+    "type": "special",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p>When you <b>push yourself</b> on a Craft roll to repair or improvise devices from salvaged components, choose an additional benefit from the following: the device functions better than expected — the device remains functional for longer than expected — the device has a further beneficial effect beyond the intended purpose (but still appropriate for the device's purpose).</p><p><em>What's the most surprising thing you ever built that worked anyway? Who taught you that nothing is ever truly broken?</em></p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 5900,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!IJepaZLa7lHLBMyR"
+}

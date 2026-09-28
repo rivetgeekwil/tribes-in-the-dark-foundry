@@ -1,0 +1,34 @@
+{
+  "_id": "kCMOO5zGa5g0ATBW",
+  "name": "Mastermind",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/terashebans.png",
+  "system": {
+    "type": "special",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p>You are adept at putting together far-reaching or complex plans. Expend your <b>special armor</b> to gain <b>+1 result level</b> (a 1-3 becomes a 4-5, etc.) on engagement rolls or to assist a teammate.</p><p><em>When has your planning saved the Cell, or failed them? How do you deal with the unexpected?</em></p>",
+    "variants": {
+      "challenge": "<p>You are adept at putting together far-reaching or complex plans. Each downtime phase, you can choose to: remove one additional tick from an entanglement clock, or add a tick to a side job or long-term project without using a downtime activity. When participating in a group action, take <b>+1d to a challenge roll</b>; this can be applied to another player's roll.</p><p><em>When has your planning saved the Cell, or failed them? How do you deal with the unexpected?</em></p>"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 4000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!kCMOO5zGa5g0ATBW"
+}

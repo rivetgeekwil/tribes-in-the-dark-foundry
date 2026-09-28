@@ -1,0 +1,67 @@
+{
+  "_id": "UA3A7FJLJeHwIDG7",
+  "name": "Lightbringer",
+  "type": "outlook",
+  "img": "systems/titd/ui/items/outlook.svg",
+  "system": {
+    "key": "lightbringer",
+    "eminences": [
+      "conviction",
+      "unity"
+    ],
+    "traits": [
+      {
+        "id": "hfRH7cEWpbFNJdZq",
+        "uuid": "Compendium.titd.traits.Item.hfRH7cEWpbFNJdZq",
+        "name": "Beacon (Lightbringer)",
+        "type": "trait",
+        "title": "trait",
+        "docType": "Item"
+      },
+      {
+        "id": "vdyU3yxHmqjYehHH",
+        "uuid": "Compendium.titd.traits.Item.vdyU3yxHmqjYehHH",
+        "name": "Connected (Lightbringer)",
+        "type": "trait",
+        "title": "trait",
+        "docType": "Item"
+      },
+      {
+        "id": "kX2ghk8CSYJ9ikd1",
+        "uuid": "Compendium.titd.traits.Item.kX2ghk8CSYJ9ikd1",
+        "name": "Motivator (Lightbringer)",
+        "type": "trait",
+        "title": "trait",
+        "docType": "Item"
+      },
+      {
+        "id": "dYNYdPYRX57n125H",
+        "uuid": "Compendium.titd.traits.Item.dYNYdPYRX57n125H",
+        "name": "Political (Lightbringer)",
+        "type": "trait",
+        "title": "trait",
+        "docType": "Item"
+      }
+    ],
+    "summary": "Leaders, idealists, community builders, and organizers of the Fallen",
+    "exp": "When you get others to do what you want, mark an XP.",
+    "description": "<p>Lightbringers are the leaders, idealists, community builders, and organizers of the Fallen. They believe the Fallen must cooperate to fulfill their potential and build a new, better society. Most ardently believe in a future where the Fallen stand on their own as legitimate, independent equals to the Tribes, but there are those among the Lightbringers who are power-hungry and Machiavellian.</p><p><b>Eminences:</b> Conviction or Unity.</p><p><b>XP Trigger:</b> When you get others to do what you want, mark an XP.</p><p>Choose Lightbringer if you want to inspire and lead others.</p>",
+    "requires": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 400,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!UA3A7FJLJeHwIDG7"
+}

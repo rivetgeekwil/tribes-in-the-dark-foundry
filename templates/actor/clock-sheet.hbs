@@ -1,0 +1,34 @@
+<form class="{{cssClass}} {{actor.type}}" autocomplete="off">
+  <header class="sheet-header">
+    <h2 class="clock-name">
+      <input class="clear-input" name="name" type="text" value="{{actor.name}}" placeholder="{{localize 'TITD.Item.Name'}}" />
+    </h2>
+
+    <div class="clock-img-block">
+      <img class="clock-img" src="{{actor.img}}" title="{{localize 'TITD.Clock.ImgHint'}}" />
+    </div>
+    <div class="clock-controls">
+      <a class="clock-untick" title="{{localize 'TITD.Clock.Untick'}}"><i class="fas fa-minus"></i></a>
+      <a class="clock-tick" title="{{localize 'TITD.Clock.Tick'}}"><i class="fas fa-plus"></i></a>
+      <a class="clock-clear" title="{{localize 'TITD.Clock.Clear'}}"><i class="fas fa-rotate-left"></i></a>
+    </div>
+
+    <div class="clock-info grid-2col">
+      <div class="filled">
+        <label for="system.progress.value">{{localize "TITD.Clock.Filled"}}:</label>
+        <input class="clear-input" name="system.progress.value" type="number" min="0" max="{{system.progress.max}}" value="{{system.progress.value}}" />
+      </div>
+      <div class="size">
+        <label for="system.progress.max">{{localize "TITD.Clock.Size"}}:</label>
+        <select class="clear-select" name="system.progress.max">
+          {{selectOptions config.clockTypes selected=system.progress.max}}
+        </select>
+      </div>
+    </div>
+  </header>
+
+  <section class="sheet-body">
+    <hr />
+    {{editor enrichedDescription target="system.description" button=true engine="prosemirror" editable=editable collaborate=true}}
+  </section>
+</form>

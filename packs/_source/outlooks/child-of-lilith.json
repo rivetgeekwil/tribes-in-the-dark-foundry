@@ -1,0 +1,67 @@
+{
+  "_id": "XxqH8OPKuCACXnIP",
+  "name": "Child of Lilith",
+  "type": "outlook",
+  "img": "systems/titd/ui/items/outlook.svg",
+  "system": {
+    "key": "lilith",
+    "eminences": [
+      "force",
+      "vengeance"
+    ],
+    "traits": [
+      {
+        "id": "HEaBH1zPPYBJ8elv",
+        "uuid": "Compendium.titd.traits.Item.HEaBH1zPPYBJ8elv",
+        "name": "Branded (Child of Lilith)",
+        "type": "trait",
+        "title": "trait",
+        "docType": "Item"
+      },
+      {
+        "id": "zsA1upoAeTEPthbi",
+        "uuid": "Compendium.titd.traits.Item.zsA1upoAeTEPthbi",
+        "name": "Builder (Child of Lilith)",
+        "type": "trait",
+        "title": "trait",
+        "docType": "Item"
+      },
+      {
+        "id": "O2uLazcrJoQ9VnDC",
+        "uuid": "Compendium.titd.traits.Item.O2uLazcrJoQ9VnDC",
+        "name": "Steadfast (Child of Lilith)",
+        "type": "trait",
+        "title": "trait",
+        "docType": "Item"
+      },
+      {
+        "id": "DCPmEcGqSOvFkkoH",
+        "uuid": "Compendium.titd.traits.Item.DCPmEcGqSOvFkkoH",
+        "name": "Wrathful (Child of Lilith)",
+        "type": "trait",
+        "title": "trait",
+        "docType": "Item"
+      }
+    ],
+    "summary": "Philosopher-warriors who follow Lilith the Liberator, sworn to destroy the Z'bri and build the Eighth Tribe into a nation",
+    "exp": "Mark XP when you channel your rage toward freeing the Fallen or breaking the Z'bri.",
+    "description": "<p>The Children of Lilith are followers of Lilith the Liberator. They form a kind of philosopher-warrior class among the Fallen, drawing on both Lilith's and Joshua's natures, with a burning hatred for the Z'bri and a desire to build the Eighth Tribe into a nation of its own.</p><p>The Children of Lilith do not have a separate playbook; instead, they provide a fifth Outlook choice. Should you choose to include the Children of Lilith in your game, the Outlook becomes available for new characters or for existing characters to change to, once the Children of Lilith faction has been established in the fiction.</p><p><b>Eminences:</b> Force or Vengeance. Force involves all aspects of physical force, including strength, power, and even electrical force. Vengeance is cold and calculating, and always personal, a need for retribution that stokes the inner fire needed to bring it to fruition.</p><p><b>XP Trigger:</b> Mark XP when you channel your rage toward freeing the Fallen or breaking the Z'bri.</p><p>Choose Child of Lilith if you want to carry Joshua's fury against the Z'bri and build a Fallen nation.</p>",
+    "requires": "childrenOfLilith"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 500,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!XxqH8OPKuCACXnIP"
+}

@@ -1,0 +1,35 @@
+{
+  "_id": "OM1h9kp9eBjEoTQx",
+  "name": "Fine Bone Item",
+  "type": "gear",
+  "img": "systems/titd/ui/gear/gear.svg",
+  "system": {
+    "type": "playbook",
+    "category": "gear",
+    "fine": true,
+    "loadout": 1,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "equipped": false,
+    "broken": false,
+    "description": "<p>A bone version of an item such as a weapon, bow, tool, lantern, or staff. <em>What is the item, and what kind of bone is it made of?</em></p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 4900,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!OM1h9kp9eBjEoTQx"
+}

@@ -1,0 +1,32 @@
+{
+  "_id": "iG85xrl8YViLjyCO",
+  "name": "Rigger",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/keepers.png",
+  "system": {
+    "type": "special",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p>You possess a jury-rigged vehicle, salvaged from ruins or passed down through your enclave. Choose one type of relic vehicle: <b>cycle</b> — <b>crawler</b> — <b>hauler</b>.</p><p>A cycle is a rugged motorcycle or ATV, nimble and perfect for scouting or fast getaways. A crawler is a slower, more durable wheeled or tracked UTV (utility task vehicle), suited for traversing rough terrain. A hauler is a cargo hauler or flatbed utility rig built for transporting salvage or multiple passengers, with speed midway between a cycle and a crawler.</p><p>Mark <b>special armor</b> to push yourself when using your vehicle to traverse rugged terrain, clear obstacles, evade, or perform daring maneuvers (depending on the vehicle type).</p><p><em>What's your vehicle's name, and what does it look like? Did you build it, inherit it, or take it from someone else?</em></p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 6200,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!iG85xrl8YViLjyCO"
+}

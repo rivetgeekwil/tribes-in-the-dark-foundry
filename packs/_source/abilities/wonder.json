@@ -1,0 +1,32 @@
+{
+  "_id": "ZrAPtdPAeEeVpvTx",
+  "name": "Wonder",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/agnites.png",
+  "system": {
+    "type": "aspect",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p><b>Agnite Aspect.</b> You breathe the essence of the River of Dream into inanimate objects. Shadows become playmates, toys move on their own, and underneath beds and inside closets become the lairs of monsters. Agnites often use Wonder both to comfort and amaze Tribal children and to terrify people who they think deserve it.</p><p>Wonder costs <b>2 stress</b> to activate, plus an additional amount of stress depending on what you want to bring to life, and lasts for one scene.</p><p>On a successful Synthesis roll, an inanimate object takes on a life of its own. While it will follow your intention, it acts with its own will. Objects animated with Wonder can be capricious and unpredictable.</p><ul><li><b>+0 stress:</b> Shadow puppets.</li><li><b>+1 stress:</b> Animate a tool to perform its function (a hammer will hammer, an axe will chop).</li><li><b>+2 stress:</b> Animate a weapon such as a broadsword to attack.</li><li><b>+3 stress:</b> Create a playmate from junk.</li><li><b>+4 stress:</b> Create a monster from shadows with jagged metal teeth and claws that can actually hurt people.</li></ul>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 8200,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!ZrAPtdPAeEeVpvTx"
+}

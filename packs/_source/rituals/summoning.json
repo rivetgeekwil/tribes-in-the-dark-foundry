@@ -1,0 +1,28 @@
+{
+  "_id": "Wk3uXDZudWV9nRDx",
+  "name": "Summoning",
+  "type": "ritual",
+  "img": "systems/titd/ui/items/ritual.svg",
+  "system": {
+    "ritualType": "summoning",
+    "eminence": "",
+    "magnitude": 0,
+    "description": "<p>Your rituals can summon and speak with or bind a specific spirit or entity.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 800,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!Wk3uXDZudWV9nRDx"
+}

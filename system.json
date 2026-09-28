@@ -1,0 +1,261 @@
+{
+  "id": "titd",
+  "title": "Tribes in the Dark",
+  "description": "Tribes in the Dark: a Forged in the Dark game of the Fallen of Vimary, by Dream Pod 9. Unofficial Foundry VTT game system.",
+  "version": "0.1.0",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "14.368",
+    "maximum": "14"
+  },
+  "authors": [
+    {
+      "name": "Wil Hutton"
+    }
+  ],
+  "documentTypes": {
+    "Actor": {
+      "fallen": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "cell": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "faction": {
+        "htmlFields": [
+          "description",
+          "situation"
+        ]
+      },
+      "npc": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "clock": {
+        "htmlFields": [
+          "description"
+        ]
+      }
+    },
+    "Item": {
+      "playbook": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "outlook": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "trait": {
+        "htmlFields": [
+          "description",
+          "variants.challenge",
+          "variants.harm",
+          "variants.downtime",
+          "variants.load"
+        ]
+      },
+      "ability": {
+        "htmlFields": [
+          "description",
+          "variants.challenge",
+          "variants.harm",
+          "variants.downtime",
+          "variants.load"
+        ]
+      },
+      "gear": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "upgrade": {
+        "htmlFields": [
+          "description",
+          "variants.challenge",
+          "variants.harm",
+          "variants.downtime",
+          "variants.load"
+        ]
+      },
+      "cadre": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "boon": {
+        "htmlFields": [
+          "description",
+          "variants.challenge",
+          "variants.harm",
+          "variants.downtime",
+          "variants.load"
+        ]
+      },
+      "ritual": {
+        "htmlFields": [
+          "description"
+        ]
+      }
+    }
+  },
+  "esmodules": ["module/titd.mjs"],
+  "styles": ["css/titd.css"],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ],
+  "packs": [
+    {
+      "label": "Playbooks",
+      "type": "Item",
+      "name": "playbooks",
+      "path": "packs/playbooks",
+      "banner": "systems/titd/ui/banners/playbooks.png",
+      "system": "titd",
+      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" }
+    },
+    {
+      "label": "Outlooks",
+      "type": "Item",
+      "name": "outlooks",
+      "path": "packs/outlooks",
+      "banner": "systems/titd/ui/banners/outlooks.png",
+      "system": "titd",
+      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" }
+    },
+    {
+      "label": "Outlook Traits",
+      "type": "Item",
+      "name": "traits",
+      "path": "packs/traits",
+      "banner": "systems/titd/ui/banners/traits.png",
+      "system": "titd",
+      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" }
+    },
+    {
+      "label": "Special Abilities",
+      "type": "Item",
+      "name": "abilities",
+      "path": "packs/abilities",
+      "banner": "systems/titd/ui/banners/abilities.png",
+      "system": "titd",
+      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" }
+    },
+    {
+      "label": "Gear & Items",
+      "type": "Item",
+      "name": "gear",
+      "path": "packs/gear",
+      "banner": "systems/titd/ui/banners/gear.png",
+      "system": "titd",
+      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" }
+    },
+    {
+      "label": "Cell Upgrades",
+      "type": "Item",
+      "name": "upgrades",
+      "path": "packs/upgrades",
+      "banner": "systems/titd/ui/banners/the-cell.png",
+      "system": "titd",
+      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" }
+    },
+    {
+      "label": "Cadres & Experts",
+      "type": "Item",
+      "name": "cadres",
+      "path": "packs/cadres",
+      "banner": "systems/titd/ui/banners/the-cell.png",
+      "system": "titd",
+      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" }
+    },
+    {
+      "label": "Boons",
+      "type": "Item",
+      "name": "boons",
+      "path": "packs/boons",
+      "banner": "systems/titd/ui/banners/vimary.png",
+      "system": "titd",
+      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" }
+    },
+    {
+      "label": "Rituals",
+      "type": "Item",
+      "name": "rituals",
+      "path": "packs/rituals",
+      "banner": "systems/titd/ui/banners/the-cell.png",
+      "system": "titd",
+      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" }
+    },
+    {
+      "label": "Factions",
+      "type": "Actor",
+      "name": "factions",
+      "path": "packs/factions",
+      "banner": "systems/titd/ui/banners/vimary.png",
+      "system": "titd",
+      "ownership": { "PLAYER": "LIMITED", "ASSISTANT": "OWNER" }
+    },
+    {
+      "label": "NPCs",
+      "type": "Actor",
+      "name": "npcs",
+      "path": "packs/npcs",
+      "banner": "systems/titd/ui/banners/vimary.png",
+      "system": "titd",
+      "ownership": { "PLAYER": "LIMITED", "ASSISTANT": "OWNER" }
+    },
+    {
+      "label": "Rules Reference",
+      "type": "JournalEntry",
+      "name": "rules",
+      "path": "packs/rules",
+      "banner": "systems/titd/ui/banners/reference.png",
+      "system": "titd",
+      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" }
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "Characters",
+      "sorting": "m",
+      "packs": ["playbooks", "outlooks", "traits", "abilities", "gear"]
+    },
+    {
+      "name": "The Cell",
+      "sorting": "m",
+      "packs": ["upgrades", "cadres", "rituals"]
+    },
+    {
+      "name": "Vimary",
+      "sorting": "m",
+      "packs": ["factions", "boons", "npcs"]
+    },
+    {
+      "name": "Reference",
+      "sorting": "m",
+      "packs": ["rules"]
+    }
+  ],
+  "background": "systems/titd/ui/titd-bg.png",
+  "socket": false,
+  "grid": {
+    "distance": 5,
+    "units": "ft"
+  },
+  "primaryTokenAttribute": "stress",
+  "url": "https://github.com/wilhutton/tribes-in-the-dark-fvtt",
+  "manifest": "https://raw.githubusercontent.com/wilhutton/tribes-in-the-dark-fvtt/main/system.json",
+  "download": "https://github.com/wilhutton/tribes-in-the-dark-fvtt/releases/download/v0.1.0/titd.zip",
+  "license": "LICENSE.md"
+}

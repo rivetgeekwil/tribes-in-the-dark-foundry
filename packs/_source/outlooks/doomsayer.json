@@ -1,0 +1,67 @@
+{
+  "_id": "cLY69oli7NerQ4Zh",
+  "name": "Doomsayer",
+  "type": "outlook",
+  "img": "systems/titd/ui/items/outlook.svg",
+  "system": {
+    "key": "doomsayer",
+    "eminences": [
+      "mystery",
+      "shadow"
+    ],
+    "traits": [
+      {
+        "id": "jG61YcXrUC1MYvNI",
+        "uuid": "Compendium.titd.traits.Item.jG61YcXrUC1MYvNI",
+        "name": "Debater (Doomsayer)",
+        "type": "trait",
+        "title": "trait",
+        "docType": "Item"
+      },
+      {
+        "id": "CVdSKuOCOGRCgLyF",
+        "uuid": "Compendium.titd.traits.Item.CVdSKuOCOGRCgLyF",
+        "name": "Dreamer (Doomsayer)",
+        "type": "trait",
+        "title": "trait",
+        "docType": "Item"
+      },
+      {
+        "id": "Xp70ny8mQRDDBZGq",
+        "uuid": "Compendium.titd.traits.Item.Xp70ny8mQRDDBZGq",
+        "name": "Omen-Touched (Doomsayer)",
+        "type": "trait",
+        "title": "trait",
+        "docType": "Item"
+      },
+      {
+        "id": "o4HzwxcCP46C6Tzc",
+        "uuid": "Compendium.titd.traits.Item.o4HzwxcCP46C6Tzc",
+        "name": "Searcher (Doomsayer)",
+        "type": "trait",
+        "title": "trait",
+        "docType": "Item"
+      }
+    ],
+    "summary": "Advisers, priests, prophets, counselors, and historians of the Fallen",
+    "exp": "When you obscure your true meaning, mark an XP.",
+    "description": "<p>Doomsayers are the Fallen's advisers, priests, prophets, counselors, and historians. They are preoccupied with prophecy and the future, spending much of their time debating and interpreting the prophecy of Joshua.</p><p><b>Eminences:</b> Mystery or Shadow.</p><p><b>XP Trigger:</b> When you obscure your true meaning, mark an XP.</p><p>Choose Doomsayer if you want to uncover mysteries.</p>",
+    "requires": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!cLY69oli7NerQ4Zh"
+}

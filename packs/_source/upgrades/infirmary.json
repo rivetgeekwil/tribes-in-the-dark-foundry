@@ -1,0 +1,35 @@
+{
+  "_id": "fkOxZyLlXOvJNOC7",
+  "name": "Infirmary",
+  "type": "upgrade",
+  "img": "systems/titd/ui/items/upgrade.svg",
+  "system": {
+    "focus": "sanctuary",
+    "key": "",
+    "group": "",
+    "boxes": {
+      "value": 0,
+      "max": 1
+    },
+    "description": "<p>Your sanctuary has space, equipment, and supplies to care for sick and wounded characters. Your Cell marks one extra box on recovery downtime actions. Infirmaries can be used for long-term projects to heal, or recover from harm that the Weaver decides cannot be recovered from normally. Your Sanctuary rating can be used as scale for how many patients the infirmary can handle and the quality for treating injuries and illnesses. A healer is automatically available.</p>",
+    "variants": {
+      "harm": "<p>Your sanctuary has space, equipment, and supplies to care for sick and wounded characters. When you recover in your Sanctuary, mark <b>one additional tick on your healing clock</b>. Infirmaries can be used for long-term projects to heal, or recover from harm that the Weaver decides cannot be recovered from normally. Your Sanctuary rating can be used as scale for how many patients the infirmary can handle and the quality for treating injuries and illnesses. A healer is automatically available.</p>"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 10,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!fkOxZyLlXOvJNOC7"
+}

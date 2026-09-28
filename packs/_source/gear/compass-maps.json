@@ -1,0 +1,35 @@
+{
+  "_id": "oWtiCo0TdixfrCgH",
+  "name": "Compass & Maps",
+  "type": "gear",
+  "img": "systems/titd/ui/gear/gear.svg",
+  "system": {
+    "type": "basic",
+    "category": "gear",
+    "fine": false,
+    "loadout": 1,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "equipped": false,
+    "broken": false,
+    "description": "<p>Maps of Vimary and the nearby Outlands; Joanite patrol and Dahlian trade routes; locations of Keeper and Outlander outposts; your local area with your notes.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!oWtiCo0TdixfrCgH"
+}

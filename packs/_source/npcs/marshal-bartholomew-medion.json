@@ -1,0 +1,52 @@
+{
+  "_id": "VAbStfa1CAxg7rD2",
+  "_key": "!actors!VAbStfa1CAxg7rD2",
+  "name": "Marshal Bartholomew Medi'on",
+  "type": "npc",
+  "img": "systems/titd/ui/actors/character.svg",
+  "system": {
+    "summary": "Bartholomew Medi'on will do anything it takes to get ahead and become more than a Marshal. To this end, he is trying to push Hal Ninva into a scheme to hand over Fallen for trial in exchange for Ninva being protected.",
+    "highlights": "Arrogant, incompetent, plotting",
+    "category": "tribal",
+    "tribe": "sheban",
+    "outlook": "",
+    "faction": "",
+    "affiliation": "",
+    "factions": [
+      {
+        "id": "3vRmFiTFwyMMcVKv",
+        "uuid": "Compendium.titd.factions.Actor.3vRmFiTFwyMMcVKv",
+        "name": "Terashebans"
+      }
+    ],
+    "pcs": [],
+    "cells": [],
+    "cellContact": false,
+    "description": ""
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Marshal Bartholomew Medi'on",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/actors/character-token.svg"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 5200,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

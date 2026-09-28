@@ -1,0 +1,455 @@
+{
+  "_id": "oclAce7ZFArev1Qy",
+  "_key": "!actors!oclAce7ZFArev1Qy",
+  "name": "Jackers",
+  "type": "faction",
+  "img": "systems/titd/ui/factions/ink/jackers.png",
+  "system": {
+    "tier": {
+      "value": 0,
+      "max": 6
+    },
+    "hold": "strong",
+    "type": "outlook",
+    "summary": "The power and fury of the Fallen, their first line of defense against threats",
+    "status": 0,
+    "favor": {
+      "value": 0,
+      "max": 9
+    },
+    "isOutlook": true,
+    "countsForCellTier": true,
+    "tracks": [],
+    "requires": "",
+    "advancement": {
+      "tier1": 0,
+      "tier2": 0,
+      "tier3": 0,
+      "tier4": 0
+    },
+    "territory": {
+      "value": "",
+      "show": false
+    },
+    "assets": {
+      "value": "",
+      "show": false
+    },
+    "quirks": {
+      "value": "",
+      "show": false
+    },
+    "members": [
+      {
+        "id": "C2tHQ5Xr535hReaw",
+        "uuid": "Compendium.titd.npcs.Actor.C2tHQ5Xr535hReaw",
+        "name": "Tobias",
+        "show": false
+      },
+      {
+        "id": "lSp0nibEnYjcVL3T",
+        "uuid": "Compendium.titd.npcs.Actor.lSp0nibEnYjcVL3T",
+        "name": "Mek",
+        "show": false
+      },
+      {
+        "id": "OrB2HJ8VOwytYOFk",
+        "uuid": "Compendium.titd.npcs.Actor.OrB2HJ8VOwytYOFk",
+        "name": "Alexis of Blade",
+        "show": false
+      },
+      {
+        "id": "9EyenrET3f2NoaxW",
+        "uuid": "Compendium.titd.npcs.Actor.9EyenrET3f2NoaxW",
+        "name": "Baal the Wild",
+        "show": false
+      },
+      {
+        "id": "iXKJ3iwmMwyn8CwB",
+        "uuid": "Compendium.titd.npcs.Actor.iXKJ3iwmMwyn8CwB",
+        "name": "Rochelle",
+        "show": false
+      }
+    ],
+    "relatedFactions": [],
+    "goals": [],
+    "situation": "",
+    "description": "<p>Jackers are the power and fury of the Fallen, willing to fight back against anyone who has wronged them. They embrace their emotions, fighting for their ideals, glory, honor, or sometimes just for fighting's sake. They often serve as enforcers and muscle, and are the Fallen's first line of defense against threats such as the Z'bri.</p><p><b>Eminences:</b> Bravery or Vengeance.</p>"
+  },
+  "items": [
+    {
+      "_id": "KXwZAwCuQBwNhXFx",
+      "name": "+1 Barter",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Jackers",
+        "level": 1,
+        "active": false,
+        "description": "<p>The Cell gains 1 barter.</p>",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!oclAce7ZFArev1Qy.KXwZAwCuQBwNhXFx"
+    },
+    {
+      "_id": "ZAYUB08ZDzX2OJQT",
+      "name": "Jacker PCs check a new Outlook trait",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Jackers",
+        "level": 1,
+        "active": false,
+        "description": "<p>Each Jacker PC in the Cell may choose an additional Outlook trait.</p>",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 200,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!oclAce7ZFArev1Qy.ZAYUB08ZDzX2OJQT"
+    },
+    {
+      "_id": "WlzCtAciLaChX68Z",
+      "name": "+1d engagement against the Z'bri",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Jackers",
+        "level": 1,
+        "active": false,
+        "description": "",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 300,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!oclAce7ZFArev1Qy.WlzCtAciLaChX68Z"
+    },
+    {
+      "_id": "6YwcrYLtd1cAciAr",
+      "name": "+2 Barter",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Jackers",
+        "level": 2,
+        "active": false,
+        "description": "<p>The Cell gains 2 barter.</p>",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 400,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!oclAce7ZFArev1Qy.6YwcrYLtd1cAciAr"
+    },
+    {
+      "_id": "PvBFhFkSIXZydQVy",
+      "name": "+1d to resist Z'bri Atmosphere",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Jackers",
+        "level": 2,
+        "active": false,
+        "description": "",
+        "variants": {
+          "challenge": "<p>+1d to push to reduce consequences from Z'bri Atmosphere</p>"
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 500,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!oclAce7ZFArev1Qy.PvBFhFkSIXZydQVy"
+    },
+    {
+      "_id": "d2gZGSpTUNCIbP5p",
+      "name": "Gain +1 Cell tier against Z'bri when a Jacker is present",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Jackers",
+        "level": 2,
+        "active": false,
+        "description": "",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 600,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!oclAce7ZFArev1Qy.d2gZGSpTUNCIbP5p"
+    },
+    {
+      "_id": "4sbHaRrCmPQ6EhtF",
+      "name": "+3 Barter",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Jackers",
+        "level": 3,
+        "active": false,
+        "description": "<p>The Cell gains 3 barter.</p>",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 700,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!oclAce7ZFArev1Qy.4sbHaRrCmPQ6EhtF"
+    },
+    {
+      "_id": "KStofCY0kA40TlbM",
+      "name": "Gain a new raider cadre",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Jackers",
+        "level": 3,
+        "active": false,
+        "description": "",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 800,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!oclAce7ZFArev1Qy.KStofCY0kA40TlbM"
+    },
+    {
+      "_id": "68MiAJvxYBi5zWga",
+      "name": "Gain a Quality or Load upgrade for weapons",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Jackers",
+        "level": 3,
+        "active": false,
+        "description": "",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 900,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!oclAce7ZFArev1Qy.68MiAJvxYBi5zWga"
+    },
+    {
+      "_id": "qEVS8RQCbaYKhzBD",
+      "name": "+4 Barter",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Jackers",
+        "level": 4,
+        "active": false,
+        "description": "<p>The Cell gains 4 barter.</p>",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 1000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!oclAce7ZFArev1Qy.qEVS8RQCbaYKhzBD"
+    },
+    {
+      "_id": "x49e72dez3Vnr4gI",
+      "name": "Gain a Joshuan contact",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Jackers",
+        "level": 4,
+        "active": false,
+        "description": "",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 1100,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!oclAce7ZFArev1Qy.x49e72dez3Vnr4gI"
+    },
+    {
+      "_id": "ZG4Gd87rCOhjLNi3",
+      "name": "Jacker PCs get one free push per session",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Jackers",
+        "level": 4,
+        "active": false,
+        "description": "<p>All Jacker PCs get one free push per session when using an Outlook Eminence, and can change an Eminence to Bravery or Vengeance.</p>",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 1200,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!oclAce7ZFArev1Qy.ZG4Gd87rCOhjLNi3"
+    }
+  ],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Jackers",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/factions/jackers.png"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 300,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

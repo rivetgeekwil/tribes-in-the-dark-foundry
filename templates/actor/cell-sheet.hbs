@@ -1,0 +1,165 @@
+<form class="{{cssClass}} {{actor.type}}" autocomplete="off">
+  <header class="sheet-header actor-grid">
+    <div class="img-block">
+      {{#if actor.img}}
+      <img class="profile-img" src="{{actor.img}}" data-edit="img" title="{{actor.name}}" height="100" width="100" />
+      {{else}}
+      {{#if editable}}<img class="profile-img no-img" data-edit="img" alt="" title="{{localize 'TITD.Actor.ChooseImage'}}" />{{/if}}
+      {{/if}}
+
+      <div class="tier-block">
+        <div class="tier">
+          <label class="rollable" data-roll-type="fortune" data-roll-note="{{system.tier.value}}">{{localize 'TITD.Actor.Tier'}}</label>
+          <div class="value-step-block" data-value="{{system.tier.value}}" data-key="system.tier.value">
+            {{#numLoop system.tier.max}}<span class="value-step value-dot" data-index="{{this}}"></span>{{/numLoop}}
+          </div>
+        </div>
+      </div>
+
+      <div class="resources">
+        <h3 class="titd-header" data-tooltip="{{localize 'TITD.Cell.ResourcesHint'}}">{{localize 'TITD.Cell.Resources'}}</h3>
+        <div class="resource-boxes">
+          {{#numLoop system.resources.max}}
+            <span class="resource-box value-box {{#iff this "<" @root.system.resources.value}}active{{/iff}}" data-index="{{this}}"></span>
+          {{/numLoop}}
+        </div>
+        <div class="barter">
+          <label for="system.barter">{{localize 'TITD.Cell.Barter'}}:</label>
+          <input class="clear-input" type="number" name="system.barter" value="{{system.barter}}" min="0" />
+        </div>
+        {{#if rules.loadResources}}
+          <a class="set-quest-load" data-tooltip="{{localize 'TITD.Cell.SetQuestLoadHint'}}"><i class="fas fa-weight-hanging"></i> {{localize 'TITD.Cell.SetQuestLoad'}} ({{system.resources.available}})</a>
+        {{/if}}
+      </div>
+    </div>
+
+    <div class="header-fields">
+      <h1 class="cell-name">
+        <input class="clear-input" name="name" type="text" value="{{actor.name}}" placeholder="{{localize 'TITD.Actor.Name'}}" />
+      </h1>
+
+      <div class="brief-info grid-3col">
+        <div class="prop">
+          <label class="prop-label" for="system.cause">{{localize 'TITD.Cell.Cause'}}</label>
+          <select class="clear-select prop-input" name="system.cause">
+            <option value=""></option>
+            {{selectOptions config.cell.causes selected=system.cause localize=true}}
+          </select>
+        </div>
+        <div class="prop">
+          <label class="prop-label" for="system.reputation">{{localize 'TITD.Cell.Reputation'}}</label>
+          <select class="clear-select prop-input" name="system.reputation">
+            <option value=""></option>
+            {{selectOptions config.cell.reputations selected=system.reputation localize=true}}
+          </select>
+        </div>
+        <div class="prop">
+          <label class="prop-label" for="system.aptitude" data-tooltip="{{localize 'TITD.Cell.AptitudeHint'}}">{{localize 'TITD.Cell.Aptitude'}}</label>
+          <select class="clear-select prop-input" name="system.aptitude">
+            <option value=""></option>
+            {{selectOptions config.cell.aptitudes selected=system.aptitude localize=true}}
+          </select>
+        </div>
+      </div>
+
+      <div class="sanctuary-desc">
+        <label class="prop-label" for="system.sanctuary">{{localize 'TITD.Cell.Sanctuary'}}</label>
+        <input class="clear-input all-width" type="text" name="system.sanctuary" value="{{system.sanctuary}}"
+          placeholder="{{localize 'TITD.Cell.SanctuaryPlaceholder'}}" />
+      </div>
+
+      <div class="members items-block">
+        <div class="item-header titd-header">
+          <a class="item-control add-member" title="{{localize 'TITD.Cell.MembersAdd'}}"><i class="fas fa-plus"></i></a>
+          <h3>{{localize 'TITD.Cell.Members'}}</h3>
+        </div>
+        <ol class="items-list member-list" data-array="members">
+          {{#each memberActors as |member|}}
+            <li class="item fallen" data-id="{{member.id}}">
+              <span class="item-name"><a class="actor-open" title="{{localize 'TITD.Link.Open'}}" data-uuid="{{member.uuid}}">{{member.name}}</a></span>
+              <a class="item-control actor-delete" title="{{localize 'TITD.Link.Delete'}}"><i class="fas fa-times"></i></a>
+            </li>
+          {{else}}
+            <li class="hint">{{localize 'TITD.Cell.MembersEmpty'}}</li>
+          {{/each}}
+        </ol>
+      </div>
+
+      <div class="outlook-tiers">
+        <h3 class="titd-header" data-tooltip="{{localize 'TITD.Cell.OutlookTiersHint'}}">{{localize 'TITD.Cell.OutlookTiers'}}</h3>
+        <div class="outlook-tier-list">
+          {{#each system.outlookTiers as |f|}}
+            <span class="outlook-tier"><a class="actor-open" data-uuid="{{f.uuid}}">{{f.name}}</a> <b>{{roman f.tier}}</b></span>
+          {{else}}
+            <a class="load-outlooks">{{localize 'TITD.Cell.LoadOutlooks'}}</a>
+          {{/each}}
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <nav class="sheet-tabs tabs flexrow" data-group="primary">
+    <a class="item" data-tab="focuses">{{localize 'TITD.Cell.Tabs.Focuses'}}</a>
+    <a class="item" data-tab="cadres">{{localize 'TITD.Cell.Tabs.Cadres'}}</a>
+    <a class="item" data-tab="assets">{{localize 'TITD.Cell.Tabs.Assets'}}</a>
+    <a class="item" data-tab="entanglements">{{localize 'TITD.Cell.Tabs.Entanglements'}}</a>
+    <a class="item" data-tab="factions">{{localize 'TITD.Cell.Tabs.Factions'}}</a>
+    <a class="item" data-tab="notes">{{localize 'TITD.Cell.Tabs.Notes'}}</a>
+  </nav>
+
+  <section class="sheet-body">
+
+    <div class="tab focuses-tab" data-group="primary" data-tab="focuses">
+      {{> "systems/titd/templates/actor/parts/focuses.hbs"}}
+    </div>
+
+    <div class="tab cadres-tab" data-group="primary" data-tab="cadres">
+      <div class="cadres-container actor-grid">
+        <div>
+          <div class="contacts items-block">
+            <div class="item-header titd-header contacts-title">
+              <a class="item-control add-contact" title="{{localize 'TITD.Cell.ContactsAdd'}}"><i class="fas fa-plus"></i></a>
+              <h3>{{localize 'TITD.Contact.Plural'}}</h3>
+            </div>
+            {{> "systems/titd/templates/actor/parts/contacts.hbs"}}
+            {{#unless system.contacts.length}}
+              <p class="hint">{{localize 'TITD.Cell.ContactsEmpty'}}</p>
+            {{/unless}}
+          </div>
+        </div>
+        <div>
+          {{> "systems/titd/templates/actor/parts/cadres.hbs"}}
+        </div>
+      </div>
+    </div>
+
+    <div class="tab assets-tab" data-group="primary" data-tab="assets">
+      {{> "systems/titd/templates/actor/parts/assets.hbs"}}
+    </div>
+
+    <div class="tab entanglements-tab" data-group="primary" data-tab="entanglements">
+      {{> "systems/titd/templates/actor/parts/entanglements.hbs"}}
+    </div>
+
+    <div class="tab factions-tab" data-group="primary" data-tab="factions">
+      <div class="factions-toolbar">
+        <a class="load-outlooks"><i class="fas fa-download"></i> {{localize 'TITD.Cell.LoadOutlooks'}}</a>
+      </div>
+      {{> "systems/titd/templates/actor/parts/factions.hbs"}}
+      {{#if boons.length}}
+        {{> "systems/titd/templates/actor/parts/boons.hbs"}}
+      {{/if}}
+    </div>
+
+    <div class="tab cell-notes" data-group="primary" data-tab="notes">
+      <div class="notes-container">
+        {{> "systems/titd/templates/actor/parts/goals.hbs"}}
+        <div class="description">
+          <h3 class="titd-header">{{localize 'TITD.Notes'}}</h3>
+          {{editor enrichedDescription target="system.description" button=true engine="prosemirror" editable=editable collaborate=true}}
+        </div>
+      </div>
+    </div>
+
+  </section>
+</form>

@@ -1,0 +1,29 @@
+{
+  "_id": "cy0ayXy400SF5Z4Q",
+  "name": "Herite PCs get one free push per session (Herites)",
+  "type": "boon",
+  "img": "systems/titd/ui/items/boon.svg",
+  "system": {
+    "faction": "Herites",
+    "level": 4,
+    "active": false,
+    "description": "<p>All Herite PCs get one free push per session when using an Outlook Eminence, and can change an Eminence to Freedom or Recognition.</p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 211,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!cy0ayXy400SF5Z4Q"
+}

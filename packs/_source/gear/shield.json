@@ -1,0 +1,35 @@
+{
+  "_id": "azXjVZURHFZlYdn1",
+  "name": "Shield",
+  "type": "gear",
+  "img": "systems/titd/ui/gear/armor.svg",
+  "system": {
+    "type": "basic",
+    "category": "armor",
+    "fine": false,
+    "loadout": 1,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "equipped": false,
+    "broken": false,
+    "description": "<p>Wood or similar relic materials with some reinforcement. Good for blocking hand weapons. Shields reduce stress by 1 when resisting an appropriate consequence (such as physical injury from a weapon).</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 1700,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!azXjVZURHFZlYdn1"
+}

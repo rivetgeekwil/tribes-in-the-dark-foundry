@@ -1,0 +1,52 @@
+{
+  "_id": "RViTRbbTt4jqvLSX",
+  "_key": "!actors!RViTRbbTt4jqvLSX",
+  "name": "Troy Fenys",
+  "type": "npc",
+  "img": "systems/titd/ui/npcs/ink/troy-fenys.png",
+  "system": {
+    "summary": "A solitary anti-Tribal fanatic, Troy keeps grisly mementos of the Tribals that she assassinates. She is a self-styled Fallen crusader that others have begun imitating, identifying themselves by adopting her distinctive facial tattoos. She can often be found in Ile Purdue before and after she kills a Tribal.",
+    "highlights": "Deadly, fearsome, silent",
+    "category": "fallen",
+    "tribe": "",
+    "outlook": "herite",
+    "faction": "",
+    "affiliation": "",
+    "factions": [
+      {
+        "id": "1VDhXQRgSkfafXge",
+        "uuid": "Compendium.titd.factions.Actor.1VDhXQRgSkfafXge",
+        "name": "Herites"
+      }
+    ],
+    "pcs": [],
+    "cells": [],
+    "cellContact": true,
+    "description": "<p>A Cell contact: +1 status with Herites, -1 status with Terashebans.</p>"
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Troy Fenys",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/npcs/troy-fenys.png"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 3900,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "_id": "AlYaopB616lxyfq5",
+  "name": "Hand Weapon",
+  "type": "gear",
+  "img": "systems/titd/ui/gear/weapon.svg",
+  "system": {
+    "type": "basic",
+    "category": "weapon",
+    "fine": false,
+    "loadout": 1,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "equipped": false,
+    "broken": false,
+    "description": "<p>A knife, blade, axe, hammer, or similar weapon. Hand weapons include most traditionally thrown weapons (knives, hand axes, etc.).</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 1400,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!AlYaopB616lxyfq5"
+}

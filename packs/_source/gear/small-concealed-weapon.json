@@ -1,0 +1,35 @@
+{
+  "_id": "lKd3l44WiuIjkcVC",
+  "name": "Small Concealed Weapon",
+  "type": "gear",
+  "img": "systems/titd/ui/gear/weapon.svg",
+  "system": {
+    "type": "playbook",
+    "category": "weapon",
+    "fine": false,
+    "loadout": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "equipped": false,
+    "broken": false,
+    "description": "<p>A small, easily concealed hand or throwing weapon such as a hairpin, buckle, or necklace that doubles as a garrote. This weapon isn't easy to detect, even if you are searched, but you have to get very up close and personal to use it. <em>What is it, and when have you had to use it?</em></p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 4300,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!lKd3l44WiuIjkcVC"
+}

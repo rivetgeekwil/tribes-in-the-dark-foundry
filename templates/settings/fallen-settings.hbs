@@ -1,0 +1,72 @@
+<form class="settings">
+  <div class="general-settings grid-2col">
+    <div>
+      <label for="system.stress.max">{{localize "TITD.Fallen.Settings.StressMax"}}:</label>
+      <input class="clear-input" type="number" name="system.stress.max" value="{{system.stress.max}}" min="9" max="12" />
+    </div>
+    <div>
+      <label for="system.exp.max">{{localize "TITD.Fallen.Settings.ExpMax"}}:</label>
+      <input class="clear-input" type="number" name="system.exp.max" value="{{system.exp.max}}" />
+    </div>
+    <div>
+      <label for="system.synthesis.exp.max">{{localize "TITD.Fallen.Settings.SynthesisExpMax"}}:</label>
+      <input class="clear-input" type="number" name="system.synthesis.exp.max" value="{{system.synthesis.exp.max}}" />
+    </div>
+    <div>
+      <label for="system.eminences.uses.bonus">{{localize "TITD.Fallen.Settings.EminenceBonus"}}:</label>
+      <input class="clear-input" type="number" name="system.eminences.uses.bonus" value="{{system.eminences.uses.bonus}}" />
+    </div>
+  </div>
+
+  <h3>{{localize "TITD.Fallen.Settings.RecoveryMax"}}</h3>
+  <div class="grid-3col">
+    {{#each system.recovery as |track key|}}
+      <div>
+        <label>{{getLocalize "TITD.Fallen.Harms." key}}:</label>
+        <input class="clear-input" type="number" name="system.recovery.{{key}}.max" value="{{track.max}}" min="1" />
+      </div>
+    {{/each}}
+  </div>
+
+  <h3>{{localize "TITD.Fallen.Settings.Load"}}</h3>
+  <div class="grid-4col">
+    {{#each system.load.config as |value key|}}
+      <div>
+        <label>{{getLocalize "TITD.Fallen.Load." key}}:</label>
+        <input class="clear-input" type="number" name="system.load.config.{{key}}" value="{{value}}" />
+      </div>
+    {{/each}}
+  </div>
+
+  <h3>{{localize "TITD.Fallen.Settings.AttributeBonuses"}}</h3>
+  <div class="grid-3col">
+    {{#each system.attributes as |attribute key|}}
+      <div>
+        <label>{{getLocalize "TITD.Attributes." key}}:</label>
+        <input class="clear-input" type="number" name="system.attributes.{{key}}.bonus" value="{{attribute.bonus}}" />
+      </div>
+    {{/each}}
+  </div>
+
+  <h3>{{localize "TITD.Fallen.Settings.AttributeExpMax"}}</h3>
+  <div class="grid-3col">
+    {{#each system.attributes as |attribute key|}}
+      <div>
+        <label>{{getLocalize "TITD.Attributes." key}}:</label>
+        <input class="clear-input" type="number" name="system.attributes.{{key}}.exp.max" value="{{attribute.exp.max}}" />
+      </div>
+    {{/each}}
+  </div>
+
+  <h3>{{localize "TITD.Fallen.Settings.ActionsMax"}}</h3>
+  <div class="actions-list">
+    {{#each system.actions as |action key|}}
+      <div>
+        <label>{{getLocalize "TITD.Actions." key}}:</label>
+        <input class="clear-input" type="number" name="system.actions.{{key}}.max" value="{{action.max}}" min="1" max="4" />
+      </div>
+    {{/each}}
+  </div>
+
+  <button type="submit"><i class="fa-solid fa-check"></i> {{localize "TITD.Settings.Submit"}}</button>
+</form>

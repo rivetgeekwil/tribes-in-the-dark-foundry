@@ -1,0 +1,34 @@
+{
+  "_id": "4PY6wgH3OyZuaQBG",
+  "name": "Bounces Back",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/agnites.png",
+  "system": {
+    "type": "special",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p>When you take a recovery downtime action, mark an extra recovery tick.</p><p><em>What keeps you going when others would fall? Do you have a secret to recovering so quickly, or is it sheer determination?</em></p>",
+    "variants": {
+      "harm": "<p>Permanently mark <b>one tick on your healing clock</b>. Spend <b>1 less Stress</b> to Power Through.</p><p><em>What keeps you going when others would fall? Do you have a secret to recovering so quickly, or is it sheer determination?</em></p>"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 200,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!4PY6wgH3OyZuaQBG"
+}

@@ -1,0 +1,33 @@
+{
+  "_id": "wPjCw39Hm5vovAp3",
+  "name": "Enchantment",
+  "type": "upgrade",
+  "img": "systems/titd/ui/items/upgrade.svg",
+  "system": {
+    "focus": "vision",
+    "key": "",
+    "group": "Rituals",
+    "boxes": {
+      "value": 0,
+      "max": 1
+    },
+    "description": "<p>Your rituals can create artifacts. An effect based on the magnitude of the ritual is bound to the artifact. When the artifact is used, it triggers the effect. How long the artifact remains enchanted depends on the original magnitude and the ritual roll. More powerful or long-lasting artifacts may require multiple Enchantment rituals.</p><p>Each ritual type costs one upgrade. The Cell knows a number of rituals of that type equal to its Vision Focus.</p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 31,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!wPjCw39Hm5vovAp3"
+}

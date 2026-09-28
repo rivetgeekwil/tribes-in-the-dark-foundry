@@ -1,0 +1,52 @@
+{
+  "_id": "hjuTB4FMIMkH2Dt1",
+  "_key": "!actors!hjuTB4FMIMkH2Dt1",
+  "name": "Madame Curie",
+  "type": "npc",
+  "img": "systems/titd/ui/npcs/ink/madame-curie.png",
+  "system": {
+    "summary": "The oldest living Keeper, Madame Curie's explorations of mathematics and physics led her to connect to the River of Dream. She has become a powerful Dreamer, exploring the Great Architecture, and become friends with Veruka the Wraith.",
+    "highlights": "Lively, witty, frail",
+    "category": "other",
+    "tribe": "",
+    "outlook": "",
+    "faction": "Keepers",
+    "affiliation": "Ancients",
+    "factions": [
+      {
+        "id": "lehgNMY5Qw2vnv8n",
+        "uuid": "Compendium.titd.factions.Actor.lehgNMY5Qw2vnv8n",
+        "name": "Keepers"
+      }
+    ],
+    "pcs": [],
+    "cells": [],
+    "cellContact": false,
+    "description": ""
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Madame Curie",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/npcs/madame-curie.png"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 3400,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

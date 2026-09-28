@@ -1,0 +1,455 @@
+{
+  "_id": "m669HvxW5puAL6uJ",
+  "_key": "!actors!m669HvxW5puAL6uJ",
+  "name": "Lightbringers",
+  "type": "faction",
+  "img": "systems/titd/ui/factions/ink/lightbringers.png",
+  "system": {
+    "tier": {
+      "value": 0,
+      "max": 6
+    },
+    "hold": "strong",
+    "type": "outlook",
+    "summary": "Leaders, idealists, and community builders of the Fallen",
+    "status": 0,
+    "favor": {
+      "value": 0,
+      "max": 9
+    },
+    "isOutlook": true,
+    "countsForCellTier": true,
+    "tracks": [],
+    "requires": "",
+    "advancement": {
+      "tier1": 0,
+      "tier2": 0,
+      "tier3": 0,
+      "tier4": 0
+    },
+    "territory": {
+      "value": "",
+      "show": false
+    },
+    "assets": {
+      "value": "",
+      "show": false
+    },
+    "quirks": {
+      "value": "",
+      "show": false
+    },
+    "members": [
+      {
+        "id": "5ufPUB2Rwv49JBql",
+        "uuid": "Compendium.titd.npcs.Actor.5ufPUB2Rwv49JBql",
+        "name": "Kymber Reva",
+        "show": false
+      },
+      {
+        "id": "hlpiDzi52V4iYse9",
+        "uuid": "Compendium.titd.npcs.Actor.hlpiDzi52V4iYse9",
+        "name": "Evangel Black",
+        "show": false
+      },
+      {
+        "id": "ExSZ6wwBgxDTxVKS",
+        "uuid": "Compendium.titd.npcs.Actor.ExSZ6wwBgxDTxVKS",
+        "name": "Deus",
+        "show": false
+      },
+      {
+        "id": "pW22AD0CCR2ZRo2j",
+        "uuid": "Compendium.titd.npcs.Actor.pW22AD0CCR2ZRo2j",
+        "name": "Hal Ninva",
+        "show": false
+      },
+      {
+        "id": "ODXGjI4rAR2wnV79",
+        "uuid": "Compendium.titd.npcs.Actor.ODXGjI4rAR2wnV79",
+        "name": "Altara Ven",
+        "show": false
+      }
+    ],
+    "relatedFactions": [],
+    "goals": [],
+    "situation": "",
+    "description": "<p>Lightbringers are the leaders, idealists, community builders, and organizers of the Fallen. They believe the Fallen must cooperate to fulfill their potential and build a new, better society, standing on their own as legitimate, independent equals to the Tribes. Some among them are power-hungry and Machiavellian.</p><p><b>Eminences:</b> Conviction or Unity.</p>"
+  },
+  "items": [
+    {
+      "_id": "fVJuI3xcAneHNUXO",
+      "name": "+1 Barter",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Lightbringers",
+        "level": 1,
+        "active": false,
+        "description": "<p>The Cell gains 1 barter.</p>",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!m669HvxW5puAL6uJ.fVJuI3xcAneHNUXO"
+    },
+    {
+      "_id": "bORtkSSEZ1AhNOxB",
+      "name": "Lightbringer PCs check a new Outlook trait",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Lightbringers",
+        "level": 1,
+        "active": false,
+        "description": "<p>Each Lightbringer PC in the Cell may choose an additional Outlook trait.</p>",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 200,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!m669HvxW5puAL6uJ.bORtkSSEZ1AhNOxB"
+    },
+    {
+      "_id": "60ZOsHc9tN91AQh4",
+      "name": "+1 favor after completing an Outlook quest",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Lightbringers",
+        "level": 1,
+        "active": false,
+        "description": "",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 300,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!m669HvxW5puAL6uJ.60ZOsHc9tN91AQh4"
+    },
+    {
+      "_id": "RCFRrIa85fXl9y3n",
+      "name": "+2 Barter",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Lightbringers",
+        "level": 2,
+        "active": false,
+        "description": "<p>The Cell gains 2 barter.</p>",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 400,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!m669HvxW5puAL6uJ.RCFRrIa85fXl9y3n"
+    },
+    {
+      "_id": "afi2u0Z9GDjWX33h",
+      "name": "+1 Influence when on Hom",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Lightbringers",
+        "level": 2,
+        "active": false,
+        "description": "",
+        "variants": {
+          "challenge": "<p>+1d on challenge rolls when trying to influence others on Hom</p>"
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 500,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!m669HvxW5puAL6uJ.afi2u0Z9GDjWX33h"
+    },
+    {
+      "_id": "qwzGFrb1bXVWKXIz",
+      "name": "Gain a new Cell contact",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Lightbringers",
+        "level": 2,
+        "active": false,
+        "description": "",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 600,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!m669HvxW5puAL6uJ.qwzGFrb1bXVWKXIz"
+    },
+    {
+      "_id": "JzQnPEyxFSjmUcDu",
+      "name": "+3 Barter",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Lightbringers",
+        "level": 3,
+        "active": false,
+        "description": "<p>The Cell gains 3 barter.</p>",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 700,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!m669HvxW5puAL6uJ.JzQnPEyxFSjmUcDu"
+    },
+    {
+      "_id": "ilAEiOpe0YLUgVd7",
+      "name": "Gain a new Associate",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Lightbringers",
+        "level": 3,
+        "active": false,
+        "description": "",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 800,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!m669HvxW5puAL6uJ.ilAEiOpe0YLUgVd7"
+    },
+    {
+      "_id": "sFATBEEQtdkjofUb",
+      "name": "+2 status with one Outlook faction",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Lightbringers",
+        "level": 3,
+        "active": false,
+        "description": "",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 900,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!m669HvxW5puAL6uJ.sFATBEEQtdkjofUb"
+    },
+    {
+      "_id": "RADmHF4TjoWxunNM",
+      "name": "+4 Barter",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Lightbringers",
+        "level": 4,
+        "active": false,
+        "description": "<p>The Cell gains 4 barter.</p>",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 1000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!m669HvxW5puAL6uJ.RADmHF4TjoWxunNM"
+    },
+    {
+      "_id": "EMl0bQRH6ieRlwzT",
+      "name": "+1 status with all Outlook factions",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Lightbringers",
+        "level": 4,
+        "active": false,
+        "description": "",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 1100,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!m669HvxW5puAL6uJ.EMl0bQRH6ieRlwzT"
+    },
+    {
+      "_id": "0q9JkpHjtDQXrtE0",
+      "name": "Lightbringer PCs get one free push per session",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Lightbringers",
+        "level": 4,
+        "active": false,
+        "description": "<p>All Lightbringer PCs get one free push per session when using an Outlook Eminence, and can change an Eminence to Conviction or Unity.</p>",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 1200,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!m669HvxW5puAL6uJ.0q9JkpHjtDQXrtE0"
+    }
+  ],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Lightbringers",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/factions/lightbringers.png"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 400,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "_id": "X6LyGCLtcmXRpf7W",
+  "name": "Sacrifice",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/joanites.png",
+  "system": {
+    "type": "aspect",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p><b>Joanite Aspect.</b> Sacrifice allows you to take on the wounds of another. You can do this at the moment the other character would be wounded, or you can heal an already wounded character by taking the wound yourself.</p><p>Sacrifice costs <b>4 stress</b> to activate and takes effect immediately. You must be able to see the companion you are protecting.</p><p>On a successful Synthesis roll, take on a single instance of harm that a companion would suffer, or has suffered, upon yourself instead. You can resist this harm normally. On a critical, you can mark your <b>special armor</b> check box to resist it. If you take on severe or fatal harm while using Sacrifice, up to ten companions within line of sight gain <b>potency on their next action rolls</b>.</p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 9200,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!X6LyGCLtcmXRpf7W"
+}

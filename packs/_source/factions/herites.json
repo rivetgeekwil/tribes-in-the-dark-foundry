@@ -1,0 +1,449 @@
+{
+  "_id": "1VDhXQRgSkfafXge",
+  "_key": "!actors!1VDhXQRgSkfafXge",
+  "name": "Herites",
+  "type": "faction",
+  "img": "systems/titd/ui/factions/ink/herites.png",
+  "system": {
+    "tier": {
+      "value": 0,
+      "max": 6
+    },
+    "hold": "strong",
+    "type": "outlook",
+    "summary": "Believers in freedom from the Fatimas, the Z'bri, or any authority at all",
+    "status": 0,
+    "favor": {
+      "value": 0,
+      "max": 9
+    },
+    "isOutlook": true,
+    "countsForCellTier": true,
+    "tracks": [],
+    "requires": "",
+    "advancement": {
+      "tier1": 0,
+      "tier2": 0,
+      "tier3": 0,
+      "tier4": 0
+    },
+    "territory": {
+      "value": "",
+      "show": false
+    },
+    "assets": {
+      "value": "",
+      "show": false
+    },
+    "quirks": {
+      "value": "",
+      "show": false
+    },
+    "members": [
+      {
+        "id": "srqYUpF3n0Y9xz0E",
+        "uuid": "Compendium.titd.npcs.Actor.srqYUpF3n0Y9xz0E",
+        "name": "Kyrt the Free",
+        "show": false
+      },
+      {
+        "id": "FeCR5GBk29a5h2Ng",
+        "uuid": "Compendium.titd.npcs.Actor.FeCR5GBk29a5h2Ng",
+        "name": "Jos",
+        "show": false
+      },
+      {
+        "id": "RViTRbbTt4jqvLSX",
+        "uuid": "Compendium.titd.npcs.Actor.RViTRbbTt4jqvLSX",
+        "name": "Troy Fenys",
+        "show": false
+      },
+      {
+        "id": "XSp8wEeJN0p0XtBT",
+        "uuid": "Compendium.titd.npcs.Actor.XSp8wEeJN0p0XtBT",
+        "name": "Raven",
+        "show": false
+      }
+    ],
+    "relatedFactions": [],
+    "goals": [],
+    "situation": "",
+    "description": "<p>Herites believe in personal freedom, from the Fatimas, the Z'bri, or any authority at all. They hone the rage and bitterness many Fallen feel into the drive to do something about it. Some are violent radicals dedicated to overthrowing the Fatimas; many are teachers, providers, and protectors of those who cannot do so for themselves.</p><p><b>Eminences:</b> Freedom or Recognition.</p>"
+  },
+  "items": [
+    {
+      "_id": "FCJXfT5vZdQjAkEb",
+      "name": "+1 Barter",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Herites",
+        "level": 1,
+        "active": false,
+        "description": "<p>The Cell gains 1 barter.</p>",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!1VDhXQRgSkfafXge.FCJXfT5vZdQjAkEb"
+    },
+    {
+      "_id": "4RN1hlYgXZ45dsy2",
+      "name": "Herite PCs check a new Outlook trait",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Herites",
+        "level": 1,
+        "active": false,
+        "description": "<p>Each Herite PC in the Cell may choose an additional Outlook trait.</p>",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 200,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!1VDhXQRgSkfafXge.4RN1hlYgXZ45dsy2"
+    },
+    {
+      "_id": "q0kkhAaqgubops2w",
+      "name": "+1d engagement on quests against the Tribes",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Herites",
+        "level": 1,
+        "active": false,
+        "description": "",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 300,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!1VDhXQRgSkfafXge.q0kkhAaqgubops2w"
+    },
+    {
+      "_id": "CCW3tGwW9idWIIkX",
+      "name": "+2 Barter",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Herites",
+        "level": 2,
+        "active": false,
+        "description": "<p>The Cell gains 2 barter.</p>",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 400,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!1VDhXQRgSkfafXge.CCW3tGwW9idWIIkX"
+    },
+    {
+      "_id": "f8EDqSEYrP2SvGkd",
+      "name": "+1 Lurk on Tribal lands",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Herites",
+        "level": 2,
+        "active": false,
+        "description": "",
+        "variants": {
+          "challenge": "<p>+1d on challenge rolls when sneaking through Tribal Lands</p>"
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 500,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!1VDhXQRgSkfafXge.f8EDqSEYrP2SvGkd"
+    },
+    {
+      "_id": "n9RmLjqM7XzxgvLl",
+      "name": "Infiltrator cadres are +1 tier",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Herites",
+        "level": 2,
+        "active": false,
+        "description": "",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 600,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!1VDhXQRgSkfafXge.n9RmLjqM7XzxgvLl"
+    },
+    {
+      "_id": "HAQBlAQzsKj1dmn1",
+      "name": "+3 Barter",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Herites",
+        "level": 3,
+        "active": false,
+        "description": "<p>The Cell gains 3 barter.</p>",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 700,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!1VDhXQRgSkfafXge.HAQBlAQzsKj1dmn1"
+    },
+    {
+      "_id": "Gk7of3rDJI5FEM0H",
+      "name": "Gain a Sanctuary upgrade",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Herites",
+        "level": 3,
+        "active": false,
+        "description": "",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 800,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!1VDhXQRgSkfafXge.Gk7of3rDJI5FEM0H"
+    },
+    {
+      "_id": "pC2JTcqpwg28HH1P",
+      "name": "Gain a new infiltrator cadre",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Herites",
+        "level": 3,
+        "active": false,
+        "description": "",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 900,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!1VDhXQRgSkfafXge.pC2JTcqpwg28HH1P"
+    },
+    {
+      "_id": "7Rg81ScS1C7dJMII",
+      "name": "+4 Barter",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Herites",
+        "level": 4,
+        "active": false,
+        "description": "<p>The Cell gains 4 barter.</p>",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 1000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!1VDhXQRgSkfafXge.7Rg81ScS1C7dJMII"
+    },
+    {
+      "_id": "cKtWaCepBRouRFCL",
+      "name": "+1 status with Keepers and Outlanders",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Herites",
+        "level": 4,
+        "active": false,
+        "description": "",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 1100,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!1VDhXQRgSkfafXge.cKtWaCepBRouRFCL"
+    },
+    {
+      "_id": "FLMXsAPgxm2q6zGE",
+      "name": "Herite PCs get one free push per session",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Herites",
+        "level": 4,
+        "active": false,
+        "description": "<p>All Herite PCs get one free push per session when using an Outlook Eminence, and can change an Eminence to Freedom or Recognition.</p>",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 1200,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!1VDhXQRgSkfafXge.FLMXsAPgxm2q6zGE"
+    }
+  ],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Herites",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/factions/herites.png"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 200,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

@@ -1,0 +1,28 @@
+<div class="eminences">
+  <h3 class="titd-header">{{localize 'TITD.Eminences.Title'}}</h3>
+  {{#unless nonTribal}}
+    <div class="eminence-row">
+      <label data-tooltip="{{localize 'TITD.Eminences.Tribal'}}">{{localize 'TITD.Tribes.Tribe'}}</label>
+      <select class="clear-select" name="system.eminences.tribal">
+        {{eminenceOptions tribalEminenceOptions system.eminences.tribal}}
+      </select>
+    </div>
+  {{/unless}}
+  <div class="eminence-row">
+    <label data-tooltip="{{localize 'TITD.Eminences.Outlook'}}">{{localize 'TITD.Outlooks.Outlook'}}</label>
+    <select class="clear-select" name="system.eminences.outlook">
+      {{eminenceOptions outlookEminenceOptions system.eminences.outlook}}
+    </select>
+  </div>
+  {{#if nonTribal}}
+    {{#if awakened}}
+      <div class="eminence-row">
+        <label data-tooltip="{{localize 'TITD.Eminences.SecondOutlook'}}">{{localize 'TITD.Outlooks.Outlook'}}</label>
+        <select class="clear-select" name="system.eminences.tribal">
+          {{eminenceOptions tribalEminenceOptions system.eminences.tribal}}
+        </select>
+      </div>
+    {{/if}}
+  {{/if}}
+  <p class="hint">{{localize 'TITD.Eminences.UsesOnActions'}}</p>
+</div>

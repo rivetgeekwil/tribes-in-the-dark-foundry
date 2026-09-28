@@ -1,0 +1,35 @@
+{
+  "_id": "gKEJDpEsaCcSKoBJ",
+  "name": "Fine Semi-Automatic Firearm",
+  "type": "gear",
+  "img": "systems/titd/ui/gear/weapon.svg",
+  "system": {
+    "type": "playbook",
+    "category": "weapon",
+    "fine": true,
+    "loadout": 1,
+    "uses": {
+      "value": 0,
+      "max": 3
+    },
+    "equipped": false,
+    "broken": false,
+    "description": "<p>A meticulously restored pre-Fall sidearm or rifle. More accurate, reliable, and faster to fire than black-powder weapons, but requires hard-to-come-by ammunition (must use an Acquire Asset downtime activity to obtain more ammo). <b>3 uses.</b></p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 6300,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!gKEJDpEsaCcSKoBJ"
+}

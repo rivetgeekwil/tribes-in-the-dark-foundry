@@ -1,0 +1,194 @@
+{
+  "_id": "jMCb3UDtBDh6SVX1",
+  "_key": "!actors!jMCb3UDtBDh6SVX1",
+  "name": "Magdalites",
+  "type": "faction",
+  "img": "systems/titd/ui/factions/ink/magdalites.png",
+  "system": {
+    "tier": {
+      "value": 3,
+      "max": 6
+    },
+    "hold": "strong",
+    "type": "tribe",
+    "summary": "The Tribe of Magdalen the Lover: diplomats, counselors, concubines, and lovers",
+    "status": 0,
+    "favor": {
+      "value": 0,
+      "max": 9
+    },
+    "isOutlook": false,
+    "countsForCellTier": true,
+    "tracks": [],
+    "requires": "",
+    "advancement": {
+      "tier1": 0,
+      "tier2": 0,
+      "tier3": 0,
+      "tier4": 0
+    },
+    "territory": {
+      "value": "",
+      "show": false
+    },
+    "assets": {
+      "value": "",
+      "show": false
+    },
+    "quirks": {
+      "value": "",
+      "show": false
+    },
+    "members": [
+      {
+        "id": "NGKCeCBRRkefDMoE",
+        "uuid": "Compendium.titd.npcs.Actor.NGKCeCBRRkefDMoE",
+        "name": "Eshlazi",
+        "show": false
+      },
+      {
+        "id": "kUIZ4O11e7m6vpey",
+        "uuid": "Compendium.titd.npcs.Actor.kUIZ4O11e7m6vpey",
+        "name": "Karva",
+        "show": false
+      },
+      {
+        "id": "olnOWCr6GGOdf4ih",
+        "uuid": "Compendium.titd.npcs.Actor.olnOWCr6GGOdf4ih",
+        "name": "Dhara Ibenkin",
+        "show": false
+      },
+      {
+        "id": "HD27m5fgr8thU1at",
+        "uuid": "Compendium.titd.npcs.Actor.HD27m5fgr8thU1at",
+        "name": "Armatha Hevkin",
+        "show": false
+      },
+      {
+        "id": "n3ulA9dwnDQKtomY",
+        "uuid": "Compendium.titd.npcs.Actor.n3ulA9dwnDQKtomY",
+        "name": "Layla Cardikin",
+        "show": false
+      }
+    ],
+    "relatedFactions": [],
+    "goals": [],
+    "situation": "",
+    "description": "<p>Seductive and beautiful, the Tribe of Magdalen the Lover devote themselves to the pursuit of pleasure in all forms and the exploration of emotion and human nature. Holding Eminence over Sensuality and Conflict, they serve as diplomats, counselors, concubines, and lovers. Magdalite culture is built on finding, keeping, and utilizing secrets.</p>"
+  },
+  "items": [
+    {
+      "_id": "yMZeMbIaIT0aIncJ",
+      "name": "+1d Resolve resist against temptation (seduction, drugs, etc.)",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Magdalites",
+        "level": 1,
+        "active": false,
+        "description": "",
+        "variants": {
+          "challenge": "<p>+1d to push with Resolve against temptation (seduction, drugs, etc.)</p>"
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!jMCb3UDtBDh6SVX1.yMZeMbIaIT0aIncJ"
+    },
+    {
+      "_id": "ECtbn1bBh8ax0dAm",
+      "name": "Barter equal to Cell tier +1",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Magdalites",
+        "level": 1,
+        "active": false,
+        "description": "",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 200,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!jMCb3UDtBDh6SVX1.ECtbn1bBh8ax0dAm"
+    },
+    {
+      "_id": "js5vZIH39cm4FLwd",
+      "name": "+1d when pursuing a diversion",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Magdalites",
+        "level": 1,
+        "active": false,
+        "description": "",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 300,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!jMCb3UDtBDh6SVX1.js5vZIH39cm4FLwd"
+    }
+  ],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Magdalites",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/factions/magdalites.png"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 1000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

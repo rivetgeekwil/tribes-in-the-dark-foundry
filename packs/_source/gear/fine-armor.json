@@ -1,0 +1,35 @@
+{
+  "_id": "OVLWYSzHwyNspe4M",
+  "name": "Fine Armor",
+  "type": "gear",
+  "img": "systems/titd/ui/gear/armor.svg",
+  "system": {
+    "type": "playbook",
+    "category": "armor",
+    "fine": true,
+    "loadout": 1,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "equipped": false,
+    "broken": false,
+    "description": "<p>Leather and chain armor reinforced with relic armor pieces and custom-fitted to you. When you use this item, tick your armor box on your sheet. It counts as <b>quality</b> against physical injury, reducing harm further than regular armor when you resist it. This replaces standard armor, but not heavy armor. <em>What was the most grievous injury your armor has protected you against?</em></p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 3500,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!OVLWYSzHwyNspe4M"
+}

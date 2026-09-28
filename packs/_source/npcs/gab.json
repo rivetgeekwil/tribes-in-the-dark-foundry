@@ -1,0 +1,52 @@
+{
+  "_id": "tgYF6nO7GuHxSotD",
+  "_key": "!actors!tgYF6nO7GuHxSotD",
+  "name": "Gab",
+  "type": "npc",
+  "img": "systems/titd/ui/npcs/ink/gab.png",
+  "system": {
+    "summary": "Gab is a Leox hunter and guide from the Eastern Hills. They are peaceable and outgoing, interested in meeting Fallen, and will offer to trade assistance for goods or help with their village, which has suffered raids by Boarhead's warriors.",
+    "highlights": "Friendly, resourceful, trustworthy",
+    "category": "other",
+    "tribe": "",
+    "outlook": "",
+    "faction": "Outlanders",
+    "affiliation": "Leox",
+    "factions": [
+      {
+        "id": "RFtlQaQg8p9NXumP",
+        "uuid": "Compendium.titd.factions.Actor.RFtlQaQg8p9NXumP",
+        "name": "Outlanders"
+      }
+    ],
+    "pcs": [],
+    "cells": [],
+    "cellContact": false,
+    "description": ""
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Gab",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/npcs/gab.png"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 600,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

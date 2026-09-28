@@ -1,0 +1,32 @@
+{
+  "_id": "hlTwL9r89fxm8adl",
+  "name": "Midnight Oil",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/terashebans.png",
+  "system": {
+    "type": "special",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p>Before undertaking a quest, you put in the extra effort to ensure everything will go right. You can take <b>two stress</b> in exchange for <b>+1d to the engagement roll</b> for a quest. More than one character can't use this ability on the same quest.</p><p><em>What drives you to push yourself beyond exhaustion? Have you ever gone too far?</em></p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 4100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!hlTwL9r89fxm8adl"
+}

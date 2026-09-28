@@ -1,0 +1,32 @@
+{
+  "_id": "NhNeFzEEdTPdhpuL",
+  "name": "Formula: Ignite",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/keepers.png",
+  "system": {
+    "type": "formula",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p><b>Technosmithing Formula.</b> Power an object, regardless of the fuel or energy source required, for a short period. Ignite allows vehicles to operate without fuel and flashlights to function without batteries.</p><p><em>Requires Technosmithing. Activate with a push or a Technosmithing use.</em></p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 7500,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!NhNeFzEEdTPdhpuL"
+}

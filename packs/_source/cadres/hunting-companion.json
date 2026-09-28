@@ -1,0 +1,32 @@
+{
+  "_id": "lbYZyCHCf3FFNihU",
+  "name": "Hunting Companion",
+  "type": "cadre",
+  "img": "systems/titd/ui/items/expert.svg",
+  "system": {
+    "type": "expert",
+    "cadreTypes": [],
+    "specialty": "Hunter",
+    "edges": "",
+    "flaws": "",
+    "harm": 0,
+    "qualityBonus": 0,
+    "description": "<p>A trained animal that obeys your commands and works with you as a partner. Counts as an Expert (Hunter).</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 1800,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!lbYZyCHCf3FFNihU"
+}

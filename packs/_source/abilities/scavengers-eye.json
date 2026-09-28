@@ -1,0 +1,34 @@
+{
+  "_id": "QlJ5PDJLfB9rgSTB",
+  "name": "Scavenger's Eye",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/keepers.png",
+  "system": {
+    "type": "special",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p>You've sharpened your ability to find useful things among the ruins of Vimary. Gain <b>potency on Survey or Hunt</b> rolls when searching for hidden relics, technological caches, or identifying valuable salvage. You always recognize something from the World Before, even if it has been weathered, repurposed, or deliberately disguised as something natural or handmade. For example, you can tell the difference between mass-produced and handmade leather, even if both look and feel identical.</p><p><em>What was the first thing you recognized as useful that others overlooked? How do you feel when you spot a relic being used as a doorstop or a hairpin by someone who has no idea what they hold?</em></p>",
+    "variants": {
+      "challenge": "<p>Gain <b>potency</b> on a Survey or Hunt challenge roll when searching for hidden relics, technological caches, or valuable salvage. You always recognize something from the World Before, even when it's weathered, repurposed, or disguised.</p><p><em>What was the first thing you recognized as useful that others overlooked? How do you feel when you spot a relic being used as a doorstop or a hairpin by someone who has no idea what they hold?</em></p>"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 6300,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!QlJ5PDJLfB9rgSTB"
+}

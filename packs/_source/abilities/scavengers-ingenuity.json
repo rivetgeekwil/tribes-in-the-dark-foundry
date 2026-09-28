@@ -1,0 +1,32 @@
+{
+  "_id": "rCAJGF7eOljlXuRB",
+  "name": "Scavenger's Ingenuity",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/outlanders.png",
+  "system": {
+    "type": "special",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p>Broken things can still be useful. Ruins and other remnants of the World Before are your treasure troves, and you always find something useful when you search them. <b>Push yourself</b> to do one of the following: improvise the perfect tool — create a makeshift shelter — rig a cunning trap.</p><ul><li>When you improvise the perfect tool, in moments you cobble together odds and ends into exactly the implement the situation demands: a lockpick from wire, a splint from scrap wood, a makeshift pulley from a metal cylinder and rope. You can choose one item from the basic gear list without marking its load box; it has 1 use and then ceases to function.</li><li>When you create a makeshift shelter, you gather materials to create shelter for your Cell from the environment, wildlife, or prying eyes. This shelter lasts for one scene.</li><li>When you rig a cunning trap, you lash parts together into a single-use snare, distraction, or sabotage device. This trap works once and then becomes useless.</li></ul><p><em>What was the first thing you pulled from the ruins that saved a life? Do you see the World Before as a graveyard, a treasure trove, or a teacher?</em></p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 7300,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!rCAJGF7eOljlXuRB"
+}

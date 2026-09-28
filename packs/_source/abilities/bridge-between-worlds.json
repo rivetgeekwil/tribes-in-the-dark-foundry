@@ -1,0 +1,32 @@
+{
+  "_id": "sLXJ625LyBUBIWu3",
+  "name": "Bridge Between Worlds",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/outlanders.png",
+  "system": {
+    "type": "special",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p>Your words can reach Tribals, Fallen, Keepers, and Outlanders alike. When mediating disputes between groups, <b>push yourself</b> to achieve a higher level of effect (limited effect becomes standard, etc.). If the Weaver agrees, you can have a limited effect where none would otherwise exist.</p><p><em>Whose words were the hardest for you to hear? What resolution to a conflict was the most satisfying to you?</em></p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 7100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!sLXJ625LyBUBIWu3"
+}

@@ -1,0 +1,32 @@
+{
+  "_id": "xGJzlm0Nm64QuskN",
+  "name": "Diplomat",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/magdalites.png",
+  "system": {
+    "type": "special",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p>When you witness the swearing of an oath, all parties are marked and bound by it. Completing the ritual creates an unmistakable mark on all participants, such as a tattoo or brand, that is even visible in the River of Dream or on spirits. The mark remains until the oath is fulfilled. Anyone who breaks the oath (including yourself) is <b>cursed with severe harm</b> (incapacitating weakness, pain, and nightmare-induced insomnia) that remains until the character makes amends in accordance with the oath.</p><p><em>What kind of oaths do you most often witness or enforce? Have you ever regretted binding someone, or yourself, to a vow?</em></p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 3100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!xGJzlm0Nm64QuskN"
+}

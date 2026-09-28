@@ -1,0 +1,52 @@
+{
+  "_id": "pW22AD0CCR2ZRo2j",
+  "_key": "!actors!pW22AD0CCR2ZRo2j",
+  "name": "Hal Ninva",
+  "type": "npc",
+  "img": "systems/titd/ui/npcs/ink/hal-ninva.png",
+  "system": {
+    "summary": "A former Terasheban, Hal is a recent outcast who has quickly built a base of popular support both in and out of the faction. He is the quintessential politician, playing different sides against each other and working to solidify his own position and power.",
+    "highlights": "Charismatic, deceptive, iron-willed",
+    "category": "fallen",
+    "tribe": "",
+    "outlook": "lightbringer",
+    "faction": "",
+    "affiliation": "",
+    "factions": [
+      {
+        "id": "m669HvxW5puAL6uJ",
+        "uuid": "Compendium.titd.factions.Actor.m669HvxW5puAL6uJ",
+        "name": "Lightbringers"
+      }
+    ],
+    "pcs": [],
+    "cells": [],
+    "cellContact": true,
+    "description": "<p>A Cell contact: +1 status with Lightbringers, -1 status with Terashebans.</p>"
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Hal Ninva",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/npcs/hal-ninva.png"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 3700,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

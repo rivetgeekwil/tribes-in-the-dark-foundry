@@ -1,0 +1,43 @@
+<div class="entanglements items-block">
+  <div class="item-header titd-header assets-header">
+    <a class="item-control add-entanglement" title="{{localize 'TITD.Cell.Entanglements.Add'}}"><i class="fas fa-plus"></i></a>
+    <h3 data-tooltip="{{localize 'TITD.Cell.Entanglements.Hint'}}">{{localize 'TITD.Cell.Entanglements.Title'}}</h3>
+  </div>
+  {{#if entanglements.length}}
+    <div class="asset-table entanglement-table">
+      <div class="asset-head">{{localize 'TITD.Cell.Entanglements.Name'}}</div>
+      <div class="asset-head" data-tooltip="{{localize 'TITD.Cell.Entanglements.KindHint'}}">{{localize 'TITD.Cell.Entanglements.Kind'}}</div>
+      <div class="asset-head">{{localize 'TITD.Cell.Entanglements.Size'}}</div>
+      <div class="asset-head" data-tooltip="{{localize 'TITD.Cell.Entanglements.ClockHint'}}">{{localize 'TITD.Cell.Entanglements.Clock'}}</div>
+      <div class="asset-head">{{localize 'TITD.Cell.Entanglements.Notes'}}</div>
+      <div class="asset-head"></div>
+      {{#each entanglements as |e|}}
+        <div class="asset-cell"><input class="clear-input entanglement-field" type="text" data-index="{{e.index}}" data-field="name" value="{{e.name}}" placeholder="{{localize 'TITD.Cell.Entanglements.DefaultName'}}" /></div>
+        <div class="asset-cell">
+          <select class="clear-select entanglement-field" data-index="{{e.index}}" data-field="kind">
+            {{#each @root.entanglementKinds as |k|}}
+              <option value="{{k.key}}"{{#iff k.key "===" e.kind}} selected{{/iff}}>{{k.label}}</option>
+            {{/each}}
+          </select>
+        </div>
+        <div class="asset-cell">
+          <select class="clear-select entanglement-field" data-index="{{e.index}}" data-field="size">
+            {{#each @root.clockSizes as |n|}}
+              <option value="{{n}}"{{#iff n "===" e.clock.max}} selected{{/iff}}>{{n}}</option>
+            {{/each}}
+          </select>
+        </div>
+        <div class="asset-cell">
+          <div class="supply-block entanglement-clock{{#if e.full}} full{{/if}}" data-index="{{e.index}}">
+            <a class="entanglement-clear" data-index="{{e.index}}" title="{{localize 'TITD.Track.Clear'}}"><i class="fas fa-rotate-left"></i></a>
+            {{#numLoop e.clock.max}}<span class="supply-step value-box{{#iff this "<" e.clock.value}} active{{/iff}}" data-index="{{this}}"></span>{{/numLoop}}
+          </div>
+        </div>
+        <div class="asset-cell"><input class="clear-input entanglement-field" type="text" data-index="{{e.index}}" data-field="notes" value="{{e.notes}}" /></div>
+        <div class="asset-cell"><a class="item-control entanglement-delete" data-index="{{e.index}}" title="{{localize 'TITD.Cell.Entanglements.Delete'}}"><i class="fas fa-trash"></i></a></div>
+      {{/each}}
+    </div>
+  {{else}}
+    <p class="hint">{{localize 'TITD.Cell.Entanglements.Empty'}}</p>
+  {{/if}}
+</div>

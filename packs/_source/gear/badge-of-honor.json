@@ -1,0 +1,35 @@
+{
+  "_id": "EzFwysAUI8t9ugiS",
+  "name": "Badge of Honor",
+  "type": "gear",
+  "img": "systems/titd/ui/gear/gear.svg",
+  "system": {
+    "type": "playbook",
+    "category": "gear",
+    "fine": false,
+    "loadout": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "equipped": false,
+    "broken": false,
+    "description": "<p>A tattoo, body modification, badge on your armor, or some other indicator of your former rank, cadre, unit, Crusades you've been on, or some other element of your history. <em>What does the badge look like, and what does it mean to you, or to someone else who sees it?</em></p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 3400,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!EzFwysAUI8t9ugiS"
+}

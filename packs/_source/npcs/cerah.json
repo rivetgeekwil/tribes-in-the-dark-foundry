@@ -1,0 +1,52 @@
+{
+  "_id": "N9I04MMCAyG5LswT",
+  "_key": "!actors!N9I04MMCAyG5LswT",
+  "name": "Cerah",
+  "type": "npc",
+  "img": "systems/titd/ui/actors/character.svg",
+  "system": {
+    "summary": "Cerah is a relatively new Child and fanatically devoted to Lilith. She's known for arguing for more brazen action by the Children against the Z'bri and the Children's enemies.",
+    "highlights": "Aggressive, inspired, compassionate",
+    "category": "fallen",
+    "tribe": "",
+    "outlook": "lilith",
+    "faction": "",
+    "affiliation": "",
+    "factions": [
+      {
+        "id": "2IH5ABN7PJDGchd7",
+        "uuid": "Compendium.titd.factions.Actor.2IH5ABN7PJDGchd7",
+        "name": "Children of Lilith"
+      }
+    ],
+    "pcs": [],
+    "cells": [],
+    "cellContact": false,
+    "description": ""
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Cerah",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/actors/character-token.svg"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 9400,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

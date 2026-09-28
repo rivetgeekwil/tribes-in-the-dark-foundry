@@ -1,0 +1,34 @@
+{
+  "_id": "PGq2yAqtZ12OfjBH",
+  "name": "Voice of the Sacred",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/outlanders.png",
+  "system": {
+    "type": "special",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p>Your words bridge the seen and unseen, and you are an accomplished ritualist. When you lead or perform a ritual, you gain <b>+1d to Dream rolls</b>. You know how to perform one type of ritual and can take this special ability multiple times to learn more.</p><p><em>Who taught you the rituals you carry, and what did the lesson cost you? What do the spirits ask of you in return for your voice?</em></p>",
+    "variants": {
+      "challenge": "<p>When you lead or perform a ritual, gain <b>+1d to a Dream challenge roll</b>. You know one type of ritual and can take this special ability again to learn more.</p><p><em>Who taught you the rituals you carry, and what did the lesson cost you? What do the spirits ask of you in return for your voice?</em></p>"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 7400,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!PGq2yAqtZ12OfjBH"
+}

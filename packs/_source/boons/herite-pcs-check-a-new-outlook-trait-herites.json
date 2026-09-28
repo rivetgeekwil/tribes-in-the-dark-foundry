@@ -1,0 +1,29 @@
+{
+  "_id": "pqKbtXK19mt3MB0Q",
+  "name": "Herite PCs check a new Outlook trait (Herites)",
+  "type": "boon",
+  "img": "systems/titd/ui/items/boon.svg",
+  "system": {
+    "faction": "Herites",
+    "level": 1,
+    "active": false,
+    "description": "<p>Each Herite PC in the Cell may choose an additional Outlook trait.</p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 201,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!pqKbtXK19mt3MB0Q"
+}

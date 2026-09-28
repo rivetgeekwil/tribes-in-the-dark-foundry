@@ -1,0 +1,32 @@
+{
+  "_id": "wtEo9NTWJhci0KLu",
+  "name": "Coordinator",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/terashebans.png",
+  "system": {
+    "type": "special",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p>You are good at arranging and timing events. Each downtime, you gain an <b>additional downtime activity</b>. You can give this activity to another Cell member, and use it in flashbacks during quests.</p><p><em>How do you keep track of everything? What's the most elaborate plan you've ever set in motion?</em></p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 3700,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!wtEo9NTWJhci0KLu"
+}

@@ -1,0 +1,35 @@
+{
+  "_id": "pIm6B0duP9hLj0L4",
+  "name": "Fine Knife",
+  "type": "gear",
+  "img": "systems/titd/ui/gear/weapon.svg",
+  "system": {
+    "type": "playbook",
+    "category": "weapon",
+    "fine": true,
+    "loadout": 1,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "equipped": false,
+    "broken": false,
+    "description": "<p>A wickedly sharp, long knife with a bone handle. Perfectly balanced for throwing or precision slicing. Yagan knives are often passed down within a family or from master to student. <em>Who gave you yours? What does the handle look like?</em></p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 5200,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!pIm6B0duP9hLj0L4"
+}

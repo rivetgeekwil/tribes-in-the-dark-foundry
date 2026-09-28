@@ -1,0 +1,33 @@
+{
+  "_id": "842PHDS6dNX7R64c",
+  "name": "Secure",
+  "type": "upgrade",
+  "img": "systems/titd/ui/items/upgrade.svg",
+  "system": {
+    "focus": "sanctuary",
+    "key": "",
+    "group": "",
+    "boxes": {
+      "value": 0,
+      "max": 2
+    },
+    "description": "<p>Your sanctuary comes equipped with a reinforced structure and doors, locks, warning systems, and a hidden entrance in a concealed location. A second upgrade improves the reinforcement and provides spiritual defenses against Dreamers and Sundering. If the defenses are breached or the location is discovered, two resources must be spent to rebuild the defenses and/or relocate the sanctuary.</p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 30,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!842PHDS6dNX7R64c"
+}

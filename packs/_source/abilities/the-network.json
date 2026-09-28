@@ -1,0 +1,32 @@
+{
+  "_id": "nBKhhzao3IJEL4L0",
+  "name": "The Network",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/marians.png",
+  "system": {
+    "type": "special",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p>The Silent Ones are everywhere, hidden in plain sight: a Joanite Watch officer who looks the other way, a Sheban scribe who misfiles a record, a Dahlian who happens to be in Bazaar at exactly the right moment. Mark <b>special armor</b> to declare that a Tribal you encounter is a Silent One and provides a single specific aid: a warning, a well-timed distracting word, a door left unbarred, etc. The Weaver determines what's plausible given the situation. Your benefactor has their own work to return to and doesn't stay around.</p><p><em>Who first taught you the recognition signs?</em></p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 6900,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!nBKhhzao3IJEL4L0"
+}

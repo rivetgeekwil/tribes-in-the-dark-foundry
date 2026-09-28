@@ -1,0 +1,52 @@
+{
+  "_id": "Z0Pnuj5ytv7IjZwt",
+  "_key": "!actors!Z0Pnuj5ytv7IjZwt",
+  "name": "Puck",
+  "type": "npc",
+  "img": "systems/titd/ui/npcs/ink/puck.png",
+  "system": {
+    "summary": "Puck's singular drive is to accumulate as many friends as they can. As such, they have many playmates from other Tribes. The problem is they don't like to share, even with Agnes, and want to keep all of their friends to themselves. This secret group of playmates, if discovered, is likely to get Puck, if not the entire lot, Banished.",
+    "highlights": "Popular, playful, capricious",
+    "category": "tribal",
+    "tribe": "agnite",
+    "outlook": "",
+    "faction": "",
+    "affiliation": "",
+    "factions": [
+      {
+        "id": "PnBOBS4pOG6c7OJG",
+        "uuid": "Compendium.titd.factions.Actor.PnBOBS4pOG6c7OJG",
+        "name": "Agnites"
+      }
+    ],
+    "pcs": [],
+    "cells": [],
+    "cellContact": false,
+    "description": ""
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Puck",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/npcs/puck.png"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 400,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

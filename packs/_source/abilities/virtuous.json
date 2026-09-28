@@ -1,0 +1,34 @@
+{
+  "_id": "kVSTVmqHid7i5GkT",
+  "name": "Virtuous",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/joanites.png",
+  "system": {
+    "type": "special",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p>You and all of your allies within line of sight gain <b>+1d to resist fear and corruption</b>. Virtuous applies to anything that can cause fear or corruption, natural or unnatural. You might take +1d to resist Z'bri Atmosphere, or for your cohort to hold fast when facing down a line of more heavily armed Joanites.</p><p><em>What gives you the strength to stand firm when others falter? Is it faith, conviction, or something unshakable inside you?</em></p>",
+    "variants": {
+      "challenge": "<p>You and all of your allies within line of sight gain <b>+1d to push</b> when resisting fear and corruption (including Z'bri Atmosphere).</p><p><em>What gives you the strength to stand firm when others falter? Is it faith, conviction, or something unshakable inside you?</em></p>"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 2900,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!kVSTVmqHid7i5GkT"
+}

@@ -1,0 +1,31 @@
+{
+  "_id": "jWnhmLkyNmLoG9a3",
+  "name": "+1d Resolve resist against temptation (seduction, drugs, etc.) (Magdalites)",
+  "type": "boon",
+  "img": "systems/titd/ui/items/boon.svg",
+  "system": {
+    "faction": "Magdalites",
+    "level": 1,
+    "active": false,
+    "description": "",
+    "variants": {
+      "challenge": "<p>+1d to push with Resolve against temptation (seduction, drugs, etc.)</p>"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 1000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!jWnhmLkyNmLoG9a3"
+}

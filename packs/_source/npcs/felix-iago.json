@@ -1,0 +1,52 @@
+{
+  "_id": "qgsNbmL1Ngzqu3BA",
+  "_key": "!actors!qgsNbmL1Ngzqu3BA",
+  "name": "Felix Iago",
+  "type": "npc",
+  "img": "systems/titd/ui/actors/character.svg",
+  "system": {
+    "summary": "Felix was born outside Vimary. A powerful Technosmith, he is driven to explore the world outside of Olympus and find his birthplace. To that end, he is building a giant dirigible. Once completed, it will require a crew.",
+    "highlights": "Frail, rambling, driven",
+    "category": "other",
+    "tribe": "",
+    "outlook": "",
+    "faction": "Keepers",
+    "affiliation": "Olympus",
+    "factions": [
+      {
+        "id": "lehgNMY5Qw2vnv8n",
+        "uuid": "Compendium.titd.factions.Actor.lehgNMY5Qw2vnv8n",
+        "name": "Keepers"
+      }
+    ],
+    "pcs": [],
+    "cells": [],
+    "cellContact": false,
+    "description": ""
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Felix Iago",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/actors/character-token.svg"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 8400,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

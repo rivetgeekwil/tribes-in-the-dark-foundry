@@ -1,0 +1,32 @@
+{
+  "_id": "mBsUBXQJ02yYMVnI",
+  "name": "Rage",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/joshuans.png",
+  "system": {
+    "type": "aspect",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p><b>Joshuan/Lilithian Aspect.</b> Your body courses with rage and you channel powerful electrical attacks through the Eminence of Force, in response to Sundering being used in your presence.</p><p>Rage costs <b>4 stress</b> to activate and lasts until a clock fills.</p><p>On a successful Synthesis roll, you:</p><ul><li>Gain <b>+1d to Prowess resistance rolls</b>.</li><li>Gain <b>potency against any Z'bri that uses Sundering</b> within line of sight, as electricity from your body lashes out at them.</li><li><b>Ignore all harm penalties</b>, including acting normally when you have suffered severe or fatal harm. You can resist harm normally to reduce or avoid it. You must recover any harm you suffer normally during downtime.</li></ul><p>When Rage ends, all harm penalties come into effect. This includes fatal harm, which does not affect you while Rage is active, but will immediately kill you when Rage abates. Note that you must choose to resist any harm when it is inflicted; you can't wait until Rage goes away and the harm penalties take effect.</p><p>On an unsuccessful Synthesis roll, you gain all of the above effects, but you go into a blind rage, attacking anyone within line of sight. You have limited effect on any action that does not involve directly attacking another character. This effect can be resisted, fully negating it.</p><p>In either case, the Weaver will start a 4-segment clock.</p><ul><li><b>If the Synthesis roll was successful,</b> mark 1 tick for a 4-5 result, and then tick the clock whenever you make an action roll. Once the clock fills, the effects of Rage wear off.</li><li><b>If the Synthesis roll was unsuccessful</b> and you do not roll to resist the consequence of your PC going into a rage, the other PCs must tick the clock, either by avoiding your attacks or subduing you. When the clock fills, Rage wears off.</li></ul>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 9400,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!mBsUBXQJ02yYMVnI"
+}

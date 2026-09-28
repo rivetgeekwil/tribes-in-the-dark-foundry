@@ -1,0 +1,33 @@
+{
+  "_id": "MmTHUjszwGFFHwVn",
+  "name": "Ritual Space",
+  "type": "upgrade",
+  "img": "systems/titd/ui/items/upgrade.svg",
+  "system": {
+    "focus": "vision",
+    "key": "",
+    "group": "",
+    "boxes": {
+      "value": 0,
+      "max": 2
+    },
+    "description": "<p>The Cell has a dedicated space for doing ritual work, sheltered from distractions, with tools and paraphernalia for larger-scale workings. One upgrade allows the Cell to use its Vision rating in place of a ritual action or add +1d to a different action. A second upgrade adds +1 magnitude to any rituals or Synthesis performed within the ritual space. If the space is defiled or destroyed, it requires a long-term project to build and consecrate a new one.</p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 40,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!MmTHUjszwGFFHwVn"
+}

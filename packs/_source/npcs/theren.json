@@ -1,0 +1,52 @@
+{
+  "_id": "Y1BbLKK6uQ0f5YbM",
+  "_key": "!actors!Y1BbLKK6uQ0f5YbM",
+  "name": "Theren",
+  "type": "npc",
+  "img": "systems/titd/ui/npcs/ink/theren.png",
+  "system": {
+    "summary": "Theren is the proprietor of Theren's Den, a tavern on the top level of the Pit underneath Bazaar. He's known to have contacts all across Vimary, including Keepers, and possibly even in the Outlands.",
+    "highlights": "Open-minded, shrewd, hospitable",
+    "category": "tribal",
+    "tribe": "dahlian",
+    "outlook": "",
+    "faction": "",
+    "affiliation": "",
+    "factions": [
+      {
+        "id": "MVwcpwQQtiMBOVDS",
+        "uuid": "Compendium.titd.factions.Actor.MVwcpwQQtiMBOVDS",
+        "name": "Dahlians"
+      }
+    ],
+    "pcs": [],
+    "cells": [],
+    "cellContact": false,
+    "description": ""
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Theren",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/npcs/theren.png"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 900,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

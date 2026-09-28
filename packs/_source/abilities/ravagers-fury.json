@@ -1,0 +1,32 @@
+{
+  "_id": "0kv8YqKmQX7EAgQc",
+  "name": "Ravager's Fury",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/joshuans.png",
+  "system": {
+    "type": "special",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p><b>Push yourself</b> to do one of the following: unleash a superhuman feat of destruction — engage a small group on equal footing in close combat without penalty for scale. When your push targets Z'bri, it costs <b>one less stress</b>.</p><p><em>Where does the Fury come from?</em></p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 5300,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!0kv8YqKmQX7EAgQc"
+}

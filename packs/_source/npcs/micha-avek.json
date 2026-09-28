@@ -1,0 +1,46 @@
+{
+  "_id": "4kCcEhlldfXfNtfM",
+  "_key": "!actors!4kCcEhlldfXfNtfM",
+  "name": "Micha Avek",
+  "type": "npc",
+  "img": "systems/titd/ui/actors/character.svg",
+  "system": {
+    "summary": "Micha Avek (Miri'on) was born a Yagan and has only recently been Awakened. A prophet and strong in Synthesis, Micha wanders Vimary, searching for and bearing witness to signs of the Forgiver's return.",
+    "highlights": "Introspective, kind, spiritual",
+    "category": "fallen",
+    "tribe": "",
+    "outlook": "",
+    "faction": "",
+    "affiliation": "",
+    "factions": [],
+    "pcs": [],
+    "cells": [],
+    "cellContact": false,
+    "description": ""
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Micha Avek",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/actors/character-token.svg"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 9000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

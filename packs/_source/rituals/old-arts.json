@@ -1,0 +1,28 @@
+{
+  "_id": "Ez2HDmMMOmHG1kDQ",
+  "name": "Old Arts",
+  "type": "ritual",
+  "img": "systems/titd/ui/items/ritual.svg",
+  "system": {
+    "ritualType": "oldArts",
+    "eminence": "",
+    "magnitude": 0,
+    "description": "<p>You can perform rituals originating from before the closing of the Fold. Old Arts rituals cannot be learned from a long-term project; they must be granted from a Z'bri boon.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 500,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!Ez2HDmMMOmHG1kDQ"
+}

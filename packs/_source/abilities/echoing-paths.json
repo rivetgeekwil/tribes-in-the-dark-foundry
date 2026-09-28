@@ -1,0 +1,32 @@
+{
+  "_id": "QHSHk9yj8bgDO0Dg",
+  "name": "Echoing Paths",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/outlanders.png",
+  "system": {
+    "type": "special",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p>The wind whispers, and the stone remembers, and you can hear their voices. You may <b>push yourself</b> when using Hunt, Study, or Survey to sense residual \"echoes\" of events in a place or follow omens that reveal hidden paths.</p><p><em>When did you first hear what others could not? Do you welcome the words, or do you wish they would stop?</em></p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 7200,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!QHSHk9yj8bgDO0Dg"
+}

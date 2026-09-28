@@ -1,0 +1,52 @@
+{
+  "_id": "93KIpOi7EeAQLHo1",
+  "_key": "!actors!93KIpOi7EeAQLHo1",
+  "name": "Arcturius",
+  "type": "npc",
+  "img": "systems/titd/ui/actors/character.svg",
+  "system": {
+    "summary": "A curious young Keeper, Arcturius believes in learning through exploration and observation, free from his elders' prejudices. He shares a unique bond with Deus, a Lightbringer Poet, exchanging knowledge between Keepers and the Fallen.",
+    "highlights": "Curious, enthusiastic, honest, open",
+    "category": "other",
+    "tribe": "",
+    "outlook": "",
+    "faction": "Keepers",
+    "affiliation": "",
+    "factions": [
+      {
+        "id": "lehgNMY5Qw2vnv8n",
+        "uuid": "Compendium.titd.factions.Actor.lehgNMY5Qw2vnv8n",
+        "name": "Keepers"
+      }
+    ],
+    "pcs": [],
+    "cells": [],
+    "cellContact": false,
+    "description": ""
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Arcturius",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/actors/character-token.svg"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 6300,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "_id": "obDlGffa6KORUprU",
+  "name": "Relocate the sanctuary to Haven (Children of Lilith)",
+  "type": "boon",
+  "img": "systems/titd/ui/items/boon.svg",
+  "system": {
+    "faction": "Children of Lilith",
+    "level": 3,
+    "active": false,
+    "description": "<p>Cells with a Child of Lilith member can relocate their sanctuary to Haven. <b>Locked</b> until the Raising Haven milestone is complete.</p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 507,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!obDlGffa6KORUprU"
+}

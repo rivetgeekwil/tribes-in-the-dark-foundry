@@ -1,0 +1,32 @@
+{
+  "_id": "BBHHG4ibnHfF7o9K",
+  "name": "Hide'n'Seek",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/agnites.png",
+  "system": {
+    "type": "aspect",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p><b>Agnite Aspect.</b> You can hide behind nearly anything: a pebble, a fallen brick, a sapling. You aren't invisible and still make noise, so you still need to Lurk if you want to remain unheard or unseen.</p><p>Hide'n'Seek costs <b>3 stress</b> to activate and lasts a scene.</p><p>On a successful Synthesis roll, you gain <b>increased effect on Lurk actions</b>. You can have limited or greater effect when there should be none, including absurd situations such as crossing an open courtyard in full daylight by hiding behind small stones. On a critical, you gain two levels of effect.</p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 7900,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!BBHHG4ibnHfF7o9K"
+}

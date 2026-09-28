@@ -1,0 +1,34 @@
+{
+  "_id": "QaLVL8QwoPWvFnqn",
+  "name": "Worldly",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/dahlians.png",
+  "system": {
+    "type": "special",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p>You're familiar with the customs and practices of other Tribes, Outlanders, and Keepers. Gain <b>+1d</b> when you Consort with or Influence outsiders. This ability lets you easily slip into behaviors that put outsiders at ease, making them more accepting of you.</p><p><em>How did you learn so much about different cultures? Do you adapt easily, or do you carefully study those around you?</em></p>",
+    "variants": {
+      "challenge": "<p>You're familiar with the customs and practices of other Tribes, Outlanders, and Keepers. Add <b>+1d to a challenge roll</b> when you Consort with or Influence outsiders.</p><p><em>How did you learn so much about different cultures? Do you adapt easily, or do you carefully study those around you?</em></p>"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 1500,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!QaLVL8QwoPWvFnqn"
+}

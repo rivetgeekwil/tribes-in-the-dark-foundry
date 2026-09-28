@@ -1,0 +1,28 @@
+{
+  "_id": "BsmK305TER3p2EgP",
+  "name": "Nature",
+  "type": "ritual",
+  "img": "systems/titd/ui/items/ritual.svg",
+  "system": {
+    "ritualType": "nature",
+    "eminence": "",
+    "magnitude": 0,
+    "description": "<p>You can perform rituals that deal with the natural world, from plants and animals to natural forces such as the weather.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 400,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!BsmK305TER3p2EgP"
+}

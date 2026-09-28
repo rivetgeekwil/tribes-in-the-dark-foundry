@@ -1,0 +1,35 @@
+{
+  "_id": "8dNfo4pCyNnDhj3t",
+  "name": "Storage",
+  "type": "upgrade",
+  "img": "systems/titd/ui/items/upgrade.svg",
+  "system": {
+    "focus": "supply",
+    "key": "",
+    "group": "",
+    "boxes": {
+      "value": 0,
+      "max": 2
+    },
+    "description": "<p>The Cell starts with 6 resource boxes. Each Storage box adds a resource box (raise the resource boxes in the Cell's sheet settings). Can be purchased twice.</p>",
+    "variants": {
+      "downtime": "<p>The Cell's resource track is 8 boxes under the Downtime rules; each marked Storage box <b>adds 4 Resource boxes</b> (applied automatically). Can be purchased twice.</p>"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 30,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!8dNfo4pCyNnDhj3t"
+}

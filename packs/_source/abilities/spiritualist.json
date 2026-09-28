@@ -1,0 +1,34 @@
+{
+  "_id": "WjWlFC3aoYWtE1MP",
+  "name": "Spiritualist",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/yagans.png",
+  "system": {
+    "type": "special",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p>You may expend your <b>special armor</b> to resist a supernatural consequence, or push yourself when you contend with, communicate with, or employ supernatural forces.</p><p><em>What supernatural force have you faced that tested your will the most? Have you ever regretted calling upon the unseen?</em></p>",
+    "variants": {
+      "challenge": "<p>You may expend your <b>special armor</b> to push when reducing a supernatural consequence or when you are contending with supernatural forces.</p><p><em>What supernatural force have you faced that tested your will the most? Have you ever regretted calling upon the unseen?</em></p>"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 4900,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!WjWlFC3aoYWtE1MP"
+}

@@ -1,0 +1,218 @@
+{
+  "_id": "AjquDz7a1nX2FQ8k",
+  "name": "Fallen Dahlian",
+  "type": "playbook",
+  "img": "systems/titd/ui/playbooks/fallen-dahlian.png",
+  "system": {
+    "tribe": "dahlian",
+    "actions": {
+      "finesse": 1,
+      "trick": 2
+    },
+    "eminences": [
+      "illusion",
+      "motion"
+    ],
+    "backgrounds": [
+      {
+        "name": "Black Marketeer",
+        "bonuses": "Hunt +1, Influence +2",
+        "ability": "Black Marketeer",
+        "description": "Even in a society where there's no currency, there are always those who want things they're not supposed to have."
+      },
+      {
+        "name": "Caravan Handler",
+        "bonuses": "Craft +1, Finesse +1, Force +1",
+        "ability": "Jack of All Trades",
+        "description": "Someone needs to keep the Caravan moving: driving, repairing, loading and unloading wagons, and taking care of the animals."
+      },
+      {
+        "name": "Envoy",
+        "bonuses": "Finesse +2, Lurk +1",
+        "ability": "Worldly",
+        "description": "Swift messengers who deliver letters and packages to those who pay for their services."
+      },
+      {
+        "name": "Little Trickster",
+        "bonuses": "Trick +1, Influence +1, Finesse +1",
+        "ability": "Synthesis",
+        "description": "Little Tricksters are chosen by Dahlia herself to lead Caravans. They are always masterful illusionists."
+      },
+      {
+        "name": "Music Maker",
+        "bonuses": "Craft +2, Finesse +1",
+        "ability": "Worldly",
+        "description": "Musicians and artisans who collect music and make fine instruments."
+      }
+    ],
+    "abilities": [
+      {
+        "id": "lb1tzvAlqpJRmLtH",
+        "uuid": "Compendium.titd.abilities.Item.lb1tzvAlqpJRmLtH",
+        "name": "Black Marketeer",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "dNwhmiupWIP6HpLv",
+        "uuid": "Compendium.titd.abilities.Item.dNwhmiupWIP6HpLv",
+        "name": "Dance of Masks",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "3XhXpzLFVSrSIheD",
+        "uuid": "Compendium.titd.abilities.Item.3XhXpzLFVSrSIheD",
+        "name": "Guile",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "PDJdR7LbWip3n8Hc",
+        "uuid": "Compendium.titd.abilities.Item.PDJdR7LbWip3n8Hc",
+        "name": "Jack of All Trades",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "KhdObbxR1adB4I9V",
+        "uuid": "Compendium.titd.abilities.Item.KhdObbxR1adB4I9V",
+        "name": "Takes One to Know One",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "aIFiLzifX4ReSJ9Z",
+        "uuid": "Compendium.titd.abilities.Item.aIFiLzifX4ReSJ9Z",
+        "name": "Trickster's Heart",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "QaLVL8QwoPWvFnqn",
+        "uuid": "Compendium.titd.abilities.Item.QaLVL8QwoPWvFnqn",
+        "name": "Worldly",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "zMSBhUmqCIbCR6lJ",
+        "uuid": "Compendium.titd.abilities.Item.zMSBhUmqCIbCR6lJ",
+        "name": "Synthesis",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      }
+    ],
+    "inventory": [
+      {
+        "id": "f9lPIHmKVqOqBsYJ",
+        "uuid": "Compendium.titd.gear.Item.f9lPIHmKVqOqBsYJ",
+        "name": "Concealed Hand Weapon",
+        "type": "gear",
+        "title": "gear",
+        "docType": "Item"
+      },
+      {
+        "id": "wQzxY2RPdy2KSEJC",
+        "uuid": "Compendium.titd.gear.Item.wQzxY2RPdy2KSEJC",
+        "name": "Fine Disguise Kit",
+        "type": "gear",
+        "title": "gear",
+        "docType": "Item"
+      },
+      {
+        "id": "dX35Pm7tQsnjtm7M",
+        "uuid": "Compendium.titd.gear.Item.dX35Pm7tQsnjtm7M",
+        "name": "Fine Lockpicks",
+        "type": "gear",
+        "title": "gear",
+        "docType": "Item"
+      },
+      {
+        "id": "Q3234xrsfngObyAK",
+        "uuid": "Compendium.titd.gear.Item.Q3234xrsfngObyAK",
+        "name": "Loaded Dice & Trick Cards",
+        "type": "gear",
+        "title": "gear",
+        "docType": "Item"
+      },
+      {
+        "id": "nNAU6qRdH98Ar30X",
+        "uuid": "Compendium.titd.gear.Item.nNAU6qRdH98Ar30X",
+        "name": "Pouch Full of Trinkets",
+        "type": "gear",
+        "title": "gear",
+        "docType": "Item"
+      }
+    ],
+    "contacts": [
+      {
+        "id": "tgYF6nO7GuHxSotD",
+        "uuid": "Compendium.titd.npcs.Actor.tgYF6nO7GuHxSotD",
+        "name": "Gab",
+        "type": "npc",
+        "title": "npc",
+        "docType": "Actor"
+      },
+      {
+        "id": "FeCR5GBk29a5h2Ng",
+        "uuid": "Compendium.titd.npcs.Actor.FeCR5GBk29a5h2Ng",
+        "name": "Jos",
+        "type": "npc",
+        "title": "npc",
+        "docType": "Actor"
+      },
+      {
+        "id": "82CuLeAXDofTfBoa",
+        "uuid": "Compendium.titd.npcs.Actor.82CuLeAXDofTfBoa",
+        "name": "Petra",
+        "type": "npc",
+        "title": "npc",
+        "docType": "Actor"
+      },
+      {
+        "id": "Y1BbLKK6uQ0f5YbM",
+        "uuid": "Compendium.titd.npcs.Actor.Y1BbLKK6uQ0f5YbM",
+        "name": "Theren",
+        "type": "npc",
+        "title": "npc",
+        "docType": "Actor"
+      },
+      {
+        "id": "N5yU5CDSY1iUIhXq",
+        "uuid": "Compendium.titd.npcs.Actor.N5yU5CDSY1iUIhXq",
+        "name": "Whimsy",
+        "type": "npc",
+        "title": "npc",
+        "docType": "Actor"
+      }
+    ],
+    "summary": "An entertaining trickster",
+    "exp": "You addressed a challenge with trickery or inventiveness.",
+    "description": "<p>Devious, beautiful, and always flashy, the followers of Dahlia the Trickster are the entertainers, merchants, and explorers of the Seven Tribes. They travel Vimary in Caravans, bringing entertainment, news, and trade goods to Tribal settlements. Of course, no visit from a Dahlian Caravan would be complete without some tricks or outright cons.</p><p>Daily Dahlian life is one of competitive trickery and outfoxing one another. Those who don't play along with maintaining the Tribe's prevarications, or have a sullen attitude, run the risk of offending Dahlia; particularly those who draw back the curtains on Dahlian schemes for outsiders to see. Despite their surface fractiousness, unity is expected among Dahlians: causing actual dissent within the Caravans is a common reason for being Banished.</p><p><em>Superficially, the carefree life of a Dahlian doesn't seem much different than that of the Fallen. What hasn't changed since your Banishment, and what has?</em></p><p><strong>XP trigger:</strong> When you play a Fallen Dahlian, you earn XP when you address a challenge with trickery or inventiveness. Find new angles to solve problems. Pretend to be someone you're not. Lie and manipulate to get your way. All the world is a stage, and you're the director.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 200,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!AjquDz7a1nX2FQ8k"
+}

@@ -1,0 +1,29 @@
+{
+  "_id": "7d4yvMhyV0yFbCwe",
+  "name": "Jacker PCs get one free push per session (Jackers)",
+  "type": "boon",
+  "img": "systems/titd/ui/items/boon.svg",
+  "system": {
+    "faction": "Jackers",
+    "level": 4,
+    "active": false,
+    "description": "<p>All Jacker PCs get one free push per session when using an Outlook Eminence, and can change an Eminence to Bravery or Vengeance.</p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 311,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!7d4yvMhyV0yFbCwe"
+}

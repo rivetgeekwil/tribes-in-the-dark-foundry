@@ -1,0 +1,52 @@
+{
+  "_id": "JoyaxQhT2oQRfrio",
+  "_key": "!actors!JoyaxQhT2oQRfrio",
+  "name": "Luther Boarhead",
+  "type": "npc",
+  "img": "systems/titd/ui/actors/character.svg",
+  "system": {
+    "summary": "The violent, charismatic leader of the Boarhead Confederacy, Luther has a better grasp of tactics and head for politics than the leaders of the Outlander groups around him. He forged the Boarhead Confederacy by conquering neighboring tribes, and positioning his own at its center. Aside from the Z'bri, Luther Boarhead is the single largest threat to Vimary.",
+    "highlights": "Powerful, violent, strategic thinker",
+    "category": "other",
+    "tribe": "",
+    "outlook": "",
+    "faction": "Outlanders",
+    "affiliation": "Boarhead Confederacy",
+    "factions": [
+      {
+        "id": "RFtlQaQg8p9NXumP",
+        "uuid": "Compendium.titd.factions.Actor.RFtlQaQg8p9NXumP",
+        "name": "Outlanders"
+      }
+    ],
+    "pcs": [],
+    "cells": [],
+    "cellContact": false,
+    "description": ""
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Luther Boarhead",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/actors/character-token.svg"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 6400,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

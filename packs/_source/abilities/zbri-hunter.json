@@ -1,0 +1,32 @@
+{
+  "_id": "lpyzUvqX0furlkEn",
+  "name": "Z'bri Hunter",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/evans.png",
+  "system": {
+    "type": "special",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p>Your hunting companion gains <b>potency</b> when hunting or tracking Z'bri or creatures otherwise tainted by the Seed. Choose one spirit ability: <b>dream form</b> (your companion can freely accompany you in the River of Dream as if they were a Dreamer) — <b>shared senses</b> (you and your hunter share each other's perceptions) — <b>spirit attack</b> (your hunter can attack spirits even when not in dream form).</p><p><em>What gave your hunting companion these supernatural abilities? Were they innate or granted?</em></p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 2200,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!lpyzUvqX0furlkEn"
+}

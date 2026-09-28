@@ -1,0 +1,32 @@
+{
+  "_id": "HPPNuEAGAkoNyexR",
+  "name": "Formula: Remembrance",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/keepers.png",
+  "system": {
+    "type": "formula",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p><b>Technosmithing Formula.</b> Intuitively know how to use a device or machine, or understand a process or scientific concept, regardless of how complex it is. Remembrance <b>increases the effect level</b> of gathering information about the subject (e.g., treat a 1-3 as a 4-5, a 4-5 as a 6, etc.).</p><p><em>Requires Technosmithing. Activate with a push or a Technosmithing use.</em></p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 7800,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!HPPNuEAGAkoNyexR"
+}

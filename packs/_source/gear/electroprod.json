@@ -1,0 +1,35 @@
+{
+  "_id": "tGjcY59mV4TLPUTf",
+  "name": "Electroprod",
+  "type": "gear",
+  "img": "systems/titd/ui/gear/weapon.svg",
+  "system": {
+    "type": "playbook",
+    "category": "weapon",
+    "fine": false,
+    "loadout": 1,
+    "uses": {
+      "value": 0,
+      "max": 3
+    },
+    "equipped": false,
+    "broken": false,
+    "description": "<p>A cobbled-together handheld shaft with electrodes on one end and a battery pack on the other. It can deliver a stunning shock to living beings or short out electronics. <b>3 uses.</b></p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 5900,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!tGjcY59mV4TLPUTf"
+}

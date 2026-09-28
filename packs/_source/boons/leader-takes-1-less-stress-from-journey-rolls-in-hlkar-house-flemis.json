@@ -1,0 +1,29 @@
+{
+  "_id": "AYcp69dS1nng8M3h",
+  "name": "Leader takes 1 less stress from journey rolls in Hl'kar (House Flemis)",
+  "type": "boon",
+  "img": "systems/titd/ui/items/boon.svg",
+  "system": {
+    "faction": "House Flemis",
+    "level": 1,
+    "active": false,
+    "description": "",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 1700,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!AYcp69dS1nng8M3h"
+}

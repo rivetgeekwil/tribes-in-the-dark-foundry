@@ -1,0 +1,192 @@
+@use "utils/variables" as vars;
+
+@mixin styles {
+  .brief-info {
+    font-size: medium;
+
+    .prop {
+      display: flex;
+      flex-direction: row;
+      flex-wrap: wrap;
+      justify-content: flex-start;
+      align-items: center;
+
+      .prop-label {
+        flex: 0 0 auto;
+        margin-right: 3px;
+      }
+
+      .prop-input {
+        flex: 1;
+      }
+
+      .all-row {
+        flex: 100%;
+        padding: 0;
+      }
+    }
+  }
+
+  .detail-window {
+    .detail-trigger {
+      cursor: pointer;
+    }
+
+    .detail-block:not(.active) {
+      display: none;
+    }
+  }
+
+  .rollable {
+    &:hover,
+    &:focus {
+      cursor: pointer;
+      color: vars.$blood;
+    }
+  }
+
+  .titd-header.rollable {
+    &:hover,
+    &:focus {
+      color: vars.$bone-light;
+      text-shadow: 0 0 4px vars.$rust;
+    }
+  }
+
+  .tier-styled {
+    counter-increment: my-awesome-counter 0;
+    counter-reset: my-awesome-counter var(--tier);
+  }
+
+  .tier-styled:before {
+    margin-right: 5px;
+    content: counter(my-awesome-counter, upper-roman);
+  }
+
+  .value-step-block {
+    display: inline-block;
+
+    .value-step {
+      display: inline-block;
+      cursor: pointer;
+    }
+
+    .value-dot {
+      border: 1px solid vars.$ink;
+      border-radius: 50%;
+      background: vars.$bone-light;
+      width: 14px;
+      height: 14px;
+    }
+
+    .value-dot.active {
+      background: vars.$ink;
+    }
+
+    .value-tooth {
+      background-image: url("../ui/tooth/tooth-stress-empty.svg");
+      background-position: center;
+      background-size: 14px;
+      background-repeat: no-repeat;
+      width: 14px;
+      height: 40px;
+    }
+
+    .value-tooth.active,
+    .red-tooth.active {
+      background-image: url("../ui/tooth/tooth-stress-full.svg");
+    }
+
+    .simple-tooth,
+    .simple-red-tooth {
+      background-image: url("../ui/tooth/tooth-xp-empty.svg");
+      background-size: 9px;
+      width: 9px;
+      height: 30px;
+    }
+
+    .simple-tooth.active,
+    .simple-red-tooth.active {
+      background-image: url("../ui/tooth/tooth-xp-full.svg");
+    }
+
+    .dream-tooth.active {
+      background-image: url("../ui/tooth/tooth-dream-full.svg");
+    }
+
+    .small-tooth {
+      background-image: url("../ui/tooth/tooth-xp-empty.svg");
+      height: 20px;
+    }
+
+    .small-tooth.active {
+      background-image: url("../ui/tooth/tooth-ash.svg");
+    }
+
+    .value-box {
+      border: 1px solid vars.$ink;
+      border-radius: 0;
+      background: vars.$bone-light;
+      width: 12px;
+      height: 12px;
+    }
+
+    .value-box.active {
+      background: vars.$ink;
+    }
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: vars.$font-secondary;
+  }
+
+  textarea {
+    resize: vertical;
+  }
+
+  .sheet-tabs {
+    font-size: medium;
+    font-family: vars.$font-secondary;
+
+    .item {
+      color: vars.$ink;
+    }
+
+    .item.active {
+      background: vars.$dark-paper;
+      color: vars.$ink;
+      text-shadow: none;
+    }
+  }
+
+  .window-content {
+    background: vars.$background-paper;
+
+    input::placeholder,
+    textarea::placeholder {
+      opacity: 1;
+      color: vars.$grey;
+    }
+  }
+
+  .tox {
+    min-height: 300px;
+
+    .tox-editor-container {
+      background: vars.$bone-light;
+    }
+
+    .tox-edit-area {
+      padding: 0 vars.$padding-sm;
+    }
+  }
+
+  .editor {
+    border: vars.$border;
+    padding: 0 vars.$padding-sm;
+    min-height: 200px;
+  }
+
+}

@@ -1,0 +1,35 @@
+{
+  "_id": "BLcTpxWLf2Qe0Ctt",
+  "name": "Spirit Glass",
+  "type": "gear",
+  "img": "systems/titd/ui/gear/gear.svg",
+  "system": {
+    "type": "playbook",
+    "category": "gear",
+    "fine": false,
+    "loadout": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "equipped": false,
+    "broken": false,
+    "description": "<p>An old piece of glass on a sinew lanyard. When you look through the glass, you can see the scene as it once was. What or when you see is not under your control. <em>What is the farthest you've ever seen in the past?</em></p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 5100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!BLcTpxWLf2Qe0Ctt"
+}

@@ -1,0 +1,29 @@
+{
+  "_id": "yab1TsjAWsqTHVsI",
+  "name": "+2 Barter (Herites)",
+  "type": "boon",
+  "img": "systems/titd/ui/items/boon.svg",
+  "system": {
+    "faction": "Herites",
+    "level": 2,
+    "active": false,
+    "description": "<p>The Cell gains 2 barter.</p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 203,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!yab1TsjAWsqTHVsI"
+}

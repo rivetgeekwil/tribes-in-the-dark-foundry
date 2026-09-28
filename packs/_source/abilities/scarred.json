@@ -1,0 +1,34 @@
+{
+  "_id": "TMtPrmqAUqoXBiId",
+  "name": "Scarred",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/joshuans.png",
+  "system": {
+    "type": "special",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p>The Bloodying taught you that pain is a threshold, not a limit. You may expend your <b>special armor</b> to completely avoid a consequence from physical harm or exhaustion. When you are suffering from one or more levels of harm, take <b>+1d to resist consequences with Prowess</b>.</p><p><em>Your body is a map of everything you've survived. What's the scar you're most proud of? What's the one you don't talk about?</em></p>",
+    "variants": {
+      "challenge": "<p>You may expend your <b>special armor</b> to push to completely avoid a consequence from physical Harm or exhaustion. When you suffer one or more levels of Harm, take <b>+1d to push</b> when resisting it with Prowess.</p><p><em>Your body is a map of everything you've survived. What's the scar you're most proud of? What's the one you don't talk about?</em></p>"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 5500,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!TMtPrmqAUqoXBiId"
+}

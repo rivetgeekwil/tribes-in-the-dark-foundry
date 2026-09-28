@@ -1,0 +1,9 @@
+<div class="add-trauma-form">
+  {{#each currentTraumas as |trauma|}}
+    <a class="trauma-option active" data-value="{{trauma}}">{{localizeOr trauma}}</a>
+  {{/each}}
+  {{#each filteredTraumas as |trauma|}}
+    <a class="trauma-option" data-value="{{trauma}}">{{localize trauma}}</a>
+  {{/each}}
+  <input class="custom-trauma" type="text" name="customTrauma" placeholder="{{localize 'TITD.Fallen.Traumas.Custom'}}" />
+</div>

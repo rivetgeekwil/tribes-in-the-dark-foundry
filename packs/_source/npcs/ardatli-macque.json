@@ -1,0 +1,52 @@
+{
+  "_id": "JGPJCZ438iyEcqku",
+  "_key": "!actors!JGPJCZ438iyEcqku",
+  "name": "Ardatli Macque",
+  "type": "npc",
+  "img": "systems/titd/ui/actors/character.svg",
+  "system": {
+    "summary": "A former Joanite Weaponshaper, Ardatli was one of the Liberator's first followers. She becomes the leader of the Children as the faction emerges, spending much of her time close to Lilith as well as working her forge.",
+    "highlights": "Wise beyond her years, stern, loyal",
+    "category": "fallen",
+    "tribe": "",
+    "outlook": "lilith",
+    "faction": "",
+    "affiliation": "",
+    "factions": [
+      {
+        "id": "2IH5ABN7PJDGchd7",
+        "uuid": "Compendium.titd.factions.Actor.2IH5ABN7PJDGchd7",
+        "name": "Children of Lilith"
+      }
+    ],
+    "pcs": [],
+    "cells": [],
+    "cellContact": false,
+    "description": ""
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Ardatli Macque",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/actors/character-token.svg"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 9300,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

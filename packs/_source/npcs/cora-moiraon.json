@@ -1,0 +1,52 @@
+{
+  "_id": "MM7EhlIbxhJrgKmG",
+  "_key": "!actors!MM7EhlIbxhJrgKmG",
+  "name": "Cora Moira'on",
+  "type": "npc",
+  "img": "systems/titd/ui/actors/character.svg",
+  "system": {
+    "summary": "",
+    "highlights": "",
+    "category": "fallen",
+    "tribe": "",
+    "outlook": "doomsayer",
+    "faction": "",
+    "affiliation": "",
+    "factions": [
+      {
+        "id": "1FIjhhIoK2d9tj44",
+        "uuid": "Compendium.titd.factions.Actor.1FIjhhIoK2d9tj44",
+        "name": "Doomsayers"
+      }
+    ],
+    "pcs": [],
+    "cells": [],
+    "cellContact": false,
+    "description": ""
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Cora Moira'on",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/actors/character-token.svg"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 1200,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

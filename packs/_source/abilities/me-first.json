@@ -1,0 +1,34 @@
+{
+  "_id": "Td0c7zgT2AjvMCNu",
+  "name": "Me First!",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/agnites.png",
+  "system": {
+    "type": "special",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p>You always move first and take <b>+1d to resist with Prowess</b>. In most situations you have \"initiative\" and act first. You can interrupt others who try to act before you. Your position or effect might be improved when you make an action roll in response to something. Some creatures, Z'bri, or highly trained NPCs with fast reflexes may act at the same time (or even before) you do.</p><p><em>What drives you to always act first?</em></p>",
+    "variants": {
+      "challenge": "<p>You always move first and take a <b>+1d bonus to push with Prowess</b>.</p><p><em>What drives you to always act first?</em></p>"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 400,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!Td0c7zgT2AjvMCNu"
+}

@@ -1,0 +1,32 @@
+{
+  "_id": "GhlfzjFTV96EbFU1",
+  "name": "Dahlia's Doorway",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/dahlians.png",
+  "system": {
+    "type": "aspect",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p><b>Dahlian Aspect.</b> You can create an opening through any solid surface. Dahlia's Doorway costs <b>2 stress</b> to activate, plus an additional amount of stress depending on the size of the opening:</p><ul><li><b>+1 stress:</b> Large enough to pass an object through (equivalent to 1 load), or through material about as thick as an outstretched arm.</li><li><b>+2 stress:</b> Large enough for a single person to pass through (or multiple people single file), or through material about as thick as two outstretched arms.</li><li><b>+3 stress:</b> Large enough to pass a horse, small wagon, or several people side by side, or through material a few yards thick.</li></ul><p>On a successful Synthesis roll, an opening as large as the stress paid opens in the surface. On a 4-5, you take <b>1 additional stress</b>. The opening lasts for a few minutes or until you will it closed. Anything that is inside the opening when it is closed is pushed out the nearest end of the opening.</p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 8300,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!GhlfzjFTV96EbFU1"
+}

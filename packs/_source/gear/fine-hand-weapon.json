@@ -1,0 +1,35 @@
+{
+  "_id": "XIq2cmnDjeaShqhD",
+  "name": "Fine Hand Weapon",
+  "type": "gear",
+  "img": "systems/titd/ui/gear/weapon.svg",
+  "system": {
+    "type": "playbook",
+    "category": "weapon",
+    "fine": true,
+    "loadout": 1,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "equipped": false,
+    "broken": false,
+    "description": "<p>A well-crafted one-handed weapon made and explicitly balanced for you. Often fine weapons are made of or incorporate relic materials. <em>Was this weapon passed down to you by a parent, a mentor, or someone else?</em></p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 3700,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!XIq2cmnDjeaShqhD"
+}

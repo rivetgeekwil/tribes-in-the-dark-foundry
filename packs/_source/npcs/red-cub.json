@@ -1,0 +1,46 @@
+{
+  "_id": "IUQxA5njC2dMfvcD",
+  "_key": "!actors!IUQxA5njC2dMfvcD",
+  "name": "Red Cub",
+  "type": "npc",
+  "img": "systems/titd/ui/npcs/ink/red-cub.png",
+  "system": {
+    "summary": "",
+    "highlights": "",
+    "category": "other",
+    "tribe": "",
+    "outlook": "",
+    "faction": "Spirits",
+    "affiliation": "",
+    "factions": [],
+    "pcs": [],
+    "cells": [],
+    "cellContact": false,
+    "description": ""
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Red Cub",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/npcs/red-cub.png"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 1400,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

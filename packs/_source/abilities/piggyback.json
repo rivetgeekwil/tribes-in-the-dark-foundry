@@ -1,0 +1,32 @@
+{
+  "_id": "8KoRzNf5fDHJGWm7",
+  "name": "Piggyback",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/evans.png",
+  "system": {
+    "type": "aspect",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p><b>Evan Aspect.</b> You can \"hitch a ride\" with a spirit in the River of Dream by merging with them. You cannot control the spirit but can see and hear everything it does on its journeys. The spirit is aware of your presence, and you can speak to one another. Evans tend to only Piggyback with spirits that they know and have good relations with. Other spirits or Dreamers will not be aware that you have merged with a spirit.</p><p>Piggyback costs <b>4 stress</b> to activate and lasts a scene.</p><p>On a successful Synthesis roll, you are carried through the River by the chosen spirit. Aside from any information you gather, you gain <b>potency on any Study or Survey action</b> that builds on that information. You can choose to leave the spirit at any time, but you must then Piggyback with another spirit to return to your body, unless you have another means of freely traveling through the River of Dream (such as the Yagan Aspect of Dream Travel).</p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 8900,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!8KoRzNf5fDHJGWm7"
+}

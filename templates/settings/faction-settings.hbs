@@ -1,0 +1,20 @@
+<form class="settings">
+  <div class="general-settings grid-2col">
+    <div>
+      <label for="system.tier.max">{{localize "TITD.Faction.Settings.TierMax"}}:</label>
+      <input class="clear-input" type="number" name="system.tier.max" value="{{system.tier.max}}" min="1" max="7" />
+    </div>
+    <div>
+      <label for="system.favor.max">{{localize "TITD.Faction.Settings.FavorMax"}}:</label>
+      <input class="clear-input" type="number" name="system.favor.max" value="{{system.favor.max}}" min="1" max="12" />
+    </div>
+  </div>
+
+  <h3>{{localize "TITD.Faction.Advancement"}}</h3>
+  <label class="checkbox-label" data-tooltip="{{localize 'TITD.Faction.Settings.IgnoreHoldHint'}}">
+    <input type="checkbox" name="system.advanceIgnoresHold" {{checked system.advanceIgnoresHold}} />
+    {{localize "TITD.Faction.Settings.IgnoreHold"}}
+  </label>
+
+  <button type="submit"><i class="fa-solid fa-check"></i> {{localize "TITD.Settings.Submit"}}</button>
+</form>

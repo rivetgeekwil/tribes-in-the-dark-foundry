@@ -1,0 +1,35 @@
+{
+  "_id": "xoLoQCIBlTeLVBgr",
+  "name": "Explosives",
+  "type": "gear",
+  "img": "systems/titd/ui/gear/gear.svg",
+  "system": {
+    "type": "playbook",
+    "category": "gear",
+    "fine": false,
+    "loadout": 1,
+    "uses": {
+      "value": 0,
+      "max": 1
+    },
+    "equipped": false,
+    "broken": false,
+    "description": "<p>Dynamite or a crude breaching charge, suitable for blowing big holes in structures or removing obstacles. They need to be handled with care because they're unstable. Because of this, you have to declare you are carrying them at the beginning of a quest. <b>1 use.</b></p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 6000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!xoLoQCIBlTeLVBgr"
+}

@@ -1,0 +1,34 @@
+{
+  "_id": "J3upQAIzrj0Db3Ol",
+  "name": "Fleshseer",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/yagans.png",
+  "system": {
+    "type": "special",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p>You can sense Z'bri, Gek'roh, Serfs, monstrosities, and other unnatural creatures such as Scrays, Skullers, and Zoms when they are within a few hundred yards, and know their threat level. You can use this ability to <b>gather information on them with Insight</b>. Using Insight in this manner is usually a controlled roll, but may be riskier when trying to sense more powerful Z'bri. A good result will indicate their general direction, number, and type. A poor result might alert the Z'bri to your presence.</p><p><em>What does it feel like when you sense the Z'bri's presence? Have you ever turned back because of what you saw, or refused to?</em></p>",
+    "variants": {
+      "challenge": "<p>You instinctively know information about the most dangerous Z'bri in your immediate area. When you Gather Information on them, ask and receive the answer to one of these questions: <i>Where is the Z'bri? Does it pose an immediate danger? What is its weakness or vulnerability?</i></p><p><em>What does it feel like when you sense the Z'bri's presence? Have you ever turned back because of what you saw, or refused to?</em></p>"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 4500,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!J3upQAIzrj0Db3Ol"
+}

@@ -1,0 +1,52 @@
+{
+  "_id": "XSp8wEeJN0p0XtBT",
+  "_key": "!actors!XSp8wEeJN0p0XtBT",
+  "name": "Raven",
+  "type": "npc",
+  "img": "systems/titd/ui/npcs/ink/raven.png",
+  "system": {
+    "summary": "A ruthless, power-hungry former Joanite who thrives on causing pain, Raven leads a Cell of violent criminals called the Shadows. He is known for reveling in unbridled brutality while maintaining that he is a hero of the people.",
+    "highlights": "Bully, intimidating, violent",
+    "category": "fallen",
+    "tribe": "",
+    "outlook": "herite",
+    "faction": "",
+    "affiliation": "",
+    "factions": [
+      {
+        "id": "1VDhXQRgSkfafXge",
+        "uuid": "Compendium.titd.factions.Actor.1VDhXQRgSkfafXge",
+        "name": "Herites"
+      }
+    ],
+    "pcs": [],
+    "cells": [],
+    "cellContact": false,
+    "description": ""
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Raven",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/npcs/raven.png"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 5900,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

@@ -1,0 +1,293 @@
+<form class="{{cssClass}} {{actor.type}}" autocomplete="off">
+  <header class="sheet-header">
+    <img class="profile-img" src="{{actor.img}}" data-edit="img" title="{{actor.name}}" height="80" width="80" />
+    <div class="name-row">
+      <h1 class="main-name">
+        <input class="clear-input" name="name" type="text" value="{{actor.name}}"
+          placeholder="{{localize 'TITD.Actor.Name'}}" />
+      </h1>
+      <div class="name-subline">
+        <input class="clear-input pronouns" name="system.pronouns" type="text" value="{{system.pronouns}}"
+          placeholder="{{localize 'TITD.Actor.Pronouns'}}" />
+        <span class="summary-line">
+          {{#if playbook}}{{playbook.name}}{{/if}}{{#if outlook}} · {{outlook.name}}{{/if}}
+        </span>
+      </div>
+    </div>
+  </header>
+
+  <nav class="sheet-tabs tabs flexrow" data-group="primary">
+    <a class="item" data-tab="bio">{{localize 'TITD.Fallen.Tabs.Fallen'}}</a>
+    <a class="item" data-tab="actions">{{localize 'TITD.Fallen.Tabs.Actions'}}</a>
+    <a class="item" data-tab="downtime">{{localize 'TITD.Fallen.Tabs.Downtime'}}</a>
+    <a class="item" data-tab="advancement">{{localize 'TITD.Fallen.Tabs.Advancement'}}</a>
+    <a class="item" data-tab="notes">{{localize 'TITD.Fallen.Tabs.Notes'}}</a>
+  </nav>
+
+  <section class="sheet-body">
+
+    <div class="tab bio" data-group="primary" data-tab="bio">
+      <div class="actor-grid">
+        <div class="img-block">
+          {{> "systems/titd/templates/actor/parts/eminences.hbs"}}
+
+          <div class="cell-link">
+            <h3 class="titd-header">{{localize 'TITD.Fallen.Cell'}}</h3>
+            {{#if cellActor}}
+              <a class="actor-open" data-uuid="{{cellActor.uuid}}">{{cellActor.name}}</a>
+              <a class="cell-unlink" title="{{localize 'TITD.Link.Delete'}}"><i class="fas fa-unlink"></i></a>
+            {{else}}
+              <span class="hint">{{localize 'TITD.Fallen.NoCell'}}</span>
+            {{/if}}
+          </div>
+
+          <div class="contacts items-block">
+            <div class="item-header titd-header contacts-title">
+              <a class="item-control add-contact" title="{{localize 'TITD.Contact.Add'}}"><i class="fas fa-plus"></i></a>
+              <h3>{{localize 'TITD.Contact.AlliesRivals'}}</h3>
+            </div>
+            {{> "systems/titd/templates/actor/parts/contacts.hbs"}}
+            {{#unless system.contacts.length}}
+              <p class="hint">{{localize 'TITD.Contact.Empty'}}</p>
+            {{/unless}}
+          </div>
+        </div>
+
+        <div class="header-fields">
+          <div class="brief-info grid-2col">
+            <div class="prop">
+              <label class="prop-label">{{localize 'TYPES.Item.playbook'}}:</label>
+              <select class="clear-select prop-input select-container" data-type="playbook">
+                <option value="">—</option>
+                {{#each playbookOptions}}<option value="{{this.uuid}}" {{#if this.selected}}selected{{/if}}>{{this.name}}</option>{{/each}}
+              </select>
+              {{#if playbook}}<a class="container-edit" data-item-id="{{playbook._id}}" title="{{localize 'TITD.Item.Edit'}}"><i class="fas fa-edit"></i></a>{{/if}}
+            </div>
+            <div class="prop">
+              <label class="prop-label">{{localize 'TITD.Outlooks.Outlook'}}:</label>
+              <select class="clear-select prop-input select-container" data-type="outlook">
+                <option value="">—</option>
+                {{#each outlookOptions}}<option value="{{this.uuid}}" {{#if this.selected}}selected{{/if}}>{{this.name}}</option>{{/each}}
+              </select>
+              {{#if outlook}}<a class="container-edit" data-item-id="{{outlook._id}}" title="{{localize 'TITD.Item.Edit'}}"><i class="fas fa-edit"></i></a>{{/if}}
+            </div>
+            <div class="prop">
+              <label class="prop-label" for="system.background">{{localize backgroundLabel}}:</label>
+              <input class="prop-input clear-input" type="text" name="system.background" value="{{system.background}}"
+                list="titd-backgrounds-{{actor.id}}" />
+              <datalist id="titd-backgrounds-{{actor.id}}">
+                {{#each backgrounds}}<option value="{{this.name}}">{{this.bonuses}}</option>{{/each}}
+              </datalist>
+            </div>
+            <div class="prop">
+              <label class="prop-label" for="system.crime">{{localize crimeLabel}}:</label>
+              <input class="prop-input clear-input" type="text" name="system.crime" value="{{system.crime}}"
+                list="titd-crimes-{{actor.id}}" />
+              <datalist id="titd-crimes-{{actor.id}}">
+                {{#each crimeOptions}}<option value="{{localize this}}">{{/each}}
+              </datalist>
+            </div>
+            <div class="prop">
+              <label class="prop-label" for="system.diversion">{{localize 'TITD.Diversions.Diversion'}}:</label>
+              <input class="prop-input clear-input" type="text" name="system.diversion" value="{{system.diversion}}"
+                list="titd-diversions-{{actor.id}}" />
+              <datalist id="titd-diversions-{{actor.id}}">
+                {{#each config.diversions}}<option value="{{localize this}}">{{/each}}
+              </datalist>
+            </div>
+            <div class="prop">
+              <label class="prop-label" for="system.look">{{localize 'TITD.Fallen.Look'}}:</label>
+              <input class="prop-input clear-input" type="text" name="system.look" value="{{system.look}}" />
+            </div>
+            <div class="prop">
+              <label class="prop-label" for="system.beliefs">{{localize 'TITD.Fallen.Beliefs'}}:</label>
+              <input class="prop-input clear-input" type="text" name="system.beliefs" value="{{system.beliefs}}" />
+            </div>
+            <div class="prop">
+              <label class="prop-label" for="system.drives">{{localize 'TITD.Fallen.Drives'}}:</label>
+              <input class="prop-input clear-input" type="text" name="system.drives" value="{{system.drives}}" />
+            </div>
+          </div>
+
+          {{#if backgrounds.length}}
+            <details class="backgrounds-ref" {{#if backgroundsOpen}}open{{/if}}>
+              <summary class="titd-subheader"><i class="fas fa-caret-right"></i> {{localize 'TITD.Playbook.Backgrounds'}}</summary>
+              <ul>
+                {{#each backgrounds}}
+                  <li><b>{{this.name}}</b>{{#if this.bonuses}}: {{this.bonuses}}{{/if}}{{#if this.ability}} — {{this.ability}}{{/if}}{{#if this.description}}<br /><span class="bg-desc">{{this.description}}</span>{{/if}}</li>
+                {{/each}}
+              </ul>
+            </details>
+          {{/if}}
+
+          <div class="traits items-block full-size">
+            <div class="item-header titd-header">
+              <a class="item-create" title="{{localize 'TITD.Item.Add'}}" data-type="trait"><i class="fas fa-plus"></i></a>
+              <h3>{{#if outlook}}{{outlook.name}}{{else}}{{localize 'TITD.Outlooks.Outlook'}}{{/if}} — {{localize 'TITD.Outlook.Traits'}}</h3>
+            </div>
+            {{#if outlookXpTrigger}}<p class="xp-trigger"><b>{{localize 'TITD.Outlook.Exp'}}:</b> {{outlookXpTrigger}}</p>{{/if}}
+            {{> "systems/titd/templates/actor/parts/traits.hbs"}}
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tab actions" data-group="primary" data-tab="actions">
+      <div class="actor-grid actions-grid general-container">
+        <div class="img-block">
+          {{> "systems/titd/templates/actor/parts/attributes.hbs"}}
+
+          {{> "systems/titd/templates/actor/parts/eminence-uses.hbs"}}
+
+          <div class="synthesis{{#if technosmith}} technosmithing{{/if}}">
+            <div class="titd-header synthesis-header">
+              {{#if technosmith}}
+                <h3 data-tooltip="{{localize 'TITD.Fallen.Technosmithing.Hint'}}">{{localize 'TITD.Fallen.Technosmithing.Title'}}</h3>
+              {{else}}
+                <h3 class="rollable" data-roll-type="synthesis" data-tooltip="{{localize 'TITD.Roll.Type.Synthesis'}}">{{localize 'TITD.Fallen.Synthesis.Title'}}</h3>
+              {{/if}}
+            </div>
+            <div class="synthesis-rows">
+              <div class="synthesis-row" data-tooltip="{{#if technosmith}}{{localize 'TITD.Fallen.Technosmithing.Rating'}}{{else}}{{localize 'TITD.Fallen.Synthesis.Rating'}}{{/if}}">
+                <div class="value-step-block" data-value="{{system.synthesis.value}}" data-key="system.synthesis.value">
+                  {{#numLoop system.synthesis.max}}
+                    <span class="value-step value-dot" data-index="{{this}}"></span>
+                  {{/numLoop}}
+                </div>
+              </div>
+              {{#if technosmith}}
+                <div class="synthesis-row" data-tooltip="{{localize 'TITD.Fallen.Technosmithing.UsesHint'}}">
+                  <label>{{localize 'TITD.Uses'}}</label>
+                  <div class="value-step-block uses-boxes" data-value="{{system.technosmithing.uses.value}}" data-key="system.technosmithing.uses.value">
+                    {{#numLoop system.technosmithing.uses.max}}
+                      <span class="value-step value-box" data-index="{{this}}"></span>
+                    {{/numLoop}}
+                  </div>
+                </div>
+              {{else}}
+                <div class="synthesis-row" data-tooltip="{{localize 'TITD.Fallen.Synthesis.MagnitudeHint'}}">
+                  <label>{{localize 'TITD.Fallen.Synthesis.Magnitude'}}</label>
+                  <b class="magnitude">{{system.synthesis.magnitude}}</b>
+                </div>
+              {{/if}}
+            </div>
+            <div class="aspects items-block full-size">
+              <div class="item-header titd-subheader">
+                {{#if technosmith}}
+                  <a class="add-formula" title="{{localize 'TITD.Item.Add'}}"><i class="fas fa-plus"></i></a>
+                  <h4>{{localize 'TITD.Ability.Formulas'}}</h4>
+                {{else}}
+                  <a class="add-aspect" title="{{localize 'TITD.Item.Add'}}"><i class="fas fa-plus"></i></a>
+                  <h4>{{localize 'TITD.Ability.Aspects'}}</h4>
+                {{/if}}
+              </div>
+              {{#if technosmith}}
+                {{> "systems/titd/templates/actor/parts/abilities.hbs" abilities=formulas}}
+              {{else}}
+                {{> "systems/titd/templates/actor/parts/abilities.hbs" abilities=aspects}}
+              {{/if}}
+            </div>
+          </div>
+        </div>
+
+        <div class="header-fields">
+          <div class="armor">
+            <h3 class="titd-header">{{localize 'TITD.Fallen.Armor.Title'}}</h3>
+            <div class="armor-boxes">
+              <label class="toggle-box {{#if system.armor.armor}}active{{/if}}" data-key="system.armor.armor">
+                <span class="value-box"></span> {{localize 'TITD.Fallen.Armor.Armor'}}
+              </label>
+              <label class="toggle-box {{#if system.armor.heavy}}active{{/if}}" data-key="system.armor.heavy">
+                <span class="value-box"></span> {{localize 'TITD.Fallen.Armor.Heavy'}}
+              </label>
+              <label class="toggle-box {{#if system.armor.special}}active{{/if}}" data-key="system.armor.special">
+                <span class="value-box"></span> {{localize 'TITD.Fallen.Armor.Special'}}
+              </label>
+            </div>
+          </div>
+
+          {{> "systems/titd/templates/actor/parts/stress-trauma.hbs"}}
+          {{#if rules.harm}}
+            {{> "systems/titd/templates/actor/parts/harm-alt.hbs"}}
+          {{else}}
+            {{> "systems/titd/templates/actor/parts/harm.hbs"}}
+          {{/if}}
+        </div>
+
+        <div class="inventory-container">
+          <h3 class="titd-header gear-title">{{localize 'TYPES.Item.gear'}}</h3>
+          <div class="load{{#if system.load.encumbered}} encumbered{{/if}}">
+            <span>{{localize 'TITD.Fallen.Load.Title'}}: {{system.load.value}}/{{system.load.max}}{{#if questCapSet}} <em data-tooltip="{{localize 'TITD.Fallen.Load.ResourceCap'}} {{system.load.questResources}}">({{localize 'TITD.Fallen.Load.QuestCap'}} {{system.load.questResources}})</em>{{/if}}{{#if system.load.acquired}} (+{{system.load.acquired}} {{localize 'TITD.Fallen.Load.Acquired'}}){{/if}}</span>
+            <select class="clear-select" name="system.load.status">
+              {{#if rules.loadLightHeavy}}
+                {{selectOptions config.loadAlt.status selected=system.load.altStatus localize=true}}
+              {{else}}
+                {{selectOptions config.load selected=system.load.status localize=true}}
+              {{/if}}
+            </select>
+          </div>
+          {{#if rules.loadResources}}{{#unless questCapSet}}
+            <p class="load-note">{{localize 'TITD.Fallen.Load.ResourceCapUnset'}}</p>
+          {{/unless}}{{/if}}
+          {{#if system.load.heavyWarning}}
+            <p class="load-warning">{{localize 'TITD.Fallen.Load.HeavyWarning'}}</p>
+          {{/if}}
+          {{#if system.load.encumbered}}
+            <p class="load-warning">{{localize 'TITD.Fallen.Load.EncumberedWarning'}}</p>
+          {{/if}}
+
+          <div class="spec-inventory items-block">
+            <div class="item-header titd-header">
+              <h3>{{localize 'TITD.Fallen.Inventory.Playbook'}}</h3>
+              <a class="item-create" title="{{localize 'TITD.Item.Add'}}" data-type="gear" data-system-type="playbook"><i class="fas fa-plus"></i></a>
+            </div>
+            <ol class="items-list">
+              {{#each gearPlaybook as |item|}}
+                {{> "systems/titd/templates/actor/parts/inventory.hbs" item=item}}
+              {{/each}}
+            </ol>
+          </div>
+
+          <div class="inventory items-block">
+            <div class="item-header titd-header">
+              <h3>{{localize 'TITD.Fallen.Inventory.Basic'}}</h3>
+              <a class="item-create" title="{{localize 'TITD.Item.Add'}}" data-type="gear" data-system-type="basic"><i class="fas fa-plus"></i></a>
+            </div>
+            <ol class="items-list">
+              {{#each gearBasic as |item|}}
+                {{> "systems/titd/templates/actor/parts/inventory.hbs" item=item}}
+              {{/each}}
+            </ol>
+          </div>
+        </div>
+
+        <div class="abilities-container">
+          <div class="abilities items-block full-size">
+            <div class="item-header titd-header">
+              <a class="item-create" title="{{localize 'TITD.Item.Add'}}" data-type="ability"><i class="fas fa-plus"></i></a>
+              <h3>{{localize 'TITD.Ability.PluralSpecial'}}</h3>
+            </div>
+            {{> "systems/titd/templates/actor/parts/abilities.hbs" abilities=abilities}}
+          </div>
+
+          {{#if rituals.length}}
+            {{> "systems/titd/templates/actor/parts/rituals.hbs"}}
+          {{/if}}
+        </div>
+      </div>
+    </div>
+
+    <div class="tab downtime-tab" data-group="primary" data-tab="downtime">
+      {{> "systems/titd/templates/actor/parts/downtime.hbs"}}
+    </div>
+
+    <div class="tab advancement-tab" data-group="primary" data-tab="advancement">
+      {{> "systems/titd/templates/actor/parts/advancement-tab.hbs"}}
+    </div>
+
+    <div class="tab notes" data-group="primary" data-tab="notes">
+      {{> "systems/titd/templates/actor/parts/fallen-notes.hbs"}}
+    </div>
+
+  </section>
+</form>

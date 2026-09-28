@@ -1,0 +1,32 @@
+{
+  "_id": "5ALQNdN3HIxnqmkw",
+  "name": "Formula: Jury Rig",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/keepers.png",
+  "system": {
+    "type": "formula",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p><b>Technosmithing Formula.</b> Transform a non-functioning machine or device into one that works for a short period, regardless of its condition. Multiple applications of Jury Rig can render an item permanently functional.</p><p><em>Requires Technosmithing. Activate with a push or a Technosmithing use.</em></p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 7700,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!5ALQNdN3HIxnqmkw"
+}

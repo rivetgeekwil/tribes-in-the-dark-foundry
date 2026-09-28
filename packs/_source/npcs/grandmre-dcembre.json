@@ -1,0 +1,52 @@
+{
+  "_id": "CL5NhU5jIEJiHSmp",
+  "_key": "!actors!CL5NhU5jIEJiHSmp",
+  "name": "Grandm're D'cembre",
+  "type": "npc",
+  "img": "systems/titd/ui/actors/character.svg",
+  "system": {
+    "summary": "By all accounts, Grandm're D'cembre is the oldest living Tribal, if not the oldest human, and is known for being a mentor to all who need her assistance. Like Veruka the Wraith and the ancient Keeper Madame Curie, she is a powerful Dreamer and spends more time in the River of Dream than awake.",
+    "highlights": "Kind, patient, trustworthy, venerable",
+    "category": "tribal",
+    "tribe": "yagan",
+    "outlook": "",
+    "faction": "",
+    "affiliation": "",
+    "factions": [
+      {
+        "id": "C7AVn80tl4lAEtF2",
+        "uuid": "Compendium.titd.factions.Actor.C7AVn80tl4lAEtF2",
+        "name": "Yagans"
+      }
+    ],
+    "pcs": [],
+    "cells": [],
+    "cellContact": false,
+    "description": ""
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Grandm're D'cembre",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/actors/character-token.svg"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 5600,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

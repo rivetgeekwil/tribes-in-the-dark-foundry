@@ -1,0 +1,23 @@
+<div class="stress-trauma">
+  <div class="stress titd-header">
+    <a class="item-control add-trauma" title="{{localize 'TITD.Fallen.Traumas.Add'}}"><i class="fa-solid fa-plus"></i></a>
+    <h3 class="stress-title rollable" data-roll-type="diversion"
+      data-tooltip="{{localize 'TITD.Roll.Type.Diversion'}}">{{localize "TITD.Fallen.Stress"}}</h3>
+  </div>
+
+  <div class="value-step-block" data-value="{{system.stress.value}}" data-key="system.stress.value">
+    {{#numLoop system.stress.max}}
+      <span class="value-step value-tooth red-tooth" data-index="{{this}}"></span>
+    {{/numLoop}}
+  </div>
+
+  <div class="trauma-list">
+    <span class="trauma-label">{{localize 'TITD.Fallen.Traumas.Trauma'}} ({{system.trauma.length}}/4):</span>
+    {{#each traumas as |t|}}
+      <span class="trauma{{#if t.invoked}} invoked{{/if}}" data-index="{{@index}}">{{localizeOr t.name}}{{#if @root.rules.trauma}}<a class="invoke-trauma" data-index="{{@index}}" title="{{#if t.invoked}}{{localize 'TITD.Fallen.Traumas.Invoked'}}{{else}}{{localize 'TITD.Fallen.Traumas.Invoke'}}{{/if}}"><i class="fas fa-bolt"></i></a>{{/if}}<a class="remove-trauma" data-index="{{@index}}" title="{{localize 'TITD.Item.Delete'}}"><i class="fas fa-times"></i></a></span>
+    {{/each}}
+    {{#if rules.trauma}}{{#if system.traumaInvoked.length}}
+      <a class="reset-invoked" title="{{localize 'TITD.Fallen.Traumas.ResetInvoked'}}"><i class="fas fa-rotate-left"></i></a>
+    {{/if}}{{/if}}
+  </div>
+</div>

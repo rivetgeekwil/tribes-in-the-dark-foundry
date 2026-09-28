@@ -1,0 +1,52 @@
+{
+  "_id": "U132L8PyAQegBZeN",
+  "_key": "!actors!U132L8PyAQegBZeN",
+  "name": "High Judge Cylix Seth'on",
+  "type": "npc",
+  "img": "systems/titd/ui/actors/character.svg",
+  "system": {
+    "summary": "Consumed by his blind hatred of the Fallen, Cylix wants to launch an inquisition against the outcasts and exterminate them or drive them from Vimary for good.",
+    "highlights": "Stern, unflinching, unforgiving",
+    "category": "tribal",
+    "tribe": "sheban",
+    "outlook": "",
+    "faction": "",
+    "affiliation": "",
+    "factions": [
+      {
+        "id": "3vRmFiTFwyMMcVKv",
+        "uuid": "Compendium.titd.factions.Actor.3vRmFiTFwyMMcVKv",
+        "name": "Terashebans"
+      }
+    ],
+    "pcs": [],
+    "cells": [],
+    "cellContact": false,
+    "description": ""
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "High Judge Cylix Seth'on",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/actors/character-token.svg"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 5300,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

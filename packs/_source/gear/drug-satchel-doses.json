@@ -1,0 +1,35 @@
+{
+  "_id": "Lyj9flGMQKBS0Tx5",
+  "name": "Drug Satchel & Doses",
+  "type": "gear",
+  "img": "systems/titd/ui/gear/tool.svg",
+  "system": {
+    "type": "playbook",
+    "category": "tool",
+    "fine": false,
+    "loadout": 1,
+    "uses": {
+      "value": 0,
+      "max": 3
+    },
+    "equipped": false,
+    "broken": false,
+    "description": "<p>Hide or canvas satchel with spaces for pouches, vials, or other containers of drug ingredients and implements for mixing and administering them. The satchel has room for <b>three doses</b>. Choose which drug when you use one of the doses: <b>Hazers</b> (hallucinogens that blur the physical and spiritual world), <b>Healers</b> (analgesics and antibiotics), <b>Libs</b> (mild sedatives that induce trance-like states), <b>Ragers</b> (a powerful stimulant), or one of your custom formulas. You automatically refill your satchel during downtime, as long as you have access to raw materials and resources. <em>Do you only provide the drugs for others, or do you partake of them?</em></p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 3900,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!Lyj9flGMQKBS0Tx5"
+}

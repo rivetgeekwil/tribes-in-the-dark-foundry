@@ -1,0 +1,32 @@
+{
+  "_id": "PDJdR7LbWip3n8Hc",
+  "name": "Jack of All Trades",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/dahlians.png",
+  "system": {
+    "type": "special",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p>Take <b>two stress</b> to roll your best action while performing a different action. Then, say how you adapt the action to this use.</p><p><em>Do you pick up new skills quickly, or do you just fake it until you make it? What's the strangest way you've ever improvised success?</em></p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 1200,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!PDJdR7LbWip3n8Hc"
+}

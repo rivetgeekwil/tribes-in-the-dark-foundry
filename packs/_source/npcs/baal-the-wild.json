@@ -1,0 +1,52 @@
+{
+  "_id": "9EyenrET3f2NoaxW",
+  "_key": "!actors!9EyenrET3f2NoaxW",
+  "name": "Baal the Wild",
+  "type": "npc",
+  "img": "systems/titd/ui/actors/character.svg",
+  "system": {
+    "summary": "Consumed by rage and vengeance, Baal seeks only to punish those who Banished him and anyone who gets in his way. He's killed the Evan he held responsible for his Banishment, and is targeting Armatha Hevkin next.",
+    "highlights": "Wrathful, violent, deadly",
+    "category": "fallen",
+    "tribe": "",
+    "outlook": "jacker",
+    "faction": "",
+    "affiliation": "",
+    "factions": [
+      {
+        "id": "oclAce7ZFArev1Qy",
+        "uuid": "Compendium.titd.factions.Actor.oclAce7ZFArev1Qy",
+        "name": "Jackers"
+      }
+    ],
+    "pcs": [],
+    "cells": [],
+    "cellContact": false,
+    "description": ""
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Baal the Wild",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/actors/character-token.svg"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 6000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

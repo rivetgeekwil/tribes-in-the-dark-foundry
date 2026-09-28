@@ -1,0 +1,14 @@
+<div class="import-actors-form">
+  {{#if description}}<p>{{description}}</p>{{/if}}
+  <div class="actor-checkboxes">
+    {{#each actors}}
+      <label class="flexrow"><input type="checkbox" name="actor" value="{{this.id}}" {{#if @root.checked}}checked{{/if}} /> {{this.name}}</label>
+    {{/each}}
+  </div>
+  {{#if newLabel}}
+    <div class="new-actor">
+      <label for="newName">{{newLabel}}</label>
+      <input type="text" name="newName" id="newName" placeholder="{{localize 'TITD.Contact.NewPlaceholder'}}" />
+    </div>
+  {{/if}}
+</div>

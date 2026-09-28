@@ -1,0 +1,34 @@
+{
+  "_id": "g2xwV3HIDiwG1kDU",
+  "name": "Trailblazer",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/terashebans.png",
+  "system": {
+    "type": "special",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p>When you gather information on a location in the Outlands you've never visited before, you get <b>increased effect</b> (limited effect becomes standard, etc.). If you encounter any traps or other dead-falls, you get <b>+1d to resist</b>.</p><p><em>What draws you to the unknown? What's the most dangerous place you've ever mapped out?</em></p>",
+    "variants": {
+      "challenge": "<p><b>Voice of Truth.</b> You are accustomed to being heard and know how to speak with authority. Gain <b>+1d</b> when you must make a challenge roll to be heard and have people listen to you.</p><p><em>What draws you to the unknown? What's the most dangerous place you've ever mapped out?</em></p>"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 4300,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!g2xwV3HIDiwG1kDU"
+}

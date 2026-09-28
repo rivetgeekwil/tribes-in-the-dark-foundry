@@ -1,0 +1,218 @@
+{
+  "_id": "EGWPRL3F2lR3Lgzw",
+  "name": "Fallen Yagan",
+  "type": "playbook",
+  "img": "systems/titd/ui/playbooks/fallen-yagan.png",
+  "system": {
+    "tribe": "yagan",
+    "actions": {
+      "craft": 1,
+      "dream": 2
+    },
+    "eminences": [
+      "death",
+      "fate"
+    ],
+    "backgrounds": [
+      {
+        "name": "Bonecrafter",
+        "bonuses": "Craft +2, Finesse +1",
+        "ability": "Master Bonecrafter",
+        "description": "Bonecrafters are the masters of bone sculpture, tool-making, and carving."
+      },
+      {
+        "name": "Daemonseeker",
+        "bonuses": "Hunt +2, Fight +1",
+        "ability": "Second Sight",
+        "description": "Daemonseekers hunt down Z'bri and those whom they have corrupted."
+      },
+      {
+        "name": "Flesher",
+        "bonuses": "Craft +1, Finesse +2",
+        "ability": "Fleshcrafter",
+        "description": "Fleshers keep and slaughter herd animals, both for food and ritual purposes."
+      },
+      {
+        "name": "Mordred",
+        "bonuses": "Study +1, Survey +2",
+        "ability": "Synthesis",
+        "description": "Keepers of hidden secrets, potent curses, and rituals. Mordreds are known as \"witch-kin\" to the other Tribes."
+      },
+      {
+        "name": "Pellis Artisan",
+        "bonuses": "Craft +2, Finesse +1",
+        "ability": "Fleshcrafter",
+        "description": "Renowned as skin branders, body piercers, and tattoo artists, Pellis Artisans are also ceremonial painters, skinners, and tanners."
+      }
+    ],
+    "abilities": [
+      {
+        "id": "g5srfhiTDQhtmIGW",
+        "uuid": "Compendium.titd.abilities.Item.g5srfhiTDQhtmIGW",
+        "name": "Fleshcrafter",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "J3upQAIzrj0Db3Ol",
+        "uuid": "Compendium.titd.abilities.Item.J3upQAIzrj0Db3Ol",
+        "name": "Fleshseer",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "5Mue6vRti402Uthj",
+        "uuid": "Compendium.titd.abilities.Item.5Mue6vRti402Uthj",
+        "name": "Master Bonecrafter",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "fPFzSDH5bbjSxljC",
+        "uuid": "Compendium.titd.abilities.Item.fPFzSDH5bbjSxljC",
+        "name": "Mystic",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "npCSS7xpAUSObKbn",
+        "uuid": "Compendium.titd.abilities.Item.npCSS7xpAUSObKbn",
+        "name": "Second Sight",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "WjWlFC3aoYWtE1MP",
+        "uuid": "Compendium.titd.abilities.Item.WjWlFC3aoYWtE1MP",
+        "name": "Spiritualist",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "uNcRTHCG26s8vhwe",
+        "uuid": "Compendium.titd.abilities.Item.uNcRTHCG26s8vhwe",
+        "name": "Unafraid",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "zMSBhUmqCIbCR6lJ",
+        "uuid": "Compendium.titd.abilities.Item.zMSBhUmqCIbCR6lJ",
+        "name": "Synthesis",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      }
+    ],
+    "inventory": [
+      {
+        "id": "OM1h9kp9eBjEoTQx",
+        "uuid": "Compendium.titd.gear.Item.OM1h9kp9eBjEoTQx",
+        "name": "Fine Bone Item",
+        "type": "gear",
+        "title": "gear",
+        "docType": "Item"
+      },
+      {
+        "id": "CYfDzhKngcBciBbi",
+        "uuid": "Compendium.titd.gear.Item.CYfDzhKngcBciBbi",
+        "name": "Fine Ritual Implements",
+        "type": "gear",
+        "title": "gear",
+        "docType": "Item"
+      },
+      {
+        "id": "BLcTpxWLf2Qe0Ctt",
+        "uuid": "Compendium.titd.gear.Item.BLcTpxWLf2Qe0Ctt",
+        "name": "Spirit Glass",
+        "type": "gear",
+        "title": "gear",
+        "docType": "Item"
+      },
+      {
+        "id": "pIm6B0duP9hLj0L4",
+        "uuid": "Compendium.titd.gear.Item.pIm6B0duP9hLj0L4",
+        "name": "Fine Knife",
+        "type": "gear",
+        "title": "gear",
+        "docType": "Item"
+      },
+      {
+        "id": "CuCokHff1TVfOwxZ",
+        "uuid": "Compendium.titd.gear.Item.CuCokHff1TVfOwxZ",
+        "name": "Spirit Charms",
+        "type": "gear",
+        "title": "gear",
+        "docType": "Item"
+      }
+    ],
+    "contacts": [
+      {
+        "id": "L2OCQSivP5A99K4z",
+        "uuid": "Compendium.titd.npcs.Actor.L2OCQSivP5A99K4z",
+        "name": "Halos",
+        "type": "npc",
+        "title": "npc",
+        "docType": "Actor"
+      },
+      {
+        "id": "zeolEV0DgF3uabv4",
+        "uuid": "Compendium.titd.npcs.Actor.zeolEV0DgF3uabv4",
+        "name": "Havark",
+        "type": "npc",
+        "title": "npc",
+        "docType": "Actor"
+      },
+      {
+        "id": "bBebS8R5t2wJRDHb",
+        "uuid": "Compendium.titd.npcs.Actor.bBebS8R5t2wJRDHb",
+        "name": "Kwa",
+        "type": "npc",
+        "title": "npc",
+        "docType": "Actor"
+      },
+      {
+        "id": "hjuTB4FMIMkH2Dt1",
+        "uuid": "Compendium.titd.npcs.Actor.hjuTB4FMIMkH2Dt1",
+        "name": "Madame Curie",
+        "type": "npc",
+        "title": "npc",
+        "docType": "Actor"
+      },
+      {
+        "id": "IwWepoXVhjAIASsh",
+        "uuid": "Compendium.titd.npcs.Actor.IwWepoXVhjAIASsh",
+        "name": "Veruka the Wraith",
+        "type": "npc",
+        "title": "npc",
+        "docType": "Actor"
+      }
+    ],
+    "summary": "A dark spiritualist and soothsayer",
+    "exp": "You addressed a challenge with spirituality or wisdom.",
+    "description": "<p>While Terashebans are the keepers of the Seven Tribes' written history and architects of its social fabric and laws, the Tribe of Baba Yaga the Crone are the keepers of its spiritual heritage. Adepts of death and spirit, Yagans perform death rites for all Tribals so that Baba Yaga can guide their souls through the Fold to the Spirit Realm. While the other tribes respect the Yagans for their wisdom and the secrets they hold, many find their demeanor unsettling, and some fear them. Yagans have Eminence over Fate and Death.</p><p>Age is a mark of status among Yagans, and disrespect or insolence toward one's elders (or, worse, Baba Yaga) can be grounds for Banishment. The gravest crimes a Yagan can commit involve death. Defying Baba Yaga by saving a life she has marked for death or killing someone to deny Her the opportunity to take them is guaranteed to result in Banishment. Likewise, desecration or impiety toward the dead or the spirit world will result in the same.</p><p><em>Are you more at home with the living or the dead? How has Banishment changed what you believe about death and what happens after one dies?</em></p><p><strong>XP trigger:</strong> When you play a Fallen Yagan, you earn XP when you address a challenge with spirituality or wisdom. Choose your words carefully and remain calm instead of blurting things out or rushing to decisions. Look for omens and try to interpret signs; listen to what the spirits say to you.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 700,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!EGWPRL3F2lR3Lgzw"
+}

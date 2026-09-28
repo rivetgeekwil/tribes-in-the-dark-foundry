@@ -1,0 +1,32 @@
+{
+  "_id": "ajVZxJfwQJs0VBeU",
+  "name": "Hands of Forgiveness",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/marians.png",
+  "system": {
+    "type": "special",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p>Mary healed wounds—spiritual and physical—by taking pain into herself. <b>Push yourself</b> to ease harm on another character by one level for the remainder of the scene; the harm remains marked and must be recovered from normally.</p><p><em>How do you heal? Is it with words or small gestures?</em></p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 6600,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!ajVZxJfwQJs0VBeU"
+}

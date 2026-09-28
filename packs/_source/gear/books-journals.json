@@ -1,0 +1,35 @@
+{
+  "_id": "1l9iXBmaygijVxhH",
+  "name": "Books & Journals",
+  "type": "gear",
+  "img": "systems/titd/ui/gear/gear.svg",
+  "system": {
+    "type": "playbook",
+    "category": "gear",
+    "fine": false,
+    "loadout": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "equipped": false,
+    "broken": false,
+    "description": "<p>Collections of books and documents on history and law that are useful for reference and information gathering. Journals with personal notes. A notebook and writing utensils. The first of these costs 0 load; each successive book or journal adds +1 load. <em>What is something that you've written in your notebook?</em></p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 4400,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!1l9iXBmaygijVxhH"
+}

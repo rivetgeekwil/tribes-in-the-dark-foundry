@@ -1,0 +1,31 @@
+{
+  "_id": "9du1WS33T51bJqqk",
+  "name": "+1 Lurk on Tribal lands (Herites)",
+  "type": "boon",
+  "img": "systems/titd/ui/items/boon.svg",
+  "system": {
+    "faction": "Herites",
+    "level": 2,
+    "active": false,
+    "description": "",
+    "variants": {
+      "challenge": "<p>+1d on challenge rolls when sneaking through Tribal Lands</p>"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 204,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!9du1WS33T51bJqqk"
+}

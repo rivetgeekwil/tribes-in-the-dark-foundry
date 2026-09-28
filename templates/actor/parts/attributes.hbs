@@ -1,0 +1,24 @@
+<div class="attribute-block grid-3col">
+  {{#each config.attributeLinks as |attribute key|}}
+    <div class="attribute {{key}}">
+      <h3 class="attribute-name titd-header rollable" data-roll-type="resistance" data-roll-note="{{key}}"
+        data-tooltip="{{getLocalize 'TITD.Attributes.Description.' key}}">
+        {{getLocalize "TITD.Attributes." key}}
+        <span class="attribute-value">{{getValue @root.system.attributes (concat key '.value')}}</span>
+      </h3>
+      {{#each attribute as |action|}}
+        <div class="action {{action}}">
+          <div class="value-step-block" data-value="{{getValue @root.system.actions (concat action '.value')}}"
+            data-key="system.actions.{{action}}.value">
+            {{#numLoop (getValue @root.system.actions (concat action ".max"))}}
+              <span class="value-step value-dot{{#iff this ">=" 3}} mastery-dot{{#unless @root.system.mastery}} locked{{/unless}}{{/iff}}"
+                data-index="{{this}}" {{#iff this ">=" 3}}data-tooltip="{{localize 'TITD.Fallen.MasteryDot'}}"{{/iff}}></span>
+            {{/numLoop}}
+          </div>
+          <label class="action-label rollable" data-roll-type="action" data-roll-note="{{action}}"
+            data-tooltip="{{getLocalize 'TITD.Actions.Description.' action}}">{{getLocalize "TITD.Actions." action}}</label>
+        </div>
+      {{/each}}
+    </div>
+  {{/each}}
+</div>

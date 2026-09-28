@@ -1,0 +1,35 @@
+{
+  "_id": "dX35Pm7tQsnjtm7M",
+  "name": "Fine Lockpicks",
+  "type": "gear",
+  "img": "systems/titd/ui/gear/tool.svg",
+  "system": {
+    "type": "playbook",
+    "category": "tool",
+    "fine": true,
+    "loadout": 1,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "equipped": false,
+    "broken": false,
+    "description": "<p>A set of lockpicks and tools suitable for opening even relic locks. <em>What have these lockpicks opened for you?</em></p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 2600,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!dX35Pm7tQsnjtm7M"
+}

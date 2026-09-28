@@ -1,0 +1,218 @@
+{
+  "_id": "vkGBwfkagA1FAO2W",
+  "name": "Fallen Magdalite",
+  "type": "playbook",
+  "img": "systems/titd/ui/playbooks/fallen-magdalite.png",
+  "system": {
+    "tribe": "magdalite",
+    "actions": {
+      "consort": 2,
+      "influence": 1
+    },
+    "eminences": [
+      "conflict",
+      "sensuality"
+    ],
+    "backgrounds": [
+      {
+        "name": "Concubine",
+        "bonuses": "Consort +1, Influence +2",
+        "ability": "Enchanting",
+        "description": "Trained in the ways of sensuality and comfort, but always given on your terms and yours alone."
+      },
+      {
+        "name": "Diplomat",
+        "bonuses": "Influence +1, Survey +1, Trick +1",
+        "ability": "Diplomat",
+        "description": "Members of the Diplomat's Guild serve as intermediaries between Tribes, respected for their ability to negotiate nearly anything."
+      },
+      {
+        "name": "Ecstatic",
+        "bonuses": "Craft +1, Finesse +1, Study +1",
+        "ability": "Ecstatic",
+        "description": "Ecstatics are masters at creating all manner of recreational substances."
+      },
+      {
+        "name": "Masker",
+        "bonuses": "Craft +2, Finesse +1",
+        "ability": "Grace",
+        "description": "All of the senses can bring pleasure, including works of art and performances."
+      },
+      {
+        "name": "Siren",
+        "bonuses": "Dream +1, Influence +2",
+        "ability": "Synthesis",
+        "description": "Handpicked priestesses and priests of Magdalen, drawn from the most seductive and ambitious of the Tribe."
+      }
+    ],
+    "abilities": [
+      {
+        "id": "DykNGxPgiR6ZSocH",
+        "uuid": "Compendium.titd.abilities.Item.DykNGxPgiR6ZSocH",
+        "name": "Behind the Veil",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "xGJzlm0Nm64QuskN",
+        "uuid": "Compendium.titd.abilities.Item.xGJzlm0Nm64QuskN",
+        "name": "Diplomat",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "KltBth8hAGBk4wC5",
+        "uuid": "Compendium.titd.abilities.Item.KltBth8hAGBk4wC5",
+        "name": "Ecstatic",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "3FLdiZY2phj17gyk",
+        "uuid": "Compendium.titd.abilities.Item.3FLdiZY2phj17gyk",
+        "name": "Enchanting",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "Vz7fgxFWRMPRBqEu",
+        "uuid": "Compendium.titd.abilities.Item.Vz7fgxFWRMPRBqEu",
+        "name": "Grace",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "JFVK0CA6mRazGmpD",
+        "uuid": "Compendium.titd.abilities.Item.JFVK0CA6mRazGmpD",
+        "name": "Sybarite",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "Z0JpTGCkdzgeZUtA",
+        "uuid": "Compendium.titd.abilities.Item.Z0JpTGCkdzgeZUtA",
+        "name": "Whisper Network",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "zMSBhUmqCIbCR6lJ",
+        "uuid": "Compendium.titd.abilities.Item.zMSBhUmqCIbCR6lJ",
+        "name": "Synthesis",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      }
+    ],
+    "inventory": [
+      {
+        "id": "Lyj9flGMQKBS0Tx5",
+        "uuid": "Compendium.titd.gear.Item.Lyj9flGMQKBS0Tx5",
+        "name": "Drug Satchel & Doses",
+        "type": "gear",
+        "title": "gear",
+        "docType": "Item"
+      },
+      {
+        "id": "6lHBNlUiU9IQjxDi",
+        "uuid": "Compendium.titd.gear.Item.6lHBNlUiU9IQjxDi",
+        "name": "Fine Clothes & Jewelry",
+        "type": "gear",
+        "title": "gear",
+        "docType": "Item"
+      },
+      {
+        "id": "JugOrWMcqGJeJyne",
+        "uuid": "Compendium.titd.gear.Item.JugOrWMcqGJeJyne",
+        "name": "Fine Musical Instrument",
+        "type": "gear",
+        "title": "gear",
+        "docType": "Item"
+      },
+      {
+        "id": "9x6MvLstO00TRfuU",
+        "uuid": "Compendium.titd.gear.Item.9x6MvLstO00TRfuU",
+        "name": "Luxury Item",
+        "type": "gear",
+        "title": "gear",
+        "docType": "Item"
+      },
+      {
+        "id": "lKd3l44WiuIjkcVC",
+        "uuid": "Compendium.titd.gear.Item.lKd3l44WiuIjkcVC",
+        "name": "Small Concealed Weapon",
+        "type": "gear",
+        "title": "gear",
+        "docType": "Item"
+      }
+    ],
+    "contacts": [
+      {
+        "id": "OrB2HJ8VOwytYOFk",
+        "uuid": "Compendium.titd.npcs.Actor.OrB2HJ8VOwytYOFk",
+        "name": "Alexis of Blade",
+        "type": "npc",
+        "title": "npc",
+        "docType": "Actor"
+      },
+      {
+        "id": "sXYAxwrLqsCNJ5cv",
+        "uuid": "Compendium.titd.npcs.Actor.sXYAxwrLqsCNJ5cv",
+        "name": "Darius",
+        "type": "npc",
+        "title": "npc",
+        "docType": "Actor"
+      },
+      {
+        "id": "ExSZ6wwBgxDTxVKS",
+        "uuid": "Compendium.titd.npcs.Actor.ExSZ6wwBgxDTxVKS",
+        "name": "Deus",
+        "type": "npc",
+        "title": "npc",
+        "docType": "Actor"
+      },
+      {
+        "id": "NGKCeCBRRkefDMoE",
+        "uuid": "Compendium.titd.npcs.Actor.NGKCeCBRRkefDMoE",
+        "name": "Eshlazi",
+        "type": "npc",
+        "title": "npc",
+        "docType": "Actor"
+      },
+      {
+        "id": "kUIZ4O11e7m6vpey",
+        "uuid": "Compendium.titd.npcs.Actor.kUIZ4O11e7m6vpey",
+        "name": "Karva",
+        "type": "npc",
+        "title": "npc",
+        "docType": "Actor"
+      }
+    ],
+    "summary": "A seductive entertainer",
+    "exp": "You addressed a challenge with passion or diplomacy.",
+    "description": "<p>Seductive and beautiful, the Tribe of Magdalen the Lover devote themselves to the pursuit of pleasure in all forms and the exploration of emotion and human nature. Magdalites have Eminence over Sensuality and Conflict, and serve as diplomats, counselors, concubines, and lovers. Their pursuit of beauty and pleasure isn't limited only to physical interactions, and includes music, performances, art, food, drugs, and more.</p><p>Consent violations are the gravest of crimes for Magdalites and punishable by Banishment. Relations with non-Tribals (Keepers, Outlanders, and especially Z'bri) are also grounds for exile.</p><p><em>Magdalite culture is built on finding, keeping, and utilizing secrets. What secrets do you know, and how does that affect who you are now?</em></p><p><strong>XP trigger:</strong> When you play a Fallen Magdalite, you earn XP when you address a challenge with passion or diplomacy. Whispers become weapons in the right hands, and you're just the person to wield them.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 500,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!vkGBwfkagA1FAO2W"
+}

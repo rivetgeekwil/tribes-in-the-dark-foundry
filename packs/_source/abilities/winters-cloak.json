@@ -1,0 +1,32 @@
+{
+  "_id": "IcGQwdiHmrnKug46",
+  "name": "Winter's Cloak",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/joanites.png",
+  "system": {
+    "type": "aspect",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p><b>Joanite Aspect.</b> This Aspect was revealed to Clan Fera'on by the Totem spirit Winter Wolf. A closely guarded secret taught only to clan members, those who know the Aspect can survive in the most bitter subarctic conditions dressed only in regular clothing.</p><p>Winter's Cloak costs <b>4 stress</b> to activate and lasts several hours.</p><p>On a successful Synthesis roll, you ignore the effects of extreme cold and can cross treacherous winter terrain—ice floes, deep snow, frozen rivers—without needing winter survival gear. You also ignore harm penalties from cold or exposure for the duration. You cannot invoke Winter's Cloak again until the current use wears off.</p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 9300,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!IcGQwdiHmrnKug46"
+}

@@ -1,0 +1,30 @@
+{
+  "_id": "dYNYdPYRX57n125H",
+  "name": "Political (Lightbringer)",
+  "type": "trait",
+  "img": "systems/titd/ui/factions/ink/lightbringers.png",
+  "system": {
+    "outlook": "lightbringer",
+    "active": false,
+    "description": "<p><b>+1d Insight resist.</b></p>",
+    "variants": {
+      "challenge": "<p><b>+1d to push with Insight.</b></p>"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 1600,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!dYNYdPYRX57n125H"
+}

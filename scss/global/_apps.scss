@@ -1,0 +1,542 @@
+@use "utils/variables" as vars;
+
+.portrait {
+  flex: none;
+  margin-right: 5px;
+  border-width: 0;
+}
+
+.add-trauma-form {
+  margin-bottom: 5px;
+  font-size: medium;
+  font-family: vars.$font-secondary;
+  text-align: center;
+
+  .trauma-option {
+    display: block;
+    cursor: pointer;
+  }
+
+  .trauma-option.active {
+    text-shadow: vars.$shadow;
+  }
+}
+
+.titd-rolls .preparation-inputs {
+  margin-bottom: 5px;
+
+  .prep-label {
+    font-weight: bold;
+  }
+
+  .prep-members {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2px 12px;
+    padding: 2px 0;
+
+    .checkbox-label {
+      top: 0;
+    }
+  }
+
+  .hint {
+    margin: 0;
+    font-size: small;
+    font-style: italic;
+    color: vars.$grey;
+  }
+}
+
+.titd-rolls {
+  .challenge-inputs,
+  .push-inputs {
+    margin-bottom: 5px;
+
+    .challenge-row {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 3px;
+
+      label {
+        flex: none;
+      }
+
+      input[type="text"] {
+        flex: 1;
+      }
+
+      input[type="number"] {
+        width: 50px;
+      }
+
+      select {
+        flex: 1;
+      }
+    }
+
+    .synthesis-magnitude {
+      display: none;
+
+      &.active {
+        display: flex;
+      }
+
+      .hint {
+        font-size: small;
+        color: vars.$grey;
+      }
+    }
+
+    .fate-challenge {
+      grid-column: 1 / -1;
+    }
+
+    .desperate-label {
+      flex: none;
+      top: 0;
+      white-space: nowrap;
+    }
+
+    .spend-edge input {
+      width: 44px;
+    }
+
+    .hint {
+      margin: 3px 0 0;
+      font-size: small;
+      font-style: italic;
+      color: vars.$grey;
+    }
+  }
+}
+
+.roll-message {
+  .challenge-lines {
+    margin: 4px 0;
+    padding: 0;
+    list-style: none;
+
+    li {
+      padding: 2px 0;
+      border-bottom: 1px solid vars.$grey;
+    }
+
+    .die {
+      display: inline-block;
+      min-width: 1.2em;
+      text-align: center;
+    }
+
+    li.Success .die,
+    li.Success .level {
+      color: #2e6b2e;
+    }
+
+    li.Trouble .die,
+    li.Trouble .level {
+      color: #8a6d1d;
+    }
+
+    li.Danger .die,
+    li.Danger .level {
+      color: #9a3a26;
+    }
+  }
+
+  .hint {
+    font-size: small;
+    font-style: italic;
+    color: vars.$grey;
+  }
+}
+
+.titd-rolls {
+  .entanglement-pick,
+  .entanglement-new,
+  .project-pick,
+  .asset-new {
+    display: none;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 4px;
+
+    &.active {
+      display: flex;
+    }
+
+    label {
+      flex: none;
+    }
+
+    input,
+    select {
+      flex: 1;
+    }
+
+    select[name="entanglementSize"] {
+      flex: 0 0 60px;
+    }
+  }
+}
+
+.downtime-form {
+  margin-bottom: 5px;
+  font-family: vars.$font-secondary;
+
+  .hint {
+    margin: 0 0 6px;
+    font-size: small;
+    font-style: italic;
+    color: vars.$grey;
+  }
+
+  .row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 2px 0;
+    border-bottom: vars.$border;
+
+    label {
+      flex: 1;
+    }
+
+    input[type="number"] {
+      width: 50px;
+      text-align: center;
+    }
+
+    input[type="text"],
+    select {
+      width: 55%;
+    }
+  }
+
+  .inactive {
+    display: none;
+  }
+}
+
+.advancement-form .cost-value.short {
+  color: #9a3a26;
+}
+
+.recover-form {
+  margin-bottom: 5px;
+  font-family: vars.$font-secondary;
+
+  .hint {
+    margin: 0 0 6px;
+    font-size: small;
+    font-style: italic;
+    color: vars.$grey;
+  }
+
+  .row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 2px 0;
+    border-bottom: vars.$border;
+
+    label {
+      flex: 1;
+    }
+
+    input[type="number"] {
+      width: 50px;
+      text-align: center;
+    }
+
+    .fixed {
+      width: 50px;
+      text-align: center;
+    }
+
+    &.inactive {
+      color: vars.$grey;
+      text-decoration: line-through;
+    }
+
+    &.total {
+      border-bottom: none;
+      font-size: large;
+      padding-top: 6px;
+
+      .total-value {
+        width: 50px;
+        text-align: center;
+      }
+    }
+  }
+}
+
+.import-actors-form {
+  margin-bottom: 5px;
+
+  .actor-checkboxes {
+    max-height: 320px;
+    overflow-y: auto;
+    font-size: medium;
+    font-family: vars.$font-secondary;
+
+    .flexrow {
+      justify-content: flex-start;
+      align-items: center;
+      gap: 6px;
+      margin: 1px 0;
+
+      input[type="checkbox"] {
+        flex: 0 0 auto;
+        margin: 0;
+      }
+    }
+  }
+
+  .new-actor {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 8px;
+    padding-top: 6px;
+    border-top: vars.$border;
+
+    label {
+      flex: 0 0 auto;
+      font-weight: bold;
+    }
+
+    input {
+      flex: 1;
+    }
+  }
+}
+
+.directory-item.titd-clock img.thumbnail {
+  background: vars.$bone;
+}
+
+.directory-item img.thumbnail[src*="/ui/factions/ink/"],
+.directory-item img.thumbnail[src*="/ui/npcs/ink/"],
+.directory-item img.thumbnail[src*="/ui/playbooks/ink/"],
+.directory-item img.thumbnail[src*="/ui/gear/"],
+.directory-item img.thumbnail[src*="/ui/items/"],
+.directory-item img.thumbnail[src*="/ui/actors/"] {
+  background: vars.$bone;
+}
+
+#pause img {
+  width: auto;
+  height: 110px;
+}
+
+#hotbar {
+  .titd-roller {
+    z-index: 9999;
+    cursor: var(--cursor-pointer);
+    border: 2px solid transparent;
+    border-radius: 10px;
+    background: var(--slot-color, var(--color-cool-5-90));
+    width: var(--hotbar-size);
+    height: var(--hotbar-size);
+    pointer-events: auto;
+  }
+
+  .titd-roller-btn:hover {
+    border-radius: 10px;
+    background: var(--color-cool-3);
+  }
+}
+
+.titd-rolls {
+  height: auto;
+  font-family: vars.$font-secondary;
+
+  .inputs-block {
+    select {
+      width: auto;
+    }
+
+    .roll-type {
+      display: flex;
+      margin-bottom: vars.$padding-sm;
+      font-weight: bold;
+      font-size: medium;
+      text-align: center;
+      text-transform: uppercase;
+
+      label {
+        margin-top: vars.$padding-sm;
+      }
+    }
+
+    .roll-as {
+      margin-bottom: vars.$padding-sm;
+    }
+
+    .roll-dice {
+      gap: 0;
+
+      input {
+        border: none;
+        background: none;
+      }
+    }
+
+    .push-or-devil {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      margin-bottom: 5px;
+    }
+
+    .position-and-effect {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      margin-bottom: 5px;
+    }
+
+    .harm {
+      margin-bottom: vars.$padding-sm;
+    }
+
+    .useful-info {
+      font-family: vars.$font-primary;
+    }
+
+    h4 {
+      margin: 0.5rem 0 0 0;
+      width: 100%;
+      font-weight: bold;
+      text-align: center;
+    }
+
+    .checkbox-label {
+      position: relative;
+      top: -5px;
+    }
+  }
+
+  .roll-summary {
+    margin-bottom: vars.$padding-sm;
+
+    h4 {
+      margin-top: 0;
+      text-align: center;
+    }
+  }
+
+  .optional:not(.active) {
+    display: none;
+  }
+}
+
+.roll-message {
+  .roll-header {
+    margin-bottom: 10px;
+
+    .roll-name {
+      margin: 0;
+      padding: 3px 5px 0 5px;
+    }
+
+    .roll-subheader {
+      padding: 3px 5px 0 5px;
+      font-weight: bold;
+
+      h4 {
+        display: inline;
+        font-weight: bold;
+      }
+    }
+  }
+
+  .roll-results {
+    h4 {
+      font-weight: bold;
+      font-size: medium;
+      font-family: vars.$font-secondary;
+      text-transform: uppercase;
+    }
+
+    h5 {
+      margin: 10px 0 0 0;
+      font-weight: bold;
+      font-family: vars.$font-secondary;
+      text-transform: uppercase;
+    }
+  }
+
+  .roll-dice {
+    margin: 5px 0;
+    padding: 0;
+    overflow: hidden;
+    list-style: none;
+
+    .dice {
+      float: left;
+      margin-right: 1px;
+      background-image: url(/icons/svg/d6-grey.svg);
+      background-size: 30px 30px;
+      background-repeat: no-repeat;
+      min-width: 30px;
+      color: vars.$light-black;
+      font-weight: bold;
+      font-size: 16px;
+      line-height: 30px;
+      text-align: center;
+    }
+  }
+}
+
+.titd.dialog.sheet-settings {
+  .actions-max {
+    .actions-list {
+      display: grid;
+      grid-template-rows: repeat(4, auto);
+      grid-auto-flow: column;
+    }
+  }
+}
+
+.titd-rolls {
+  .bonus-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2px 10px;
+
+    .checkbox-label {
+      top: 0;
+    }
+  }
+
+  .synthesis-inputs,
+  .ritual-inputs {
+    margin-bottom: 5px;
+
+    .hint {
+      font-size: small;
+      color: vars.$grey;
+    }
+
+    .magnitude-table {
+      margin: 5px 0 0 0;
+      padding-left: 15px;
+      font-size: x-small;
+      font-family: vars.$font-primary;
+    }
+  }
+
+  .useful-info {
+    font-size: small;
+
+    ul {
+      padding-left: 15px;
+    }
+  }
+}

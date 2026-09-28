@@ -1,0 +1,52 @@
+{
+  "_id": "kUIZ4O11e7m6vpey",
+  "_key": "!actors!kUIZ4O11e7m6vpey",
+  "name": "Karva",
+  "type": "npc",
+  "img": "systems/titd/ui/actors/character.svg",
+  "system": {
+    "summary": "",
+    "highlights": "",
+    "category": "tribal",
+    "tribe": "magdalite",
+    "outlook": "",
+    "faction": "",
+    "affiliation": "",
+    "factions": [
+      {
+        "id": "jMCb3UDtBDh6SVX1",
+        "uuid": "Compendium.titd.factions.Actor.jMCb3UDtBDh6SVX1",
+        "name": "Magdalites"
+      }
+    ],
+    "pcs": [],
+    "cells": [],
+    "cellContact": false,
+    "description": ""
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Karva",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/actors/character-token.svg"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 2500,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

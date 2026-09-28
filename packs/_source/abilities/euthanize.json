@@ -1,0 +1,32 @@
+{
+  "_id": "YBeT71y747cgWUvl",
+  "name": "Euthanize",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/evans.png",
+  "system": {
+    "type": "aspect",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p><b>Evan Aspect.</b> This Aspect was taught to Clan Tal'on by the Totem spirit White Viper, allowing them to strike a target's soul directly, without leaving any physical marks or other signs.</p><p>To use this Aspect, you must hold your target's gaze or touch them. Euthanize costs <b>5 stress</b> to activate.</p><p>On a 4-5 on the Synthesis roll, the target becomes grievously ill, and a 6 is fatal. When used against a PC, a critical is fatal harm, a 6 is severe harm, a 4-5 is moderate harm, and a 1-3 is lesser harm.</p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 8800,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!YBeT71y747cgWUvl"
+}

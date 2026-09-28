@@ -1,0 +1,32 @@
+{
+  "_id": "uhI866vXWtZ07TsT",
+  "name": "Maker",
+  "type": "cadre",
+  "img": "systems/titd/ui/items/expert.svg",
+  "system": {
+    "type": "expert",
+    "cadreTypes": [],
+    "specialty": "Maker",
+    "edges": "",
+    "flaws": "",
+    "harm": 0,
+    "qualityBonus": 0,
+    "description": "<p>Skilled at building and crafting anything from defenses to tools and weapons. (Sanctuary: Professional.)</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 1100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!uhI866vXWtZ07TsT"
+}

@@ -1,0 +1,28 @@
+{
+  "_id": "b7rmPVgZTU5mRGw1",
+  "name": "Vengeful (Jacker)",
+  "type": "trait",
+  "img": "systems/titd/ui/factions/ink/jackers.png",
+  "system": {
+    "outlook": "jacker",
+    "active": false,
+    "description": "<p>Gain <b>potency</b> when you take harm.</p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 1100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!b7rmPVgZTU5mRGw1"
+}

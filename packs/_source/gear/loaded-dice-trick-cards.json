@@ -1,0 +1,35 @@
+{
+  "_id": "Q3234xrsfngObyAK",
+  "name": "Loaded Dice & Trick Cards",
+  "type": "gear",
+  "img": "systems/titd/ui/gear/gear.svg",
+  "system": {
+    "type": "playbook",
+    "category": "gear",
+    "fine": false,
+    "loadout": 1,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "equipped": false,
+    "broken": false,
+    "description": "<p>Standard con artist tools. Suitable for magic tricks, swindling unwitting victims, and giving fake fortunes. Just don't let the Watch (or the Yagans) catch you.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 2700,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!Q3234xrsfngObyAK"
+}

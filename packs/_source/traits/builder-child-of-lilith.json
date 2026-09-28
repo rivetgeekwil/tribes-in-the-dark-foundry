@@ -1,0 +1,28 @@
+{
+  "_id": "zsA1upoAeTEPthbi",
+  "name": "Builder (Child of Lilith)",
+  "type": "trait",
+  "img": "systems/titd/ui/factions/ink/children-of-lilith.png",
+  "system": {
+    "outlook": "lilith",
+    "active": false,
+    "description": "<p>Gain <b>potency</b> when you work to unite Fallen or bridge divides between factions.</p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 1800,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!zsA1upoAeTEPthbi"
+}

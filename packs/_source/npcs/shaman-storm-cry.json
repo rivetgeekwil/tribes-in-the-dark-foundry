@@ -1,0 +1,52 @@
+{
+  "_id": "P7JoiCowAwH6Rf9F",
+  "_key": "!actors!P7JoiCowAwH6Rf9F",
+  "name": "Shaman Storm Cry",
+  "type": "npc",
+  "img": "systems/titd/ui/actors/character.svg",
+  "system": {
+    "summary": "Before his acceptance into the Root Clan and the Shamanic Lodge, Storm Cry was Keller Trav'on. A fiery orator, he is vocally outspoken against the threat he believes the Fallen pose, making him a powerful ally of the Terashebans. He is also responsible for turning Eva's opinion against Benjamin Ari'on's progressive ideas.",
+    "highlights": "Hateful, charismatic, driven",
+    "category": "tribal",
+    "tribe": "evan",
+    "outlook": "",
+    "faction": "",
+    "affiliation": "",
+    "factions": [
+      {
+        "id": "VrhGfcQhAEZAT0fh",
+        "uuid": "Compendium.titd.factions.Actor.VrhGfcQhAEZAT0fh",
+        "name": "Evans"
+      }
+    ],
+    "pcs": [],
+    "cells": [],
+    "cellContact": false,
+    "description": ""
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Shaman Storm Cry",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/actors/character-token.svg"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 4400,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

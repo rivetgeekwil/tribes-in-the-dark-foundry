@@ -1,0 +1,52 @@
+{
+  "_id": "Q5toV8tDcZIpJ1vY",
+  "_key": "!actors!Q5toV8tDcZIpJ1vY",
+  "name": "Sarah Verkin",
+  "type": "npc",
+  "img": "systems/titd/ui/actors/character.svg",
+  "system": {
+    "summary": "Veruka the Wraith's niece, Sarah is a Flesher. Ever since her aunt was Banished, she has sought more and more dangerous knowledge, trying to understand why Veruka would have defied Baba Yaga in such a shocking way. This behavior is likely to get her Banished herself, or worse.",
+    "highlights": "Inquisitive, aloof, withered",
+    "category": "tribal",
+    "tribe": "yagan",
+    "outlook": "",
+    "faction": "",
+    "affiliation": "",
+    "factions": [
+      {
+        "id": "C7AVn80tl4lAEtF2",
+        "uuid": "Compendium.titd.factions.Actor.C7AVn80tl4lAEtF2",
+        "name": "Yagans"
+      }
+    ],
+    "pcs": [],
+    "cells": [],
+    "cellContact": false,
+    "description": ""
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Sarah Verkin",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/actors/character-token.svg"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 5700,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

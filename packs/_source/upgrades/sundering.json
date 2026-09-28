@@ -1,0 +1,33 @@
+{
+  "_id": "NuH27SPU3VR4BUzx",
+  "name": "Sundering",
+  "type": "upgrade",
+  "img": "systems/titd/ui/items/upgrade.svg",
+  "system": {
+    "focus": "vision",
+    "key": "",
+    "group": "Rituals",
+    "boxes": {
+      "value": 0,
+      "max": 1
+    },
+    "description": "<p>You can perform rituals that manifest a single Sundering effect. Performing these rituals is not without consequences, and only a Z'bri boon can grant knowledge of a Sundering ritual.</p><p>Each ritual type costs one upgrade. The Cell knows a number of rituals of that type equal to its Vision Focus.</p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 34,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!NuH27SPU3VR4BUzx"
+}

@@ -1,0 +1,110 @@
+<div class="roll-message">
+  <div class="roll-header">
+    <h3 class="roll-name titd-header">{{name}}</h3>
+    <div class="roll-subheader titd-subheader">
+      {{#if data.position.show}}
+        <h4 class="position">{{data.position.localize}}</h4>
+        <span>|</span>
+      {{/if}}
+      {{#if data.effect.show}}
+        <h4 class="effect">{{data.effect.localize}}</h4>
+      {{/if}}
+      {{#if data.magnitude}}
+        <h4 class="magnitude">{{localize "TITD.Roll.Magnitude"}} {{data.magnitude}}</h4>
+      {{/if}}
+    </div>
+  </div>
+
+  <div class="roll-results">
+    {{#if data.countAs.show}}
+      <h4>{{data.countAs.localize}}</h4>
+    {{/if}}
+    {{#if data.zeroDice}}
+      <p><em>0d: rolled 2d6 and kept the lowest.</em></p>
+    {{/if}}
+    {{#if data.rollAs}}
+      <p>{{localize "TITD.Roll.GatherInformation.RollAs"}}: {{data.rollAs.localize}}</p>
+    {{/if}}
+    {{#if data.description}}
+      <div>{{{data.description}}}</div>
+    {{/if}}
+    {{#if data.challenges}}
+      <ul class="challenge-lines">
+        {{#each data.challenges as |c|}}
+          <li class="{{c.key}}">
+            {{localize "TITD.Roll.Challenge.RollLabel"}} <b class="die">{{c.die}}</b>
+            {{c.name}}{{#if c.fate}} <em>({{localize "TITD.Roll.Challenge.TemptFate"}})</em>{{/if}}{{#if c.desperate}} ({{localize "TITD.Roll.Position.Desperate"}}){{/if}}
+            — <b class="level">{{c.level}}</b>{{#if c.note}} <em>{{{c.note}}}</em>{{/if}}
+          </li>
+        {{/each}}
+      </ul>
+      <p class="hint">{{localize "TITD.Roll.Challenge.Reassign"}}</p>
+      {{#if data.edgeGained}}
+        <h5>{{localize "TITD.Roll.Challenge.Edge"}}</h5>
+        <p>{{localize "TITD.Roll.Challenge.EdgeGained" n=data.edgeGained total=data.edgeTotal}}</p>
+      {{/if}}
+      {{#if data.edgeSpent}}
+        <p>{{localize "TITD.Roll.Challenge.EdgeSpent" n=data.edgeSpent}}</p>
+      {{/if}}
+      {{#if data.eminenceEdge}}
+        <p>{{localize "TITD.Roll.Challenge.EminenceEdgeUsed"}}</p>
+      {{/if}}
+      {{#if data.temptFate}}
+        <h5>{{localize "TITD.Roll.Challenge.TemptFate"}}</h5>
+        <p>{{localize "TITD.Roll.Challenge.TemptFateNote"}}</p>
+      {{/if}}
+      <p class="hint">{{localize "TITD.Roll.Challenge.PushHint"}}</p>
+    {{/if}}
+    {{#if data.effect.description}}
+      <p>{{{data.effect.description}}}</p>
+    {{/if}}
+    {{#if data.equilibrium}}
+      <h5>{{localize "TITD.Synthesis.Equilibrium.Title"}}</h5>
+      <p>{{{data.equilibrium}}}</p>
+    {{/if}}
+    {{#if data.devilsBargain}}
+      {{#if data.challengeRules}}
+        <h5>{{localize "TITD.Roll.Challenge.TemptFate"}}</h5>
+        <p>{{localize "TITD.Roll.Challenge.TemptFateDieDescription"}}</p>
+      {{else}}
+        <h5>{{localize "TITD.Roll.Bonus.DevilsBargain"}}</h5>
+        <p>{{localize "TITD.Roll.Bonus.Description.DevilsBargain"}}</p>
+      {{/if}}
+    {{/if}}
+    {{#if data.assistance}}
+      <h5>{{localize "TITD.Roll.Bonus.Assistance"}}</h5>
+      <p>{{localize "TITD.Roll.Bonus.Description.Assistance"}}</p>
+    {{/if}}
+    {{#if data.eminenceUse}}
+      <h5>{{localize "TITD.Roll.Eminence"}}</h5>
+      <p>{{localize "TITD.Roll.Bonus.Description.EminenceUse"}}</p>
+    {{/if}}
+    {{#if data.members}}
+      <ul class="challenge-lines prep-members">
+        {{#each data.members as |m|}}
+          <li class="{{m.key}}">
+            {{m.name}}{{#if m.leader}} ({{localize "TITD.Roll.Preparation.Leader"}}){{/if}}: {{m.dice}} — <b class="die">{{m.best}}</b>{{#if m.critical}} <b class="level">{{localize "TITD.Roll.Result.Critical"}}</b>{{/if}}
+          </li>
+        {{/each}}
+      </ul>
+      <p>{{#if data.leaderStress}}{{localize "TITD.Roll.Preparation.LeaderStress" stress=data.leaderStress}}{{else}}{{localize "TITD.Roll.Preparation.LeaderStressNone"}}{{/if}}</p>
+    {{/if}}
+    {{#if data.participants}}
+      <p class="hint">{{localize "TITD.Roll.Preparation.Alt.ParticipantsNote" n=data.participants}}</p>
+    {{/if}}
+    {{#if data.push.count}}
+      <h5>{{localize "TITD.Roll.Bonus.Push"}}</h5>
+      <p>{{data.push.description}}</p>
+    {{/if}}
+    {{#if data.trauma.suffer}}
+      <h5>{{localize "TITD.Roll.SufferTrauma.Title"}}</h5>
+      <p>{{{data.trauma.description}}}</p>
+    {{/if}}
+  </div>
+
+  <ol class="roll-dice">
+    {{#each renderDice}}
+      <li class="dice {{classes}}">{{result}}</li>
+    {{/each}}
+  </ol>
+</div>

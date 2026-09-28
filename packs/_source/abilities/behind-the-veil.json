@@ -1,0 +1,34 @@
+{
+  "_id": "DykNGxPgiR6ZSocH",
+  "name": "Behind the Veil",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/magdalites.png",
+  "system": {
+    "type": "special",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p>Gain <b>+1d to Consort or Influence</b> when you open up to someone, and <b>-1d to resistance rolls</b> resulting from the consequences of that action. Opening up is always risky.</p><p><em>When you do, what do you share that makes others trust you?</em></p>",
+    "variants": {
+      "challenge": "<p>Add <b>+1d to challenge rolls</b> when opening up to someone to get them to trust you.</p><p><em>When you do, what do you share that makes others trust you?</em></p>"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 3000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!DykNGxPgiR6ZSocH"
+}

@@ -1,0 +1,28 @@
+{
+  "_id": "hfRH7cEWpbFNJdZq",
+  "name": "Beacon (Lightbringer)",
+  "type": "trait",
+  "img": "systems/titd/ui/factions/ink/lightbringers.png",
+  "system": {
+    "outlook": "lightbringer",
+    "active": false,
+    "description": "<p>Gain <b>potency</b> when inspiring others to act against despair or uncertainty.</p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 1300,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!hfRH7cEWpbFNJdZq"
+}

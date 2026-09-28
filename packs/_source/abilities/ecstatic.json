@@ -1,0 +1,34 @@
+{
+  "_id": "KltBth8hAGBk4wC5",
+  "name": "Ecstatic",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/magdalites.png",
+  "system": {
+    "type": "special",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p>When you Craft a drug or elixir, take <b>+1 result level</b> to your roll (a 1-3 becomes a 4-5, etc.). On selecting this special ability, you choose one drug you can Craft and one that you are immune to. You always equip a drug satchel for <b>0 load</b>. You can undertake a long-term project to Study the creation of a new drug.</p><p><em>What's your signature creation, and how did you discover its effects? What's the one substance you've made yourself immune to, and why?</em></p>",
+    "variants": {
+      "downtime": "<p>You can Craft several doses of one drug equal to your Craft rating as a <b>Work</b> activity. Choose one drug: Hazers, Healers, Libs, Ragers. You can learn how to Craft additional drugs through a long-term project.</p><p><em>What's your signature creation, and how did you discover its effects? What's the one substance you've made yourself immune to, and why?</em></p>"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 3200,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!KltBth8hAGBk4wC5"
+}

@@ -1,0 +1,34 @@
+{
+  "_id": "sqxXOYXwF3bFvekr",
+  "name": "Resourceful",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/keepers.png",
+  "system": {
+    "type": "special",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p>You have a knack for turning anything in your environment to your advantage. You can mark your <b>special armor</b> to declare you have precisely the right tool or piece of information at hand for your current situation, provided it is related to the World Before in some way, without needing to roll for a flashback. This asset can increase the position or effect of a single action roll.</p><p><em>What's the most unusual relic you've used in a tight moment? Do you carry these things around with you, keep special stashes, or just rely on finding what you need?</em></p>",
+    "variants": {
+      "challenge": "<p>Mark your <b>special armor</b> to declare you have exactly the right tool or piece of information at hand—provided it relates to the World Before—without rolling for a flashback. The asset can improve the position or effect of a single challenge roll.</p><p><em>What's the most unusual relic you've used in a tight moment? Do you carry these things around with you, keep special stashes, or just rely on finding what you need?</em></p>"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 6100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!sqxXOYXwF3bFvekr"
+}

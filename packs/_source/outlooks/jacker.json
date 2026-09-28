@@ -1,0 +1,67 @@
+{
+  "_id": "qYOe9JdFiHYDY0Vi",
+  "name": "Jacker",
+  "type": "outlook",
+  "img": "systems/titd/ui/items/outlook.svg",
+  "system": {
+    "key": "jacker",
+    "eminences": [
+      "bravery",
+      "vengeance"
+    ],
+    "traits": [
+      {
+        "id": "69LUETc9m2T0RLYz",
+        "uuid": "Compendium.titd.traits.Item.69LUETc9m2T0RLYz",
+        "name": "Driven (Jacker)",
+        "type": "trait",
+        "title": "trait",
+        "docType": "Item"
+      },
+      {
+        "id": "48oKN7hXsVHTsbvi",
+        "uuid": "Compendium.titd.traits.Item.48oKN7hXsVHTsbvi",
+        "name": "Survivor (Jacker)",
+        "type": "trait",
+        "title": "trait",
+        "docType": "Item"
+      },
+      {
+        "id": "b7rmPVgZTU5mRGw1",
+        "uuid": "Compendium.titd.traits.Item.b7rmPVgZTU5mRGw1",
+        "name": "Vengeful (Jacker)",
+        "type": "trait",
+        "title": "trait",
+        "docType": "Item"
+      },
+      {
+        "id": "dRO9GRdUjRK2OrPH",
+        "uuid": "Compendium.titd.traits.Item.dRO9GRdUjRK2OrPH",
+        "name": "Warrior (Jacker)",
+        "type": "trait",
+        "title": "trait",
+        "docType": "Item"
+      }
+    ],
+    "summary": "The power and fury of the Fallen, willing to fight back against anyone who has wronged them",
+    "exp": "When you protect someone or something you believe in, mark an XP.",
+    "description": "<p>Jackers are the power and fury of the Fallen, willing to fight back against anyone who has wronged them. They embrace their emotions, fighting for their ideals, glory, honor, or sometimes just for fighting's sake. They often serve as enforcers and muscle, and are the Fallen's first line of defense against threats.</p><p><b>Eminences:</b> Bravery or Vengeance.</p><p><b>XP Trigger:</b> When you protect someone or something you believe in, mark an XP.</p><p>Choose Jacker if you want those who have wronged you to pay.</p>",
+    "requires": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 300,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!qYOe9JdFiHYDY0Vi"
+}

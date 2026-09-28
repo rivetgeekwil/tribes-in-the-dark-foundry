@@ -1,0 +1,32 @@
+{
+  "_id": "XFCNuw9Js9eCs8LD",
+  "name": "Playful",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/agnites.png",
+  "system": {
+    "type": "special",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p>Once per quest, when your Cell isn't in danger, you can tell jokes, play games, and lighten the mood, <b>clearing one stress for everyone present</b>.</p><p><em>What is your favorite joke or game to play? How do you get even the most serious of your Cell to laugh?</em></p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 500,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!XFCNuw9Js9eCs8LD"
+}

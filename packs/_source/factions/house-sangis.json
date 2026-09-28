@@ -1,0 +1,182 @@
+{
+  "_id": "fapl27FH9jWyqHrB",
+  "_key": "!actors!fapl27FH9jWyqHrB",
+  "name": "House Sangis",
+  "type": "faction",
+  "img": "systems/titd/ui/factions/ink/house-sangis.png",
+  "system": {
+    "tier": {
+      "value": 3,
+      "max": 6
+    },
+    "hold": "strong",
+    "type": "zbri",
+    "summary": "Z'bri House of status, intrigue, desire, and power",
+    "status": 0,
+    "favor": {
+      "value": 0,
+      "max": 9
+    },
+    "isOutlook": false,
+    "countsForCellTier": true,
+    "tracks": [],
+    "requires": "",
+    "advancement": {
+      "tier1": 0,
+      "tier2": 0,
+      "tier3": 0,
+      "tier4": 0
+    },
+    "territory": {
+      "value": "",
+      "show": false
+    },
+    "assets": {
+      "value": "",
+      "show": false
+    },
+    "quirks": {
+      "value": "",
+      "show": false
+    },
+    "members": [
+      {
+        "id": "rVZ3vFczTe4wBGwP",
+        "uuid": "Compendium.titd.npcs.Actor.rVZ3vFczTe4wBGwP",
+        "name": "The Baron",
+        "show": false
+      },
+      {
+        "id": "K8cTHJ6F5taHj2N1",
+        "uuid": "Compendium.titd.npcs.Actor.K8cTHJ6F5taHj2N1",
+        "name": "Count H'x",
+        "show": false
+      },
+      {
+        "id": "OFDhgVR7AyWL8BA3",
+        "uuid": "Compendium.titd.npcs.Actor.OFDhgVR7AyWL8BA3",
+        "name": "Sl'Onis",
+        "show": false
+      }
+    ],
+    "relatedFactions": [],
+    "goals": [],
+    "situation": "",
+    "description": "<p>House Sangis is a house of status, intrigue, desire, and power. Sangis Lords keep courts of Serfs and play games of dominance; their Atmosphere stirs perverse appetites.</p>"
+  },
+  "items": [
+    {
+      "_id": "CH1IkGLAc4sxzF22",
+      "name": "Gain the diversion Perverse. You cannot overindulge this perversion.",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "House Sangis",
+        "level": 1,
+        "active": false,
+        "description": "",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!fapl27FH9jWyqHrB.CH1IkGLAc4sxzF22"
+    },
+    {
+      "_id": "3PAQ574DudS4UsAj",
+      "name": "Barter equal to Cell tier +1",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "House Sangis",
+        "level": 1,
+        "active": false,
+        "description": "",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 200,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!fapl27FH9jWyqHrB.3PAQ574DudS4UsAj"
+    },
+    {
+      "_id": "GYouoJafG6903pLL",
+      "name": "+1d to resist Sangis Atmosphere",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "House Sangis",
+        "level": 1,
+        "active": false,
+        "description": "",
+        "variants": {
+          "challenge": "<p>+1d to push to reduce consequences from Sangis Atmosphere</p>"
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 300,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!fapl27FH9jWyqHrB.GYouoJafG6903pLL"
+    }
+  ],
+  "effects": [],
+  "prototypeToken": {
+    "name": "House Sangis",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/factions/house-sangis.png"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 2000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

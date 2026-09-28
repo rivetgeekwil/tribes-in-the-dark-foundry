@@ -1,0 +1,32 @@
+{
+  "_id": "zMSBhUmqCIbCR6lJ",
+  "name": "Synthesis",
+  "type": "ability",
+  "img": "systems/titd/ui/items/synthesis.svg",
+  "system": {
+    "type": "special",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p>You can channel the River of Dream to make your dreams manifest in reality. Use Dream magic of a magnitude up to your <b>Resolve plus your Cell's Vision Focus</b>. State the effect and the Eminence you draw on, then roll your <b>Synthesis rating</b> (a fortune roll with no position or effect) and take stress and/or Equilibrium loss based on the result.</p><ul><li><b>Critical:</b> great, extreme effect. Pay 1 stress or mark an Eminence use.</li><li><b>6:</b> good effect. Pay 2 stress or mark an Eminence use.</li><li><b>4-5:</b> mixed effect. Pay stress equal to half the magnitude (round down, minimum 2) or mark an Eminence use.</li><li><b>1-3:</b> poor effect. Suffer Equilibrium loss and pay stress equal to half the magnitude (minimum 2) or mark an Eminence use.</li></ul><p>After choosing this ability it can be improved with XP: filling the Synthesis XP clock adds a dot to your Synthesis rating. All playbooks have access to Synthesis. See Chapter Eleven: Dreaming &amp; Synthesis.</p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!zMSBhUmqCIbCR6lJ"
+}

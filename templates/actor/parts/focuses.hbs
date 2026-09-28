@@ -1,0 +1,29 @@
+<div class="focuses grid-4col">
+  {{#each config.cell.focuses as |label key|}}
+    {{#with (getValue @root.system.focuses key) as |focus|}}
+      <div class="focus {{key}}">
+        <h3 class="titd-header rollable focus-name" data-roll-type="fortune" data-roll-note="{{focus.value}}"
+          data-tooltip="{{getLocalize 'TITD.Cell.Focuses.Description.' key}}">{{localize label}}</h3>
+        <div class="focus-rating">
+          <div class="value-step-block" data-value="{{focus.value}}" data-key="system.focuses.{{key}}.value">
+            {{#numLoop focus.max}}
+              <span class="value-step value-dot" data-index="{{this}}"></span>
+            {{/numLoop}}
+          </div>
+          <span class="boxes-count {{#iff focus.boxes ">" focus.boxesMax}}over{{/iff}}"
+            data-tooltip="{{localize 'TITD.Cell.UpgradeBoxesHint'}}">{{focus.boxes}}/{{focus.boxesMax}}</span>
+        </div>
+        <div class="upgrades items-block full-size">
+          <div class="item-header">
+            <a class="item-create" title="{{localize 'TITD.Item.Add'}}" data-type="upgrade" data-system-focus="{{key}}"><i class="fas fa-plus"></i></a>
+          </div>
+          <ol class="items-list">
+            {{#each (getValue @root.upgrades key) as |item|}}
+              {{> "systems/titd/templates/actor/parts/upgrades.hbs" item=item}}
+            {{/each}}
+          </ol>
+        </div>
+      </div>
+    {{/with}}
+  {{/each}}
+</div>

@@ -1,0 +1,32 @@
+{
+  "_id": "rDeA10HaAb4LRr3E",
+  "name": "Clairvoyance",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/marians.png",
+  "system": {
+    "type": "aspect",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p><b>Marian Aspect.</b> By purifying yourself and entering a trance while looking into a ritually prepared scrying pool, you can watch a chosen target at a distance. The ritual requires a physical link to the one you seek, such as a lock of hair, a scrap of worn cloth, or a possession.</p><p>Clairvoyance costs <b>3 stress</b> to activate and lasts up to a scene. It can be performed as Ritual Synthesis, so long as at least one participant knows the Aspect.</p><p>On a successful Synthesis roll, you observe your target as if you are standing a few paces from them and can see or hear anything in their immediate vicinity. You can ask questions as a normal <b>Gather Information</b> roll, using the Synthesis roll's result, as if you are physically present. Unlike other Aspects, a failed Synthesis roll results in Equilibrium loss.</p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 9800,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!rDeA10HaAb4LRr3E"
+}

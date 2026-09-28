@@ -1,0 +1,34 @@
+{
+  "_id": "fPFzSDH5bbjSxljC",
+  "name": "Mystic",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/yagans.png",
+  "system": {
+    "type": "special",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p>You have an affinity for dreams and omens. Take <b>+1d when you gather information using Dream</b>. You can push yourself to enter a waking dream state or trance under chaotic or noisy circumstances without a reduction in your Synthesis effect level. Information you gather through visions and dreams will be symbolic and require interpretation.</p><p><em>What's the most powerful vision you've ever had? Do you trust your dreams, or do they sometimes mislead you?</em></p>",
+    "variants": {
+      "challenge": "<p>You have an affinity for dreams and omens. When you Gather Information via Dream, ask and get an answer to one of these three questions: <i>What truths or secrets are hidden from me? What future event should I prepare for? What threatens me and my allies?</i> When you push yourself to enter into a trance under chaotic or noisy circumstances, take <b>+1d to your challenge roll</b>.</p><p><em>What's the most powerful vision you've ever had? Do you trust your dreams, or do they sometimes mislead you?</em></p>"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 4700,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!fPFzSDH5bbjSxljC"
+}

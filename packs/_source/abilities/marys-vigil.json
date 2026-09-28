@@ -1,0 +1,32 @@
+{
+  "_id": "01KpyWlya1vmGdKX",
+  "name": "Mary's Vigil",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/marians.png",
+  "system": {
+    "type": "special",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p>In Mary's absence, you stand between the helpless and what threatens them. Expend your <b>special armor</b> to take the harm that another character would take. This special ability can also be activated to take harm that an NPC would take—in that case, the Weaver will make a fortune roll with a pool determined by the circumstances to determine the level of harm you take instead: <b>1-3:</b> severe harm; <b>4-5:</b> moderate harm; <b>6:</b> lesser harm; <b>critical:</b> no harm. Your next action against the source of the harm gains <b>potency</b>.</p><p><em>Who is the one you swore never to lose again?</em></p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 6800,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!01KpyWlya1vmGdKX"
+}

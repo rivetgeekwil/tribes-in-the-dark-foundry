@@ -1,0 +1,52 @@
+{
+  "_id": "D8szc9BP9hYOhAFS",
+  "_key": "!actors!D8szc9BP9hYOhAFS",
+  "name": "Khronos",
+  "type": "npc",
+  "img": "systems/titd/ui/actors/character.svg",
+  "system": {
+    "summary": "Khronos is a Keeper who has claimed a small, cluttered room off the second floor of Theren's Den. Within this dimly lit space, he has pieced together a strange device from salvaged technology that projects blurry, flickering images onto a makeshift screen. These ghostly fragments from the World Before are silent, disjointed, and often incomprehensible, yet they hold an undeniable magic. Some believe them to be illusions, tricks of light and shadow meant to dazzle the gullible, but others believe that they are glimpses into a lost age. Whatever the truth, those who watch the shifting images often find themselves overwhelmed by emotions they cannot fully explain—joy, wonder, and even fear.",
+    "highlights": "",
+    "category": "other",
+    "tribe": "",
+    "outlook": "",
+    "faction": "Keepers",
+    "affiliation": "Theren's Den",
+    "factions": [
+      {
+        "id": "lehgNMY5Qw2vnv8n",
+        "uuid": "Compendium.titd.factions.Actor.lehgNMY5Qw2vnv8n",
+        "name": "Keepers"
+      }
+    ],
+    "pcs": [],
+    "cells": [],
+    "cellContact": false,
+    "description": ""
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Khronos",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/actors/character-token.svg"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 8600,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

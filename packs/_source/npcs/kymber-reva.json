@@ -1,0 +1,52 @@
+{
+  "_id": "5ufPUB2Rwv49JBql",
+  "_key": "!actors!5ufPUB2Rwv49JBql",
+  "name": "Kymber Reva",
+  "type": "npc",
+  "img": "systems/titd/ui/npcs/ink/kymber-reva.png",
+  "system": {
+    "summary": "An ex-Evan, Kymber operates the Goddess of Mercy Mission, where she and other Lightbringers take in Fallen who are in need. Other than that, she often stays in the shadow of more high-profile individuals like Hal Ninva or Altara Ven.",
+    "highlights": "Motherly, gentle, intelligent",
+    "category": "fallen",
+    "tribe": "",
+    "outlook": "lightbringer",
+    "faction": "",
+    "affiliation": "",
+    "factions": [
+      {
+        "id": "m669HvxW5puAL6uJ",
+        "uuid": "Compendium.titd.factions.Actor.m669HvxW5puAL6uJ",
+        "name": "Lightbringers"
+      }
+    ],
+    "pcs": [],
+    "cells": [],
+    "cellContact": true,
+    "description": "<p>A Cell contact: +1 status with Lightbringers, -1 status with Herites.</p>"
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Kymber Reva",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/npcs/kymber-reva.png"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 200,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "_id": "avpuvm2hGbFYhR1J",
+  "name": "Awakened Dreamer",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/keepers.png",
+  "system": {
+    "type": "special",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p>Through self-reflection and your exposure to the Fallen, you have fully Awakened to the River of Dream. You gain your <b>second Eminence</b>, and can learn the <b>Synthesis</b> special ability. Dreamers often refer to others with only one Eminence as \"partially Awakened.\"</p><p>Keepers: taking the Synthesis special ability replaces Technosmithing if you have it; you cannot have both.</p><p><em>In Foundry, ticking Awakened Dreamer reveals the second Outlook Eminence row and adds the Synthesis special ability to your sheet (unticked); unticking it removes Synthesis again unless you have chosen it.</em></p><p><em>What pulled you across the threshold into the River of Dream—a vision, a Fallen mentor, or a need you couldn't ignore? How has Awakening changed your worldview?</em></p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 5800,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!avpuvm2hGbFYhR1J"
+}

@@ -1,0 +1,52 @@
+{
+  "_id": "CefYfT1doyIsDOYg",
+  "_key": "!actors!CefYfT1doyIsDOYg",
+  "name": "Deacon Vytor",
+  "type": "npc",
+  "img": "systems/titd/ui/actors/character.svg",
+  "system": {
+    "summary": "A member of the Covenant alongside Eth'ian, Vytor is the oldest living Z'bri on this side of the Fold. They witnessed all of the events leading up to and following the Fall, and know secrets that most other Z'bri have forgotten.",
+    "highlights": "Living legend, patient, insightful",
+    "category": "other",
+    "tribe": "",
+    "outlook": "",
+    "faction": "House Melanis",
+    "affiliation": "The Covenant",
+    "factions": [
+      {
+        "id": "5uFWNIS4tLpiHlG6",
+        "uuid": "Compendium.titd.factions.Actor.5uFWNIS4tLpiHlG6",
+        "name": "House Melanis"
+      }
+    ],
+    "pcs": [],
+    "cells": [],
+    "cellContact": false,
+    "description": ""
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Deacon Vytor",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/actors/character-token.svg"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 7300,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

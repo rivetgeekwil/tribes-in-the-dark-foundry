@@ -1,0 +1,32 @@
+{
+  "_id": "lMjEEqWPcCC5xw0F",
+  "name": "Truthsaying",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/terashebans.png",
+  "system": {
+    "type": "aspect",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p><b>Sheban Aspect.</b> You compel the truth from the target's own mouth. Even when they tell the truth, the target is wracked with painful convulsions as the words are forcibly expelled; lying amplifies the pain so much that some have died from it.</p><p>Truthsaying costs <b>4 stress</b> to activate and lasts for one scene during which questioning takes place.</p><p>A successful Synthesis roll acts as a <b>Gather Information</b> roll, and the target must answer your questions truthfully for the duration or suffer agonizing pain. On a critical success, if the target lies, the pain becomes so great that it can kill them. When used against a PC, they suffer lesser harm \"Painful Convulsions\" even if they tell the truth. If they lie or try to withhold the truth, they suffer harm as they are wracked with excruciating pain, based on the Synthesis roll. On a critical, they suffer fatal harm; on a 6, severe harm; on a 4-5, moderate harm; and on a 1-3, lesser harm. This harm can be reduced by resisting it, but armor does not protect against it.</p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 10000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!lMjEEqWPcCC5xw0F"
+}

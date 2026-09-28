@@ -1,0 +1,52 @@
+{
+  "_id": "PrRp7RiUpaM7tPfE",
+  "_key": "!actors!PrRp7RiUpaM7tPfE",
+  "name": "Nostra Guy'on",
+  "type": "npc",
+  "img": "systems/titd/ui/actors/character.svg",
+  "system": {
+    "summary": "One of the Old Guard, Nostra was present at Joan's birth. He currently holds the Tribe's seat on the Grand Council. Nostra fears change and, more importantly, losing power.",
+    "highlights": "Old, fierce, unshakable",
+    "category": "tribal",
+    "tribe": "joanite",
+    "outlook": "",
+    "faction": "",
+    "affiliation": "",
+    "factions": [
+      {
+        "id": "GIfeRpdW9eJcv7fB",
+        "uuid": "Compendium.titd.factions.Actor.GIfeRpdW9eJcv7fB",
+        "name": "Joanites"
+      }
+    ],
+    "pcs": [],
+    "cells": [],
+    "cellContact": false,
+    "description": ""
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Nostra Guy'on",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/actors/character-token.svg"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 4600,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

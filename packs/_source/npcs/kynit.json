@@ -1,0 +1,52 @@
+{
+  "_id": "ZWqBvNjbUjn096U1",
+  "_key": "!actors!ZWqBvNjbUjn096U1",
+  "name": "Kynit",
+  "type": "npc",
+  "img": "systems/titd/ui/actors/character.svg",
+  "system": {
+    "summary": "An Iv'chet who is rumored to be a favorite of the Baron's, Kynit has Sangis tendencies, notably insatiable lust. It can impregnate any creature (even Z'bri), who give birth to monstrosities bound to Kynit. Kynit has a dispensation from the Baron to hunt where and how it pleases in the Outlands.",
+    "highlights": "Fearsome, sadistic, violent, lustful",
+    "category": "other",
+    "tribe": "",
+    "outlook": "",
+    "faction": "House Koleris",
+    "affiliation": "",
+    "factions": [
+      {
+        "id": "9WLLSXijp5rGypOT",
+        "uuid": "Compendium.titd.factions.Actor.9WLLSXijp5rGypOT",
+        "name": "House Koleris"
+      }
+    ],
+    "pcs": [],
+    "cells": [],
+    "cellContact": false,
+    "description": ""
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Kynit",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/actors/character-token.svg"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 7000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

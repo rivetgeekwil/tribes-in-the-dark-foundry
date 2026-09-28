@@ -1,0 +1,32 @@
+<div class="actor-grid notes-container">
+  <div class="rules">
+    <h3 class="titd-header">{{localize 'TITD.Fallen.RulesRef.Title'}}
+      <a class="open-rules-journal" data-journal="Tribes in the Dark Rules Reference" title="{{localize 'TITD.Fallen.RulesRef.OpenJournal'}}"><i class="fas fa-book-open"></i></a>
+      {{#if rulesInPlay.length}}
+        <a class="open-rules-journal" data-journal="Companion Rules Reference" title="{{localize 'TITD.Fallen.RulesRef.OpenCompanion'}}"><i class="fas fa-book"></i></a>
+      {{/if}}
+    </h3>
+    {{#if rulesInPlay.length}}
+      <p class="rules-in-play"><b>{{localize 'TITD.Fallen.RulesRef.InPlay'}}:</b> {{join rulesInPlay ", "}}</p>
+    {{/if}}
+    <div class="gather-info">
+      <h4>{{localize 'TITD.Fallen.RulesRef.GatherInfo.Title'}}</h4>
+      {{#if rules.challenge}}<p class="rule-note">{{localize 'TITD.Fallen.RulesRef.GatherInfo.AltNote'}}</p>{{/if}}
+      <ul class="rule-tips">{{{localize 'TITD.Fallen.RulesRef.GatherInfo.Tips'}}}</ul>
+    </div>
+    <div class="teamwork">
+      <h4>{{localize 'TITD.Fallen.RulesRef.Teamwork.Title'}}</h4>
+      {{#if rules.challenge}}
+        <div class="grid-2col">{{{localize 'TITD.Fallen.RulesRef.Teamwork.TipsAlt'}}}</div>
+      {{else}}
+        <div class="grid-2col">{{{localize 'TITD.Fallen.RulesRef.Teamwork.Tips'}}}</div>
+      {{/if}}
+    </div>
+  </div>
+  <div class="description">
+    <h3 class="titd-header">{{localize 'TITD.Notes'}}</h3>
+    {{editor enrichedDescription target="system.description" button=true engine="prosemirror" editable=editable collaborate=true}}
+  </div>
+
+  {{> "systems/titd/templates/actor/parts/goals.hbs"}}
+</div>

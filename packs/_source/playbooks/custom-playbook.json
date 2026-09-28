@@ -1,0 +1,34 @@
+{
+  "_id": "GWB37GKowVrbyBRR",
+  "name": "Custom Playbook",
+  "type": "playbook",
+  "img": "systems/titd/ui/actors/character.svg",
+  "system": {
+    "tribe": "other",
+    "actions": {},
+    "eminences": [],
+    "backgrounds": [],
+    "abilities": [],
+    "inventory": [],
+    "contacts": [],
+    "summary": "A blank playbook for mixing and matching",
+    "exp": "Write your own XP trigger.",
+    "description": "<p>The seven playbooks aren't set in stone. A Fallen who has taken on another Tribe's tendencies can be transferred to this blank playbook, where elements from several playbooks can be mixed and matched.</p><p>To create a new playbook, decide what actions to assign three suggested dots to, write a playbook XP trigger, come up with five playbook items, and write some special abilities. Playbook items are often fine versions of, expand on, or complement standard items.</p><p><strong>Writing special abilities:</strong> give the ability a single effect (or two narrower effects) and a cost. Effects: equip a specific item for no load; gain potency when you do a specific thing; push to do a specific thing; a narrative effect; reduce a specific type of harm by 1 level; reduce load limit by 1 for a type of item; resist a specific consequence; take +1d to a specific roll; take +1 effect or result level when doing a specific thing. Costs: -1d to resisting a specific consequence; expend special armor; lesser effect; push yourself; stress cost; worse position.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 1200,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!GWB37GKowVrbyBRR"
+}

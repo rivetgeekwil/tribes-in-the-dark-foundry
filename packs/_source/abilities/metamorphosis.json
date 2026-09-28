@@ -1,0 +1,32 @@
+{
+  "_id": "0qcJs569pgtYPgms",
+  "name": "Metamorphosis",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/dahlians.png",
+  "system": {
+    "type": "aspect",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p><b>Dahlian Aspect.</b> You reshape an object, or the way others perceive it. A broken blade becomes a serviceable sword; a serviceable sword becomes a crow that flies away. The further the change strays from the thing's nature, the more it resists the change.</p><p>Metamorphosis costs <b>2 stress</b> to activate. Physical transformations last a few minutes, while illusions last for a scene (or until the illusion is discovered). Metamorphosis incurs additional stress, depending on the scope of the change.</p><ul><li><b>+0 stress:</b> Affect a dagger-sized object or make a small cosmetic change (make a fine dagger appear rusty or change its color).</li><li><b>+1 stress:</b> Affect an object the size of a sack of grain or make a large cosmetic change (make a dagger glow or its blade appear to be on fire).</li><li><b>+2 stress:</b> Affect an object the size of a person or radically alter its size (make a dagger into a broadsword).</li><li><b>+3 stress:</b> Affect an object the size of a horse or alter something's functionality or nature (turn a cloak into armor).</li><li><b>+4 stress:</b> Affect an object the size of a building or make an extreme change to something's functionality or nature (turn a sword into a flock of birds).</li></ul><p>Characters injured by illusory attacks will treat them as real injuries if you roll a 6 or a critical. On a roll of 4-5, the target will react to the attack as if it were real, only to realize it is not. Of course, if Metamorphosis is used against a PC, they can resist the consequence and see through the illusion.</p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 8500,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!0qcJs569pgtYPgms"
+}

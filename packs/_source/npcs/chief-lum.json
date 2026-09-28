@@ -1,0 +1,52 @@
+{
+  "_id": "0GimewnpDqcapman",
+  "_key": "!actors!0GimewnpDqcapman",
+  "name": "Chief Lum",
+  "type": "npc",
+  "img": "systems/titd/ui/actors/character.svg",
+  "system": {
+    "summary": "The leader of a small Outlander clan who make their home in the Duskfall Forest, Chief Lum and his people venerate Eva as a goddess. Lum has made peaceful gestures toward the Evans, offering trade goods, information, and the services of his people as guides and scouts, in the hopes of getting the Tribe to accept his people. So far, he has been unsuccessful.",
+    "highlights": "Devout, diplomatic, persevering",
+    "category": "other",
+    "tribe": "",
+    "outlook": "",
+    "faction": "Outlanders",
+    "affiliation": "Duskfall Forest clan",
+    "factions": [
+      {
+        "id": "RFtlQaQg8p9NXumP",
+        "uuid": "Compendium.titd.factions.Actor.RFtlQaQg8p9NXumP",
+        "name": "Outlanders"
+      }
+    ],
+    "pcs": [],
+    "cells": [],
+    "cellContact": false,
+    "description": ""
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Chief Lum",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/actors/character-token.svg"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 6500,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

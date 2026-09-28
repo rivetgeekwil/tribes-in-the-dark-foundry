@@ -1,0 +1,32 @@
+{
+  "_id": "F8oSDx14Jbm1SP5W",
+  "name": "Naivete",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/agnites.png",
+  "system": {
+    "type": "aspect",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p><b>Agnite Aspect.</b> You can draw out a target's childlike nature, making them more gullible and trusting. While the target becomes more unsuspecting, it doesn't make them dull-witted, and it doesn't let you control them.</p><p>Naivete costs <b>4 stress</b> to activate and lasts a scene.</p><p>On a successful Synthesis roll, you gain <b>potency on Influence, Trick, or Consort</b> actions against a target. They become more easily coaxed into overlooking things, forgetting minor details, or believing blatant lies. The target will remember what they were told or made to forget once the effect wears off.</p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 8100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!F8oSDx14Jbm1SP5W"
+}

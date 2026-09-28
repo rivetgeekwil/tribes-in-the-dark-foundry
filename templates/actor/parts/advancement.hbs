@@ -1,0 +1,20 @@
+<div class="advancement">
+  <div class="titd-header advancement-header">
+    <h3 data-tooltip="{{localize 'TITD.Fallen.Advancement.Hint'}}">{{localize 'TITD.Fallen.Advancement.Title'}}</h3>
+    <span class="advancement-tools">
+      <span class="filled" data-tooltip="{{localize 'TITD.Fallen.Advancement.FilledHint'}}">{{localize 'TITD.Fallen.Advancement.Filled' n=advancement.filled}}</span>
+      <a class="advancement-spend" title="{{localize 'TITD.Fallen.Advancement.Spend'}}"><i class="fas fa-arrow-up-right-dots"></i> {{localize 'TITD.Fallen.Advancement.Spend'}}</a>
+      {{#if advancement.allFull}}
+        <a class="advancement-add" title="{{localize 'TITD.Fallen.Advancement.AddClock'}}"><i class="fas fa-plus"></i></a>
+      {{/if}}
+    </span>
+  </div>
+  <div class="advancement-clocks">
+    {{#each advancement.clocks as |clock|}}
+      <div class="value-step-block adv-clock{{#if clock.full}} full{{/if}}" data-index="{{clock.index}}" data-tooltip="{{localize 'TITD.Fallen.Advancement.ClockHint'}}">
+        <a class="adv-clear" data-index="{{clock.index}}" title="{{localize 'TITD.Track.Clear'}}"><i class="fas fa-rotate-left"></i></a>
+        {{#numLoop clock.max}}<span class="adv-step value-tooth simple-red-tooth{{#iff this "<" clock.value}} active{{/iff}}" data-index="{{this}}"></span>{{/numLoop}}
+      </div>
+    {{/each}}
+  </div>
+</div>

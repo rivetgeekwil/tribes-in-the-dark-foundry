@@ -1,0 +1,52 @@
+{
+  "_id": "rFEiiHVb3uBTnaCF",
+  "_key": "!actors!rFEiiHVb3uBTnaCF",
+  "name": "Inquisitor Mezat Ever'on",
+  "type": "npc",
+  "img": "systems/titd/ui/actors/character.svg",
+  "system": {
+    "summary": "Mezat Ever'on is a young but ambitious Judge, driven by zeal and a deep hatred of the Fallen, whom he sees as responsible for his father's death. Charismatic and skilled, he's seeking to earn Tera Sheba's favor and has allied with High Judge Cylix Seth'on. Mezat is not satisfied being underneath Cylix, and is secretly building his own power base.",
+    "highlights": "Arrogant, ambitious, flamboyant, cruel",
+    "category": "tribal",
+    "tribe": "sheban",
+    "outlook": "",
+    "faction": "",
+    "affiliation": "",
+    "factions": [
+      {
+        "id": "3vRmFiTFwyMMcVKv",
+        "uuid": "Compendium.titd.factions.Actor.3vRmFiTFwyMMcVKv",
+        "name": "Terashebans"
+      }
+    ],
+    "pcs": [],
+    "cells": [],
+    "cellContact": false,
+    "description": ""
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Inquisitor Mezat Ever'on",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/actors/character-token.svg"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 5400,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

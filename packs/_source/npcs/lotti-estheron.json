@@ -1,0 +1,52 @@
+{
+  "_id": "G1LgImwvariPD707",
+  "_key": "!actors!G1LgImwvariPD707",
+  "name": "Lotti Esther'on",
+  "type": "npc",
+  "img": "systems/titd/ui/actors/character.svg",
+  "system": {
+    "summary": "Lotti is a recently Bloodied Joshuan who is leading a group of her tribeswomen to investigate the Fallen. She is cool and detached, some would say haughty, but it is a mask to cover her fear that her Tribe will die with her generation. She is determined at all costs to save them from this fate.",
+    "highlights": "Cold, driven, broken",
+    "category": "tribal",
+    "tribe": "joshuan",
+    "outlook": "",
+    "faction": "",
+    "affiliation": "",
+    "factions": [
+      {
+        "id": "FBuzgFUFjENHZPj5",
+        "uuid": "Compendium.titd.factions.Actor.FBuzgFUFjENHZPj5",
+        "name": "Joshuans"
+      }
+    ],
+    "pcs": [],
+    "cells": [],
+    "cellContact": false,
+    "description": ""
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Lotti Esther'on",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/actors/character-token.svg"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 8100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "_id": "11SwHEQoP3E0wfLR",
+  "name": "War-Cry",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/joshuans.png",
+  "system": {
+    "type": "special",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p>When you sound your horn or unleash a rallying war-cry at the start of a fight, allies within earshot <b>clear one stress</b>. Lesser enemies (those with Threat less than the Cell's Tier) are shaken, and you gain <b>potency</b> against them.</p><p><em>What about your war-cry makes it so frightening?</em></p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 5700,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!11SwHEQoP3E0wfLR"
+}

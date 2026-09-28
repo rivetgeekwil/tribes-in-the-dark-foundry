@@ -1,0 +1,32 @@
+{
+  "_id": "vGuecOLNl2V04Ssz",
+  "name": "Dance of Masks",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/dahlians.png",
+  "system": {
+    "type": "aspect",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p><b>Dahlian Aspect.</b> You take on the features, voice, and mannerisms of someone that a target trusts absolutely. You have no control over who they appear to be; the River of Dream chooses the mask from the target's own heart.</p><p>Dance of Masks costs <b>4 stress</b> to activate and lasts for a scene.</p><p>On a successful Synthesis roll, the target perceives you as someone they trust. You gain <b>potency on Influence, Consort, or Trick</b> actions against that target. The mask holds until the target is given a concrete reason to doubt the disguise: a physical impossibility, a contradictory fact, or a slip in character.</p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 8400,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!vGuecOLNl2V04Ssz"
+}

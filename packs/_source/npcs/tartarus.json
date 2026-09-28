@@ -1,0 +1,52 @@
+{
+  "_id": "wdFLBoX7kAq76zO7",
+  "_key": "!actors!wdFLBoX7kAq76zO7",
+  "name": "Tartarus",
+  "type": "npc",
+  "img": "systems/titd/ui/actors/character.svg",
+  "system": {
+    "summary": "A Melanis Jo'han, Tartarus is fascinated by human technology. However, their attempts to recreate it are always ghoulish and horrifying. They currently reside within the Emporiums, near the Abyss.",
+    "highlights": "Curious, odd, prodding",
+    "category": "other",
+    "tribe": "",
+    "outlook": "",
+    "faction": "House Melanis",
+    "affiliation": "",
+    "factions": [
+      {
+        "id": "5uFWNIS4tLpiHlG6",
+        "uuid": "Compendium.titd.factions.Actor.5uFWNIS4tLpiHlG6",
+        "name": "House Melanis"
+      }
+    ],
+    "pcs": [],
+    "cells": [],
+    "cellContact": false,
+    "description": ""
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Tartarus",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/actors/character-token.svg"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 7400,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

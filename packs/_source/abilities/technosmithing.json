@@ -1,0 +1,32 @@
+{
+  "_id": "jrqbTCYiHADATon4",
+  "name": "Technosmithing",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/keepers.png",
+  "system": {
+    "type": "special",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p>You can subconsciously tap into humanity's collective memory within the River of Dream to instinctively understand, activate, repair, and build ancient relics and technology, even when they are not functional or complete, or you do not understand their principles. You gain <b>one Technosmithing use for each dot in Technosmithing</b>. Uses can be spent on the following when your actions relate to technology, gadgetry, or technical solutions:</p><ul><li>A bonus die.</li><li>A push (do not pay stress, but still get the benefit of the push).</li><li>Activating a Technosmithing Formula (instead of pushing to do so).</li></ul><p>You regain Technosmithing uses at the end of downtime, just like Eminence uses.</p><p><b>Formulas:</b> Technosmithing Formulas are rote applications of Technosmithing, similar to Synthesis Aspects. Unlike Synthesis, there is no Conjunctional form of Technosmithing; Formulas are the only way that it manifests. Formulas do not cost any additional stress or cause Equilibrium loss, but require a push or a Technosmithing use to activate. For each dot you have in Technosmithing, you can learn one Formula. Knowledge of most Formulas is closely guarded by the groups who developed them; learning a new one uses the same process as learning a new Synthesis Aspect. Several Formulas are widely known and can be chosen by any Keeper (Ignite, Interface, Jury Rig, Remembrance); nearly all Keepers know at least one of them.</p><p><em>In Foundry, a Keeper's sheet shows Technosmithing in place of Synthesis: the rating dots, one use box per dot, and the Formulas you know (use + to choose from the Keeper Formulas). A Keeper cannot have both; if you later Awaken and tick the Synthesis ability, the section becomes Synthesis again.</em></p><p><em>When you awaken a dead engine or cause a screen to come to life, what passes through you? Do you call it science, memory, or something you'd rather not name?</em></p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 6500,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!jrqbTCYiHADATon4"
+}

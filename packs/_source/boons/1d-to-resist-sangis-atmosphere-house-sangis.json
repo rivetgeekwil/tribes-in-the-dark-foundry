@@ -1,0 +1,31 @@
+{
+  "_id": "7mjm7ADkSonlUHhj",
+  "name": "+1d to resist Sangis Atmosphere (House Sangis)",
+  "type": "boon",
+  "img": "systems/titd/ui/items/boon.svg",
+  "system": {
+    "faction": "House Sangis",
+    "level": 1,
+    "active": false,
+    "description": "",
+    "variants": {
+      "challenge": "<p>+1d to push to reduce consequences from Sangis Atmosphere</p>"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 2002,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!7mjm7ADkSonlUHhj"
+}

@@ -1,0 +1,218 @@
+{
+  "_id": "AyuHsFcoZDdouFoz",
+  "name": "Fallen Joanite",
+  "type": "playbook",
+  "img": "systems/titd/ui/playbooks/fallen-joanite.png",
+  "system": {
+    "tribe": "joanite",
+    "actions": {
+      "fight": 2,
+      "force": 1
+    },
+    "eminences": [
+      "devotion",
+      "fury"
+    ],
+    "backgrounds": [
+      {
+        "name": "Blade",
+        "bonuses": "Fight +1, Force +1, Hunt +1",
+        "ability": "Hard to Kill",
+        "description": "Finely honed through training and discipline, Blades are the majority of the Joanite fighting force."
+      },
+      {
+        "name": "Teacher",
+        "bonuses": "Finesse +1, Influence +1, Study +1",
+        "ability": "Torchbearer",
+        "description": "Those who cannot fight but have valuable experience teach others."
+      },
+      {
+        "name": "Templar",
+        "bonuses": "Dream +1, Fight +1, Influence +1",
+        "ability": "Synthesis",
+        "description": "Holy warriors chosen personally by Joan, the Templars serve as Joan's priesthood and attend to Her."
+      },
+      {
+        "name": "Watch",
+        "bonuses": "Fight +1, Force +1, Survey +1",
+        "ability": "Bastion",
+        "description": "The Watch claims to be maintaining order, but many see them as nothing more than Terasheban flunkies."
+      },
+      {
+        "name": "Weaponshaper / Glass Smith",
+        "bonuses": "Craft +2, Force +1",
+        "ability": "Dream Warrior",
+        "description": "Weaponshapers forge the Joanites' iconic weapons and armor, while Glass Smiths craft the stained glass windows found in Joanite chapels and signal mirrors used in Joanite towers."
+      }
+    ],
+    "abilities": [
+      {
+        "id": "1740kmNp49skgAbH",
+        "uuid": "Compendium.titd.abilities.Item.1740kmNp49skgAbH",
+        "name": "Archer",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "YF4MqnC8Nxh5S3B3",
+        "uuid": "Compendium.titd.abilities.Item.YF4MqnC8Nxh5S3B3",
+        "name": "Bastion",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "LYamXz0YR7wJDp1o",
+        "uuid": "Compendium.titd.abilities.Item.LYamXz0YR7wJDp1o",
+        "name": "Dream Warrior",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "CSiRYCKetW6630Uv",
+        "uuid": "Compendium.titd.abilities.Item.CSiRYCKetW6630Uv",
+        "name": "Hard to Kill",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "cDyk2XI0Re5GChHG",
+        "uuid": "Compendium.titd.abilities.Item.cDyk2XI0Re5GChHG",
+        "name": "Joan's Strength",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "IIEatetxWw5a7X2N",
+        "uuid": "Compendium.titd.abilities.Item.IIEatetxWw5a7X2N",
+        "name": "Torchbearer",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "kVSTVmqHid7i5GkT",
+        "uuid": "Compendium.titd.abilities.Item.kVSTVmqHid7i5GkT",
+        "name": "Virtuous",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "zMSBhUmqCIbCR6lJ",
+        "uuid": "Compendium.titd.abilities.Item.zMSBhUmqCIbCR6lJ",
+        "name": "Synthesis",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      }
+    ],
+    "inventory": [
+      {
+        "id": "EzFwysAUI8t9ugiS",
+        "uuid": "Compendium.titd.gear.Item.EzFwysAUI8t9ugiS",
+        "name": "Badge of Honor",
+        "type": "gear",
+        "title": "gear",
+        "docType": "Item"
+      },
+      {
+        "id": "OVLWYSzHwyNspe4M",
+        "uuid": "Compendium.titd.gear.Item.OVLWYSzHwyNspe4M",
+        "name": "Fine Armor",
+        "type": "gear",
+        "title": "gear",
+        "docType": "Item"
+      },
+      {
+        "id": "ooWDiaOMkFxaIPm3",
+        "uuid": "Compendium.titd.gear.Item.ooWDiaOMkFxaIPm3",
+        "name": "Fine Bow",
+        "type": "gear",
+        "title": "gear",
+        "docType": "Item"
+      },
+      {
+        "id": "XIq2cmnDjeaShqhD",
+        "uuid": "Compendium.titd.gear.Item.XIq2cmnDjeaShqhD",
+        "name": "Fine Hand Weapon",
+        "type": "gear",
+        "title": "gear",
+        "docType": "Item"
+      },
+      {
+        "id": "ne9UOvrFz1jMloMq",
+        "uuid": "Compendium.titd.gear.Item.ne9UOvrFz1jMloMq",
+        "name": "Shaping Tools",
+        "type": "gear",
+        "title": "gear",
+        "docType": "Item"
+      }
+    ],
+    "contacts": [
+      {
+        "id": "YHOQE8AIEpUQ9lTG",
+        "uuid": "Compendium.titd.npcs.Actor.YHOQE8AIEpUQ9lTG",
+        "name": "Cinder",
+        "type": "npc",
+        "title": "npc",
+        "docType": "Actor"
+      },
+      {
+        "id": "hlpiDzi52V4iYse9",
+        "uuid": "Compendium.titd.npcs.Actor.hlpiDzi52V4iYse9",
+        "name": "Evangel Black",
+        "type": "npc",
+        "title": "npc",
+        "docType": "Actor"
+      },
+      {
+        "id": "8jgt1zumty7SffGX",
+        "uuid": "Compendium.titd.npcs.Actor.8jgt1zumty7SffGX",
+        "name": "Lourie",
+        "type": "npc",
+        "title": "npc",
+        "docType": "Actor"
+      },
+      {
+        "id": "kitmK2BTOkyczati",
+        "uuid": "Compendium.titd.npcs.Actor.kitmK2BTOkyczati",
+        "name": "Karl Uhan'on",
+        "type": "npc",
+        "title": "npc",
+        "docType": "Actor"
+      },
+      {
+        "id": "lSp0nibEnYjcVL3T",
+        "uuid": "Compendium.titd.npcs.Actor.lSp0nibEnYjcVL3T",
+        "name": "Mek",
+        "type": "npc",
+        "title": "npc",
+        "docType": "Actor"
+      }
+    ],
+    "summary": "A devoted warrior and protector",
+    "exp": "You addressed a challenge with martial ability or force.",
+    "description": "<p>Joan the Warrior's Tribe are the steadfast guardians of the Seven Tribes. Raised to fight from childhood, they embody Joan's Eminences of Devotion and Fury. While they are bastions of duty, some see Joanites as Terasheban lapdogs.</p><p>Honor is the pillar of Joanite society. Cowardice; consorting with Fallen, Keepers, or Outlanders; or using guile and trickery to kill an opponent, is common ground for Banishment. Allying or associating with the Z'bri is the ultimate blasphemy for a Joanite.</p><p><em>Discipline and violence are all you've known from the moment you could hold a sword. Do you try to maintain that discipline now that you are Fallen, or do you revel in freedom from it? Is violence your first resort to solving problems, or do you avoid it?</em></p><p><strong>XP trigger:</strong> When you play a Fallen Joanite, you earn XP when you address a challenge with martial ability or force. You aren't one for mincing words; sometimes the sword is the best solution for a problem.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 400,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!AyuHsFcoZDdouFoz"
+}

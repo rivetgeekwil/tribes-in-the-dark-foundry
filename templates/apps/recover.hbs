@@ -1,0 +1,41 @@
+<div class="recover-form">
+  <p class="hint">{{localize 'TITD.Fallen.Harms.Alt.Recover.Hint'}}</p>
+
+  <div class="row">
+    <label for="recover-where">{{localize 'TITD.Fallen.Harms.Alt.Recover.Where'}}</label>
+    <select id="recover-where" name="where">
+      <option value="sanctuary" data-ticks="{{sanctuaryTicks}}"{{#if hasCell}} selected{{/if}}>{{localize 'TITD.Fallen.Harms.Alt.Recover.Sanctuary' ticks=sanctuaryTicks}}</option>
+      <option value="elsewhere" data-ticks="1"{{#unless hasCell}} selected{{/unless}}>{{localize 'TITD.Fallen.Harms.Alt.Recover.Elsewhere'}}</option>
+      <option value="none" data-ticks="0">{{localize 'TITD.Fallen.Harms.Alt.Recover.None'}}</option>
+    </select>
+  </div>
+
+  {{#if infirmary}}
+    <div class="row" data-when="sanctuary">
+      <label>{{localize 'TITD.Fallen.Harms.Alt.Recover.Infirmary'}}</label>
+      <span class="fixed" data-ticks="1">+1</span>
+    </div>
+  {{/if}}
+
+  <div class="row">
+    <label><input type="checkbox" name="healer"{{#if healerDefault}} checked{{/if}} /> {{localize 'TITD.Fallen.Harms.Alt.Recover.Healer'}} <em>({{localize healerSource}})</em></label>
+    <input type="number" name="healerQuality" value="{{healerQuality}}" min="0" step="1" />
+  </div>
+
+  {{#each abilityTicks as |a|}}
+    <div class="row">
+      <label>{{a.name}}</label>
+      <span class="fixed" data-ticks="{{a.ticks}}">+{{a.ticks}}</span>
+    </div>
+  {{/each}}
+
+  <div class="row">
+    <label for="recover-extra">{{localize 'TITD.Fallen.Harms.Alt.Recover.Extra'}}</label>
+    <input id="recover-extra" type="number" name="extra" value="0" min="0" step="1" />
+  </div>
+
+  <div class="row total">
+    <label>{{localize 'TITD.Fallen.Harms.Alt.Recover.Total'}}</label>
+    <b class="total-value">0</b>
+  </div>
+</div>

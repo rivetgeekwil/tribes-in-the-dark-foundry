@@ -1,0 +1,34 @@
+{
+  "_id": "HArg7pMIYE1tLdw5",
+  "name": "Shepherd",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/evans.png",
+  "system": {
+    "type": "special",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p>When you lead a group <b>Hunt, Lurk, or Dream</b> action, you take half the stress you usually would. Round the resulting stress down.</p><p><em>Why do others trust you to lead? Do you guide with confidence, experience, or a deep connection to those you lead?</em></p>",
+    "variants": {
+      "challenge": "<p>When you push for a teammate while leading a group Hunt, Lurk, or Dream action, it costs <b>one Stress</b>.</p><p><em>Why do others trust you to lead? Do you guide with confidence, experience, or a deep connection to those you lead?</em></p>"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 2000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!HArg7pMIYE1tLdw5"
+}

@@ -1,0 +1,1258 @@
+{
+  "TYPES": {
+    "Actor": {
+      "fallen": "Fallen",
+      "cell": "Cell",
+      "faction": "Faction",
+      "npc": "NPC",
+      "clock": "Clock"
+    },
+    "Item": {
+      "playbook": "Playbook",
+      "outlook": "Outlook",
+      "trait": "Outlook Trait",
+      "ability": "Special Ability",
+      "gear": "Gear",
+      "upgrade": "Cell Upgrade",
+      "cadre": "Cadre / Expert",
+      "boon": "Boon",
+      "ritual": "Ritual"
+    }
+  },
+  "TITD": {
+    "General": "General",
+    "Description": "Description",
+    "Notes": "Notes",
+    "Summary": "Summary",
+    "Available": "Available",
+    "Used": "Used",
+    "Uses": "Uses",
+    "Yes": "Yes",
+    "No": "No",
+    "Actor": {
+      "Name": "Name",
+      "Pronouns": "Pronouns",
+      "Tier": "Tier",
+      "ChooseImage": "Click to choose an image"
+    },
+    "Item": {
+      "Plural": "Items",
+      "Name": "Name",
+      "Add": "Add",
+      "New": "New Item",
+      "Delete": "Delete",
+      "Edit": "Edit",
+      "Show": "Show in chat"
+    },
+    "Tribes": {
+      "Tribe": "Tribe",
+      "Agnite": "Agnite",
+      "Dahlian": "Dahlian",
+      "Evan": "Evan",
+      "Joanite": "Joanite",
+      "Magdalite": "Magdalite",
+      "Sheban": "Terasheban",
+      "Yagan": "Yagan",
+      "Joshuan": "Joshuan",
+      "Marian": "Marian",
+      "Keeper": "Keeper",
+      "Outlander": "Outlander",
+      "Other": "Other"
+    },
+    "Outlooks": {
+      "Outlook": "Outlook",
+      "Doomsayer": "Doomsayer",
+      "Herite": "Herite",
+      "Jacker": "Jacker",
+      "Lightbringer": "Lightbringer",
+      "Lilith": "Child of Lilith"
+    },
+    "Eminences": {
+      "Title": "Eminences",
+      "Tribal": "Tribal Eminence",
+      "Outlook": "Outlook Eminence",
+      "SecondOutlook": "Second Outlook Eminence (Awakened Dreamer)",
+      "Uses": "Eminence Uses",
+      "UsesOnActions": "Eminence uses are marked on the Actions tab.",
+      "Bravery": "Bravery",
+      "Capriciousness": "Capriciousness",
+      "Conflict": "Conflict",
+      "Conviction": "Conviction",
+      "Death": "Death",
+      "Devotion": "Devotion",
+      "Empathy": "Empathy",
+      "Fate": "Fate",
+      "Force": "Force",
+      "Freedom": "Freedom",
+      "Fury": "Fury",
+      "Illusion": "Illusion",
+      "Inspiration": "Inspiration",
+      "Life": "Life",
+      "Motion": "Motion",
+      "Mystery": "Mystery",
+      "Purity": "Purity",
+      "Recognition": "Recognition",
+      "Sensuality": "Sensuality",
+      "Shadow": "Shadow",
+      "Truth": "Truth",
+      "Unity": "Unity",
+      "Vengeance": "Vengeance",
+      "Wisdom": "Wisdom"
+    },
+    "Crimes": {
+      "Crime": "Crime",
+      "Disgrace": "Disgrace",
+      "Dissenter": "Dissenter",
+      "Heretic": "Heretic",
+      "Miscreant": "Miscreant",
+      "Traitor": "Traitor"
+    },
+    "Breaks": {
+      "Break": "Break",
+      "Exile": "Exile",
+      "Defector": "Defector",
+      "Orphaned": "Orphaned",
+      "Refugee": "Refugee",
+      "Wayfarer": "Wayfarer"
+    },
+    "Diversions": {
+      "Diversion": "Diversion",
+      "Belief": "Belief",
+      "Discovery": "Discovery",
+      "Intemperance": "Intemperance",
+      "Interaction": "Interaction",
+      "Obligation": "Obligation",
+      "Pleasure": "Pleasure",
+      "Reflection": "Reflection",
+      "Solitude": "Solitude",
+      "Thrills": "Thrills",
+      "Weird": "Weird"
+    },
+    "Fallen": {
+      "Look": "Look",
+      "Beliefs": "Beliefs",
+      "Drives": "Drives",
+      "Background": "Tribal Background",
+      "BackgroundPlain": "Background",
+      "Stress": "Stress",
+      "Cell": "Cell",
+      "NoCell": "Drop a Cell actor here to link it",
+      "MasteryDot": "Fourth dot: reachable through traits, boons, or the Cell's Mastery upgrade (grey until Mastery is marked)",
+      "Traumas": {
+        "Trauma": "Trauma",
+        "Choose": "Choose Trauma",
+        "Add": "Add Trauma",
+        "Adrift": "Adrift",
+        "Cold": "Cold",
+        "Haunted": "Haunted",
+        "Obsessed": "Obsessed",
+        "Paranoid": "Paranoid",
+        "Reckless": "Reckless",
+        "Shattered": "Shattered",
+        "Soft": "Soft",
+        "Unstable": "Unstable",
+        "Vicious": "Vicious",
+        "Custom": "Custom trauma",
+        "Invoke": "Invoke this trauma (once per session): mark 1 playbook XP",
+        "Invoked": "Already invoked this session",
+        "ResetInvoked": "New session: clear invoked traumas",
+        "InvokedMessage": "{actor} invokes their trauma <b>{trauma}</b> and marks 1 playbook XP."
+      },
+      "Harms": {
+        "Harm": "Harm",
+        "Recovery": "Recovery",
+        "Lesser": "Lesser",
+        "Moderate": "Moderate",
+        "Severe": "Severe",
+        "Fatal": "Fatal",
+        "Effect": {
+          "Lesser": "Less Effect",
+          "Moderate": "-1D",
+          "Severe": "Needs Assistance",
+          "Fatal": "Death"
+        },
+        "Alt": {
+          "Superficial": "Superficial (level 1)",
+          "Lasting": "Lasting (level 2)",
+          "Severe": "Severe (level 3)",
+          "Fatal": "Fatal (level 4)",
+          "AddSuperficial": "Add a superficial harm (any number)",
+          "Invoke": "The Weaver invokes this harm (a new complication, a reduced rating, or reduced position or effect): mark 1 playbook XP",
+          "InvokeSuperficial": "The Weaver invokes this superficial harm: mark 1 playbook XP and remove it",
+          "PowerThrough": "Power Through: spend {cost} stress to cross this harm off for the rest of the session (take a recovery activity next downtime)",
+          "PowerThroughSuperficial": "Power Through: spend {cost} stress to remove this superficial harm",
+          "Powered": "powered through",
+          "PoweredHint": "Crossed off for the rest of the session: it cannot be invoked. The harm remains, and a recovery activity is required in the next downtime.",
+          "Stabilize": "Hard to Kill: mark 3 stress to stabilize this mortal wound and stay alive",
+          "Remove": "Remove this harm (e.g. treated by a healer)",
+          "Discount": "Power Through −{n}",
+          "DiscountHint": "Active special abilities reduce the stress cost of Power Through by this much.",
+          "Downtime": "Downtime begins: remove all superficial harm",
+          "NewSession": "New session: restore powered-through harm and invoked scars",
+          "Healing": "Healing",
+          "HealingHint": "The single 4-segment healing clock. When it fills it clears and every harm drops one level (severe to lasting, lasting to superficial, fatal to severe); extra ticks roll over. Grey ticks are permanent (Bounces Back, Hard to Kill).",
+          "Heal": "Recover: mark healing ticks",
+          "HealButton": "Mark",
+          "Recover": {
+            "Hint": "Recover downtime activity. The ticks come from the linked Cell and your abilities; adjust them to fit the fiction.",
+            "Where": "Where you recover",
+            "Sanctuary": "In the Cell's Sanctuary (Sanctuary rating, at least 1): {ticks}",
+            "Elsewhere": "Somewhere quiet and safe, no Sanctuary: 1",
+            "None": "No chance to rest: 0",
+            "Infirmary": "Infirmary upgrade",
+            "Healer": "Healer, segments equal to their quality",
+            "HealerInfirmary": "Infirmary, Cell tier + 1",
+            "HealerExpert": "Healer expert",
+            "HealerAcquired": "none in the Cell; set the quality of an acquired healer",
+            "Extra": "Other ticks (each +1d to a healing roll counts as 1 tick)",
+            "Total": "Ticks to mark"
+          },
+          "RecoverMessage": "{actor} recovers and marks {ticks} tick(s) on their healing clock.",
+          "Scars": "Scars",
+          "AddScar": "Add a scar",
+          "ScarPlaceholder": "Permanent injury or chronic condition",
+          "ScarInvoke": "Invoke this scar (once per session): mark 1 playbook XP and cross it off",
+          "ScarInvoked": "invoked this session",
+          "ScarRemove": "Remove this scar",
+          "InvokedMessage": "{actor}'s harm <b>{harm}</b> is invoked: 1 playbook XP marked.",
+          "PoweredMessage": "{actor} powers through <b>{harm}</b> (level {level}) for {cost} stress.",
+          "StabilizedMessage": "{actor} marks 3 stress to stabilize <b>{harm}</b> (Hard to Kill).",
+          "ScarInvokedMessage": "{actor} invokes their scar <b>{scar}</b> and marks 1 playbook XP.",
+          "HealedMessage": "{actor}'s healing clock fills: every harm drops one level.",
+          "FatalRecovered": "Recovered from the fatal harm <b>{harm}</b>: record a scar.",
+          "TraumaFromStress": "{actor}'s stress track is full: clear it and gain a trauma."
+        }
+      },
+      "Edge": {
+        "Title": "Edge",
+        "Hint": "Companion Challenge Rolls: banked Edge from extra 6s (or Eminence uses). Spend it for +1d on a roll, +1 effect, or give it away. Lost when downtime begins.",
+        "Gain": "Gain an Edge",
+        "Spend": "Spend an Edge",
+        "FromEminence": "Mark an Eminence use to gain an Edge"
+      },
+      "Advancement": {
+        "Title": "Advancement",
+        "Tracks": "XP tracks",
+        "TracksHint": "Attribute XP (desperate rolls), playbook XP (end of session, triggers) and Synthesis XP. Fill a track to advance.",
+        "Hint": "Companion Advancement Clocks: XP of every kind marks these 6-segment clocks. Filled clocks are spent on advances; the Train downtime activity is still needed to gain them.",
+        "Filled": "{n} filled",
+        "FilledHint": "Filled clocks available to spend.",
+        "ClockHint": "XP clock. Desperate rolls, end-of-session XP, invoked trauma and harm all tick here.",
+        "AddClock": "All clocks are full: add another so no XP is lost",
+        "Spend": "Spend",
+        "SpendTitle": "Spend filled XP clocks",
+        "SpendPrompt": "{filled} filled clock(s) available. Choose the advance; action and Synthesis dots are applied to the sheet, abilities and Aspects are added by you after training.",
+        "Advance": "Advance",
+        "Action": "Action",
+        "CostLabel": "Filled clocks to spend",
+        "Cost": "{cost} clock(s)",
+        "NotEnough": "Not enough filled XP clocks: {cost} needed, {filled} filled.",
+        "Options": {
+          "ActionDot": "Action dot (1 for a new dot, then the new rating)",
+          "PlaybookAbility": "Special ability from your playbook",
+          "OtherAbility": "Special ability from another playbook",
+          "Aspect": "Synthesis Aspect",
+          "SynthesisDot": "Synthesis dot to {next} (2 for the first, then twice the new level)"
+        },
+        "AppliedAction": "{action} raised to {rating}",
+        "AppliedSynthesis": "Synthesis raised to {rating}",
+        "SpentMessage": "{actor} spends {cost} filled XP clock(s): <b>{what}</b>. Take the Train downtime activity to gain the advance (a teacher is needed for abilities and Aspects)."
+      },
+      "Downtime": {
+        "Title": "Downtime",
+        "Hint": "Companion Downtime rules: two activities per phase plus your diversion; extra activities cost 1 Resource or 2 faction Favor. Each button records the activity and posts its effect to chat.",
+        "HintCore": "Two downtime activities per phase (one if the Cell is at war); extra activities cost 1 Resource or 1 faction Favor. Each button marks an activity and opens the roller or applies the result.",
+        "ExtraCore": "Add an extra activity (1 Resource or 1 faction Favor)",
+        "ExtraPromptCore": "The two free activities are used. An extra activity costs 1 Cell Resource or 1 faction Favor (mark the Favor on the faction yourself).",
+        "ExtraFavorCore": "Paid with 1 Favor",
+        "DiversionHintCore": "Roll the Cell's Community rating and clear stress equal to the highest die. Does not use an activity.",
+        "AssetHintCore": "Roll the Cell's tier: the asset's quality is Community +2 / +1 / +0 / -1. Name it in the roller to record it on the Cell's Assets tab.",
+        "Project": "Long-term project",
+        "ProjectHint": "Start a new long-term project clock. Work on a project with the dice icon on its row (an activity: roll an action and mark 4 / 3 / 2 / 1 segments).",
+        "Resources": "Obtain resources",
+        "ResourcesHint": "Roll an action and uncheck all / 3 / 2 / 1 of the Cell's resource boxes; applied to the linked Cell.",
+        "RecoverHintCore": "Mark segments equal to the Cell's Sanctuary rating (at least 1, +1 with the Infirmary) on the recovery clock of your lowest harm level; a filled clock clears that row.",
+        "RecoverNoHarm": "No harm to recover from.",
+        "RecoverCore": "Recover",
+        "RecoverCoreMessage": "<p>{actor} recovers: {ticks} segment(s) on the {level} recovery clock.</p>",
+        "RecoverTicked": "{level} recovery clock at {value}/{max}.",
+        "RecoverCleared": "The {level} recovery clock filled: that harm is cleared.",
+        "EntanglementHintCore": "Roll an action to clear 4 / 3 / 2 / 1 segments from an entanglement clock; pick the clock in the roller.",
+        "Ritual": "Perform ritual",
+        "RitualHint": "Open the ritual roll (the lead ritualist's Dream rating; participants add magnitude).",
+        "TrainHintCore": "Mark 1 XP on an attribute, playbook or Synthesis track (2 with the matching Cell Training upgrade). Each track once per downtime.",
+        "TrainCorePrompt": "Spend time in training: mark 1 XP on the chosen track, or 2 if the Cell has the matching Training upgrade. A track can be trained once per downtime.",
+        "TrainTrack": "XP track",
+        "TrainCore": "Train",
+        "TrainClocksPrompt": "Spend time in training: mark {xp} tick(s) on your XP clocks (2 with a Cell Training upgrade).",
+        "TrainCoreMessage": "<p>{actor} trains and marks <b>{xp} XP</b> on the {track} track.</p>",
+        "Projects": {
+          "Title": "Long-term projects",
+          "Hint": "Your long-term project clocks (8 segments by default); you may have several. Work on one with the dice icon on its row, or the Work activity under the Companion Downtime rules.",
+          "NewPrompt": "Start a long-term project: give it a name and a clock size (8 is usual; complex projects may need several clocks).",
+          "Roll": "Work on this project: long-term project roll (uses an activity)",
+          "Add": "Add a project clock",
+          "Empty": "No projects. Use the + to add one, or start one from the Long-term project roll or the Work activity.",
+          "DefaultName": "New project",
+          "New": "New project…",
+          "Name": "Project name",
+          "Pick": "Project",
+          "Size": "Clock size",
+          "Delete": "Remove this project",
+          "ProjectTicked": "<b>{name}</b>: {ticks} tick(s) marked, now {value}/{max}.",
+          "ProjectComplete": "<b>{name}</b> is complete ({value}/{max})!"
+        },
+        "Activities": "Activities",
+        "ActivitiesHint": "Downtime activities used this phase. Two are free; the + adds a paid one.",
+        "Extra": "Add an extra activity (1 Resource or 2 faction Favor)",
+        "ExtraTitle": "Extra downtime activity",
+        "ExtraPrompt": "The two free activities are used. An extra activity costs 1 Cell Resource or 2 faction Favor (mark the Favor on the faction yourself).",
+        "ExtraResource": "Spend 1 Resource",
+        "ExtraFavor": "Paid with 2 Favor",
+        "NoResources": "The Cell has no Resources available: note the cost as debt.",
+        "MustRecover": "Powered through lasting or worse harm, or survived a fatal wound: at least one activity must be Recover.",
+        "Begin": "Downtime begins",
+        "BeginHint": "Restore special armor, remove all superficial harm and reset the activity boxes.",
+        "BeginPrompt": "Start a new downtime phase? Special armor is restored, superficial harm is removed and the activity boxes are reset.",
+        "BeginMessage": "<p>{actor} begins downtime: special armor restored, superficial harm removed. Pursue your diversion and take two activities (Acquire Asset, Perform Ritual, Recover, Resolve Entanglement, Train, Work).</p>",
+        "Diversion": "Pursue diversion",
+        "DiversionHint": "Spend 1 Resource and clear all stress; roll on the obsession table if stress is 6 or more (8 with Sybarite). Does not use an activity.",
+        "Asset": "Acquire Asset",
+        "AssetHint": "Pay 1 Resource for an asset of quality equal to the most appropriate Focus; create a 4-segment supply clock for it.",
+        "AssetName": "Asset",
+        "AssetUnnamed": "an asset",
+        "AssetFocus": "Quality from Focus",
+  "AssetManual": "Manual",
+  "AssetQuality": "Quality",
+        "AssetCost": "Resources to pay",
+        "AssetMarketeer": "Black Marketeer: pay 1 less Resource.",
+        "AssetMessage": "<p>{actor} acquires <b>{asset}</b> at quality <b>{quality}</b> ({focus}). Tick its supply clock whenever the asset is used substantially.</p>",
+  "AssetRecorded": "Recorded on the {cell} Assets tab with a 4-segment supply clock.",
+        "Paid": "{cost} Resource(s) spent from the Cell.",
+        "Debt": "The Cell could not pay {cost} Resource(s): work out the debt with the Weaver and start a 4-segment debt clock.",
+        "Recover": "Recover",
+        "RecoverHint": "Recover in the Sanctuary (Sanctuary rating + 1, +1 with the Infirmary) or 1 tick elsewhere; a healer is a separate activity.",
+        "RecoverMessage": "<p>{actor} takes a Recover activity: mark recovery segments equal to the Cell's Sanctuary rating (+1 with the Infirmary), or engage a healer.</p>",
+        "Entanglement": "Resolve Entanglement",
+        "EntanglementHint": "Say what you do about an entanglement and remove one tick from its clock on the Cell's Entanglements tab.",
+        "EntanglementPick": "Entanglement to work on",
+        "EntanglementMessage": "<p>{actor} works to resolve an entanglement: remove one tick from its clock (it is removed at zero). Some entanglements need a quest or long-term project instead.</p>",
+        "Train": "Train",
+        "TrainHint": "Find a mentor to gain an advance: another PC with a higher rating, an ally, contact or expert (quality 2, or Tier + 1), or a trainer from Acquire Asset.",
+        "TrainMessage": "<p>{actor} trains. A mentor is needed: another PC with a higher rating in the action or Synthesis (who also takes Train), an ally or Cell contact (quality 2) or an expert (Cell Tier + 1), or a trainer gained through Acquire Asset. The mentor's quality must reach the new rating (special abilities and Aspects need quality 2); rating 4 needs the Mastery upgrade. Afterward add the advance and clear the XP spent.</p>",
+        "TrainUpgrades": "Training upgrades: a veteran instructor of quality {quality} is always available for {areas}.",
+        "Work": "Work",
+        "WorkHint": "Tick a long-term project clock by an action rating (+1 with a workshop or library), or do a side job for 1 Resource or 1 Favor.",
+        "WorkMode": "Kind of work",
+        "WorkProject": "Long-term project",
+        "WorkResource": "Side job for Resources",
+        "WorkFavor": "Side job for faction Favor",
+        "WorkAction": "Action used",
+        "WorkWorkshop": "Workshop, library or similar (+1 tick)",
+        "WorkAmount": "Amount (2 needs a richer source or a higher-Tier faction)",
+        "WorkMarketeer": "Black Marketeer: obtain 1 more Resource from a side job.",
+        "WorkProjectMessage": "<p>{actor} works on a long-term project with {action}: mark <b>{ticks}</b> tick(s) on its 8-segment clock.</p>",
+        "WorkResourceMessage": "<p>{actor} works a side job and gains the Cell <b>{amount} Resource(s)</b> (unmarked on the Cell). They cannot be spent during this downtime phase.</p>",
+        "WorkFavorMessage": "<p>{actor} works a side job for <b>{amount} Favor</b> with a faction: mark it on the faction. For 2 Favor the Weaver sets a 4-segment task clock to finish before the next downtime.</p>",
+        "Mission": "Goddess of Mercy Mission",
+        "MissionHint": "Spend the whole downtime at the Mission (1 Barter and 1 Resource, or 3 Resources): all stress and harm are cleared, and the character misses the next quest.",
+        "MissionPrompt": "Recovering at the Mission takes the whole downtime phase (no diversion or other activities) and the character is not available for the next quest. All stress and harm are cleared; fatal harm still leaves a scar, and trauma is a matter for the Weaver.",
+        "MissionCost": "Payment",
+        "MissionBarter": "1 Barter and 1 Resource",
+        "MissionResources": "3 Resources",
+        "MissionUnpaid": "The Cell could not cover the payment: settle it with the Weaver (debt).",
+        "MissionMessage": "<p>{actor} recovers at the Goddess of Mercy Mission ({cost}): all stress and harm cleared. {actor} is not available for the next quest.</p>"
+      },
+      "Armor": {
+        "Title": "Armor",
+        "Armor": "Armor",
+        "Heavy": "Heavy",
+        "Special": "Special"
+      },
+      "Load": {
+        "Title": "Load",
+        "Light": "Light",
+        "Normal": "Normal",
+        "Heavy": "Heavy",
+        "Encumbered": "Encumbered",
+        "Acquired": "acquired",
+        "AcquiredToggle": "Acquired during the quest (counted apart from carried load)",
+        "ResourceCap": "Resource-Driven Load: load boxes set by the Cell's available resources at the start of the quest:",
+        "QuestCap": "quest resources",
+        "ResourceCapUnset": "Resource-Driven Load: no quest cap set yet. Use \"Set quest load\" in the Cell's Resources section at the start of the quest.",
+        "HeavyWarning": "Light load: heavy items (2+ load) can be picked up but not declared; switch to Heavy before the quest.",
+        "EncumberedWarning": "Encumbered (over 6 load in all): cannot climb, run or swim until items are dropped. Hard cap 9."
+      },
+      "Synthesis": {
+        "Title": "Synthesis",
+        "Rating": "Synthesis Rating",
+        "Magnitude": "Max Magnitude",
+        "MagnitudeHint": "Resolve + Cell Vision"
+      },
+      "Technosmithing": {
+        "Title": "Technosmithing",
+        "Rating": "Technosmithing Rating",
+        "Hint": "Keepers tap humanity's collective memory in the River of Dream instead of Synthesis. Spend a use on a technical action for a bonus die, a free push, or to activate a Formula.",
+        "UsesHint": "One use per Technosmithing dot, regained at the end of downtime."
+      },
+      "Exp": {
+        "XP": "XP & Triggers",
+        "Playbook": "Playbook XP",
+        "HowItWorks": "At the end of each session mark 1 XP (2 if it happened more than once) if you:",
+        "DesperateRoll": "Every time you roll a desperate action, mark XP for that action's attribute.",
+        "Outlook": "Satisfied your Outlook XP trigger.",
+        "Drives": "Expressed your character's beliefs or drives.",
+        "Struggle": "Struggled with issues from your birth tribe, past crimes, diversion, or trauma.",
+        "StruggleAlt": "Struggled with issues from your birth tribe, past crimes, or diversion.",
+        "TraumaInvoke": "Each time you invoke a trauma condition against yourself (once per session per trauma), mark 1 playbook XP. Only you can invoke your trauma.",
+        "HarmInvoke": "Whenever the Weaver invokes your harm against you, mark 1 playbook XP. You or the Weaver may invoke a scar the same way, once per session each.",
+        "AdvancementClocks": "Advancement Clocks: all XP (attribute, playbook, Synthesis) is marked on the shared XP clocks above the special abilities. Spend filled clocks on advances with the Spend button, then take the Train downtime activity to gain them.",
+        "Other": "Any other triggers (such as from a boon)."
+      },
+      "Inventory": {
+        "Playbook": "Playbook Items",
+        "Basic": "Basic Gear"
+      },
+      "Tabs": {
+        "Fallen": "Character",
+        "Actions": "Actions",
+        "Downtime": "Downtime",
+        "Advancement": "Advancement",
+        "Notes": "Notes"
+      },
+      "RulesRef": {
+        "Title": "Rules Reference",
+        "GatherInfo": {
+          "Title": "Gather Information",
+          "AltNote": "Obvious to your character: the Weaver tells you. Otherwise Tempt Fate, follow a lead, or start a long-term project; roll a challenge when there's a risk.",
+          "Tips": "<li>Who has a stake here?</li><li>What are their intentions or motivation?</li><li>What is their strength or weakness?</li><li>What is the risk or danger here?</li><li>What obstacles are there?</li><li>What resources do we need?</li><li>What is the hidden agenda here?</li>"
+        },
+        "Teamwork": {
+          "Title": "Teamwork",
+          "Tips": "<span><b>Assist</b> a Cell mate (take 1 stress, +1d)</span><span><b>Protect</b> a Cell mate</span><span>Lead a <b>group action</b></span><span><b>Set up</b> a Cell mate</span>",
+          "TipsAlt": "<span><b>Assist</b>: the Weaver sets the benefit (+1d, better effect or position, cover, protection, details, clock ticks)</span><span>and the cost (none, 1 stress, a threat, a push, harm, a clock, or an Edge)</span><span>Lead a <b>group action</b>: each rolls and assigns results to the challenges</span><span>The <b>leader</b> can push to assist any teammate</span>"
+        },
+        "InPlay": "Alternate rules in play",
+        "OpenJournal": "Open the Tribes in the Dark rules reference",
+        "OpenCompanion": "Open the Companion rules reference (alternate rules)",
+        "NoJournal": "The rules reference journal was not found."
+      },
+      "Settings": {
+        "Title": "Fallen Settings",
+        "StressMax": "Stress max (9-12)",
+        "ExpMax": "Playbook XP max",
+        "SynthesisExpMax": "Synthesis XP max",
+        "RecoveryMax": "Recovery clock size",
+        "EminenceBonus": "Bonus Eminence uses",
+        "Load": "Load maximums",
+        "AttributeBonuses": "Bonus resistance dice",
+        "AttributeExpMax": "Attribute XP track max",
+        "ActionsMax": "Action maximums"
+      }
+    },
+    "Cell": {
+      "Tabs": {
+        "Focuses": "Focuses & Upgrades",
+        "Cadres": "Cadres & Contacts",
+        "Assets": "Assets",
+        "Entanglements": "Entanglements",
+        "Factions": "Factions",
+        "Notes": "Notes"
+      },
+      "Entanglements": {
+        "Title": "Entanglements",
+        "Hint": "Entanglement clocks the Cell is dealing with, plus debt clocks (Companion Downtime) and task clocks from side jobs. The entanglement rolls and the Resolve Entanglement downtime activity can tick these directly.",
+        "Add": "Add an entanglement clock",
+        "Empty": "No entanglements. Use the + to add one, or name a new one when the Weaver makes the entanglement roll.",
+        "DefaultName": "New entanglement",
+        "Name": "Entanglement",
+        "Kind": "Kind",
+        "KindHint": "Entanglement (trouble that grows until dealt with), debt (owed Resources, ticked each downtime it stays unpaid) or task (a job owed to a faction).",
+        "Kinds": {
+          "Entanglement": "Entanglement",
+          "Debt": "Debt",
+          "Task": "Task"
+        },
+        "Size": "Size",
+        "Clock": "Clock",
+        "ClockHint": "Ticks on the clock. A full clock (red) means the entanglement comes due; at zero it is resolved.",
+        "Notes": "Notes",
+        "Delete": "Remove this clock"
+      },
+      "Assets": {
+        "Title": "Assets",
+        "Hint": "Assets the Cell has acquired (Acquire Asset downtime activity): their quality and a supply clock to tick whenever the asset is used substantially.",
+        "Add": "Add an asset",
+        "Empty": "No assets. Use the + to record one, or acquire one from a Fallen's Downtime block.",
+        "DefaultName": "New asset",
+        "Name": "Asset",
+        "Focus": "Focus",
+        "FocusHint": "Tie the asset to a Focus and its quality follows that Focus's rating, or choose Manual to set the quality yourself.",
+        "NoFocus": "Manual",
+        "Quality": "Quality",
+        "QualityHint": "Set by the chosen Focus, or typed in when the Focus is Manual.",
+        "QualityDerived": "Follows the Focus rating. Set the Focus to Manual to edit.",
+        "Supply": "Supply",
+        "SupplyHint": "4-segment supply clock. Tick it each time the asset is used substantially; when it fills the asset is used up.",
+        "Notes": "Notes",
+        "Delete": "Remove this asset"
+      },
+      "Cause": "Cause",
+      "Reputation": "Reputation",
+      "Aptitude": "Aptitude",
+      "AptitudeHint": "+1d to the engagement roll when the approach reflects the aptitude.",
+      "Sanctuary": "Sanctuary",
+      "SanctuaryPlaceholder": "Where is your sanctuary? What is it like?",
+      "Resources": "Resources",
+      "ResourcesHint": "Checked boxes are spent. Uncheck boxes equal to Supply at the start of downtime.",
+      "SetQuestLoad": "Set quest load",
+      "SetQuestLoadHint": "Resource-Driven Load: push the Cell's available resources (unmarked boxes) to every member as their load cap for the coming quest. Do this at the start of each quest; the cap does not follow resources spent or gained mid-quest.",
+      "SetQuestLoadDone": "Quest load cap set to {resources} on {count} member(s).",
+      "Barter": "Barter",
+      "Members": "Members",
+      "MembersAdd": "Add members",
+      "MembersPick": "Choose the Fallen who belong to this Cell.",
+      "MembersEmpty": "None yet: use + to choose Fallen, or drop a Fallen actor onto this sheet.",
+      "NoFallenToAdd": "Every Fallen in this world is already a member of this Cell.",
+      "ContactsAdd": "Add contacts",
+      "ContactsPick": "Default Cell contacts. Tick the ones to add, and/or name a new NPC to create. You can also drag an NPC from the Actors sidebar onto the sheet.",
+      "ContactsPickNone": "Every default Cell contact is already linked. Name a new NPC to create, or drag one from the Actors sidebar onto the sheet.",
+      "ContactsEmpty": "None yet: use + to choose from the default Cell contacts or create one, or drop an NPC actor onto this sheet.",
+      "ExpertAdded": "Added to Cadres & Experts: {names}",
+      "OutlookTiers": "Outlook Tiers",
+      "OutlookTiersHint": "The Cell's tier only advances when the lowest Outlook faction tier advances.",
+      "LoadOutlooks": "Import the four Outlook factions",
+      "Causes": {
+        "Absolution": "Absolution",
+        "Acceptance": "Acceptance",
+        "Influence": "Influence",
+        "Popularity": "Popularity",
+        "Power": "Power",
+        "Survival": "Survival"
+      },
+      "Reputations": {
+        "Destined": "Destined",
+        "Diplomatic": "Diplomatic",
+        "Private": "Private",
+        "Powerful": "Powerful",
+        "Prophetic": "Prophetic",
+        "Revolutionary": "Revolutionary",
+        "Violent": "Violent",
+        "Wise": "Wise"
+      },
+      "Aptitudes": {
+        "Augury": "Augury",
+        "CommunityBuilding": "Community-Building",
+        "Discovery": "Discovery",
+        "Dissent": "Dissent",
+        "Pandemonium": "Pandemonium",
+        "Protest": "Protest",
+        "Revolution": "Revolution",
+        "Survival": "Survival"
+      },
+      "Focuses": {
+        "Title": "Focuses",
+        "Community": "Community",
+        "Sanctuary": "Sanctuary",
+        "Supply": "Supply",
+        "Vision": "Vision",
+        "Description": {
+          "Community": "Standing with your neighbors. Roll it to relieve stress with a diversion.",
+          "Sanctuary": "Quality of your home. Recovery ticks and cadre scale.",
+          "Supply": "Base quality and quantity of resources. Resources restored each downtime.",
+          "Vision": "Connection to the River of Dream. Eminence uses and Synthesis magnitude."
+        }
+      },
+      "Upgrades": "Upgrades",
+      "UpgradeBoxesHint": "Marked upgrade boxes in a Focus may not exceed twice that Focus rating.",
+      "Settings": {
+        "Title": "Cell Settings",
+        "TierMax": "Tier max",
+        "ResourcesMax": "Resource boxes (6-8)",
+        "FocusMax": "Focus max"
+      }
+    },
+    "Faction": {
+      "Types": {
+        "Type": "Type",
+        "Outlook": "Fallen Outlook",
+        "Tribe": "The Seven Tribes",
+        "Keepers": "Keepers",
+        "Outlanders": "Outlanders",
+        "Zbri": "Z'bri",
+        "Fallen": "Other Fallen",
+        "Other": "Other"
+      },
+      "Hold": {
+        "Title": "Hold",
+        "Weak": "Weak",
+        "Strong": "Strong"
+      },
+      "Settings": {
+        "Title": "Faction Settings",
+        "TierMax": "Tier max",
+        "FavorMax": "Favor track size",
+        "IgnoreHold": "Advance tier when a track fills even if hold is weak",
+        "IgnoreHoldHint": "By the rules a faction only advances with strong hold. Tick this to waive that for this faction."
+      },
+      "Advanced": "{name} advances to tier {tier}.",
+      "HoldWeak": "{name}'s advancement track is full, but its hold is weak, so it does not advance to tier {tier}. Strengthen its hold, or waive the requirement in the sheet settings.",
+      "Status": {
+        "Title": "Status",
+        "Allies": "+3 Allies",
+        "Friendly": "+2 Friendly",
+        "Helpful": "+1 Helpful",
+        "Neutral": "0 Neutral",
+        "Unfriendly": "-1 Unfriendly",
+        "Hostile": "-2 Hostile",
+        "War": "-3 Open War"
+      },
+      "Favor": "Favor",
+      "FavorHint": "Fill the track to choose a boon (or gain +1 status if status is not positive).",
+      "IsOutlook": "Outlook faction (uses an advancement track)",
+      "Advancement": "Advancement",
+      "AdvancementHint": "Fill the next tier's track to advance (requires strong hold); excess carries over. 2 favor = 1 box, 3 = 2, 4-5 = 3, 6 = 4.",
+      "Boons": "Boons",
+      "BoonsHint": "Choose two boons of a level before choosing any from the next level.",
+      "Goals": "Goals",
+      "Members": "Faces & Members",
+      "Factions": "Allies & Rivals",
+      "Territory": "Territory",
+      "NotableAssets": "Notable Assets",
+      "Quirks": "Quirks",
+      "Situation": "Situation",
+      "ShowForPlayers": {
+        "Title": "Show",
+        "Tooltip": "Show this field to players with limited permission"
+      }
+    },
+    "NPC": {
+      "Category": "Type",
+      "Categories": {
+        "Tribal": "Tribal",
+        "Fallen": "Fallen",
+        "Other": "Other"
+      },
+      "Faction": "Faction",
+      "Affiliation": "Affiliation",
+      "Highlights": "Highlights",
+      "Factions": "Factions",
+      "Pcs": "Player Characters",
+      "Cells": "Cells",
+      "NoOutlook": "Unknown",
+      "CellContact": "Cell contact",
+      "CellContactHint": "Offered by the Cell sheet's contact picker as a default Cell contact"
+    },
+    "Clock": {
+      "Filled": "Filled",
+      "Size": "Size",
+      "Tick": "Fill one segment",
+      "Untick": "Clear one segment",
+      "Clear": "Clear the whole clock",
+      "ImgHint": "Click to fill a segment, right-click to clear one"
+    },
+    "Goal": {
+      "Add": "Add a goal clock",
+      "Create": "Create",
+      "Name": "Goal",
+      "DefaultName": "New goal",
+      "Empty": "None yet: use + to create a goal clock, or drop a Clock actor here."
+    },
+    "Playbook": {
+      "Summary": "Describe this playbook briefly",
+      "StartingActions": "Suggested starting actions",
+      "Eminences": "Tribal Eminences",
+      "Backgrounds": "Backgrounds / Starting Builds",
+      "BackgroundName": "Background",
+      "BackgroundBonuses": "Bonuses",
+      "BackgroundAbility": "Suggested ability",
+      "AddBackground": "Add background",
+      "Exp": {
+        "Clue": "XP Trigger",
+        "Placeholder": "When you play this playbook, you earn XP when..."
+      },
+      "Tabs": {
+        "General": "General",
+        "Links": "Abilities, Items & Contacts"
+      }
+    },
+    "Outlook": {
+      "Eminences": "Outlook Eminences",
+      "Exp": "XP Trigger",
+      "Traits": "Traits (choose two)",
+      "TraitsHint": "Drop Outlook Trait items here."
+    },
+    "Trait": {
+      "Outlook": "Outlook",
+      "Active": "Chosen"
+    },
+    "Ability": {
+      "Plural": "Abilities",
+      "PluralSpecial": "Special Abilities",
+      "Aspects": "Aspects",
+      "Aspect": "Aspect",
+      "Formulas": "Formulas",
+      "Formula": "Formula",
+      "PickAspectTitle": "Choose Aspects",
+      "PickAspect": "Tick the Synthesis Aspects you know, and/or name a new one to create. Aspects are organized by the Tribe that teaches them, but anyone who knows Synthesis can learn any Aspect, regardless of Tribe or Eminence.",
+      "PickAspectNone": "Every Aspect in the compendium is already on this sheet. Name a new one to create.",
+      "NewAspect": "New Aspect",
+      "PickFormulaTitle": "Choose Formulas",
+      "PickFormula": "Tick the Technosmithing Formulas you know, and/or name a new one to create. You can learn one Formula for each dot in Technosmithing; the widely known Formulas can be chosen by any Keeper, and others are learned like a Synthesis Aspect.",
+      "PickFormulaNone": "Every known Formula is already on this sheet. Name a new one to create.",
+      "NewFormula": "New Formula",
+      "IsActive": "Active",
+      "Type": "Type",
+      "Types": {
+        "Special": "Special Ability",
+        "Aspect": "Synthesis Aspect",
+        "Formula": "Technosmithing Formula"
+      }
+    },
+    "Gear": {
+      "Type": "Type",
+      "Basic": "Basic gear",
+      "Playbook": "Playbook item",
+      "Category": {
+        "Title": "Category",
+        "Gear": "Basic gear",
+        "Tool": "Tools & kits",
+        "Weapon": "Weapon",
+        "Armor": "Armor & shields"
+      },
+      "Fine": "Fine quality",
+      "Loadout": "Load",
+      "Equipped": "Marked (carried)",
+      "Broken": "Broken / Lost"
+    },
+    "Upgrade": {
+      "Plural": "Upgrades",
+      "Focus": "Focus",
+      "Boxes": "Boxes",
+      "BoxesHint": "Boxes marked / total boxes for this upgrade",
+      "Group": "Group",
+      "GroupHint": "Optional sub-heading this upgrade is listed under on the Cell sheet (e.g. Associates)"
+    },
+    "Cadre": {
+      "Plural": "Cadres & Experts",
+      "Type": {
+        "Title": "Type",
+        "Cadre": "Cadre",
+        "Expert": "Expert"
+      },
+      "CadreTypes": {
+        "Title": "Cadre types",
+        "Adepts": "Adepts",
+        "Explorers": "Explorers",
+        "Hunters": "Hunters",
+        "Infiltrators": "Infiltrators",
+        "Raiders": "Raiders"
+      },
+      "Specialty": "Specialty",
+      "Quality": "Quality",
+      "Scale": "Scale",
+      "Edges": "Edges",
+      "Flaws": "Flaws",
+      "Harms": {
+        "Harm": "Harm",
+        "NoHarm": "None",
+        "Weakened": "Weakened",
+        "Impaired": "Impaired",
+        "Broken": "Broken",
+        "Lost": "Lost"
+      }
+    },
+    "Boon": {
+      "Faction": "Faction",
+      "Level": "Level",
+      "Active": "Chosen"
+    },
+    "Ritual": {
+      "Type": "Ritual Type",
+      "Types": {
+        "Divination": "Divination",
+        "Dream": "Dream",
+        "Enchantment": "Enchantment",
+        "Nature": "Nature",
+        "OldArts": "Old Arts",
+        "Protection": "Protection",
+        "RitualSynthesis": "Ritual Synthesis",
+        "Summoning": "Summoning",
+        "Sundering": "Sundering"
+      }
+    },
+    "Contact": {
+      "Plural": "Contacts",
+      "AlliesRivals": "Allies & Rivals",
+      "Empty": "None yet: use + to choose from the playbook's allies & rivals or create one, or drop an NPC actor here.",
+      "PickPlaybook": "Allies & rivals of the {playbook} playbook. Tick the ones to add, and/or name a new NPC to create. You can also drag an NPC from the Actors sidebar onto the sheet.",
+      "PickPlaybookNone": "Every ally & rival of the {playbook} playbook is already linked. Name a new NPC to create, or drag one from the Actors sidebar onto the sheet.",
+      "PickNoPlaybook": "Choose a playbook to see its allies & rivals. Name a new NPC to create, or drag one from the Actors sidebar onto the sheet.",
+      "Add": "Add contacts",
+      "Pick": "Choose NPCs from this world, and/or name a new NPC to create.",
+      "PickNone": "Every NPC in this world is already linked. Name a new NPC to create.",
+      "New": "New NPC",
+      "NewPlaceholder": "Name (optional)"
+    },
+    "Attributes": {
+      "Attribute": "Attribute",
+      "Insight": "Insight",
+      "Prowess": "Prowess",
+      "Resolve": "Resolve",
+      "Description": {
+        "Insight": "Resists consequences from deception or understanding.",
+        "Prowess": "Resists consequences from physical strain or injury.",
+        "Resolve": "Resists consequences from mental strain or willpower."
+      }
+    },
+    "Actions": {
+      "Action": "Action",
+      "Consort": "Consort",
+      "Craft": "Craft",
+      "Dream": "Dream",
+      "Fight": "Fight",
+      "Finesse": "Finesse",
+      "Force": "Force",
+      "Hunt": "Hunt",
+      "Influence": "Influence",
+      "Lurk": "Lurk",
+      "Study": "Study",
+      "Survey": "Survey",
+      "Trick": "Trick",
+      "Description": {
+        "Consort": "<strong>Consort</strong> with connections to access resources, information, people, or places.",
+        "Craft": "<strong>Craft</strong> to create, modify, disable, or repair; deactivate a trap or mechanical device; use the materials around you to your advantage.",
+        "Dream": "<strong>Dream</strong> to interact with the spirit world through the River of Dream; perceive and communicate with spirits; read omens and visions.",
+        "Fight": "<strong>Fight</strong> to engage in close combat with a hostile opponent.",
+        "Finesse": "<strong>Finesse</strong> an item from someone's pocket; climb, swim, run, jump, and tumble; handle a vehicle or mount.",
+        "Force": "<strong>Force</strong> a person, item, or obstacle with tools or power; exert effort or strength.",
+        "Hunt": "<strong>Hunt</strong> a target; gather information about its location and movements; attack with precision from a distance.",
+        "Influence": "<strong>Influence</strong> with charm, logic, intimidation, threats, or force of personality; change attitudes or behavior with manipulation or seduction.",
+        "Lurk": "<strong>Lurk</strong> about unseen and traverse obstacles; ambush with close violence.",
+        "Study": "<strong>Study</strong> a person, document, or item with scrutiny to gather information; apply knowledge, gain a deeper understanding, or do research.",
+        "Survey": "<strong>Survey</strong> a location or situation to understand what's going on; sense trouble before it happens; gather information about opportunities or exploits.",
+        "Trick": "<strong>Trick</strong> someone with deception or disguise; employ subtle misdirection or sleight of hand; create distractions and chaos."
+      }
+    },
+    "Link": {
+      "Plural": "Links",
+      "Open": "Open",
+      "Delete": "Remove link",
+      "Pick": {
+        "Submit": "Add"
+      },
+      "ImportActor": {
+        "Title": "Import actors",
+        "Description": "Choose which actors to import from the compendium into this world.",
+        "Submit": "Import"
+      }
+    },
+    "Synthesis": {
+      "Magnitude": {
+        "Title": "Magnitude",
+        "0": "0: Self / Instant / Feeble",
+        "1": "1: Closet, 1-2 people / A few moments / Within reach / Poor",
+        "2": "2: Small room, small group (3-6) / A few minutes / A dozen paces / Adequate",
+        "3": "3: Large room, medium group (12) / An hour / A stone's throw / Good",
+        "4": "4: Several rooms, large group (20) / A few hours / 500m / Excellent",
+        "5": "5: Small building, huge group (40) / A day / 1km / Superior",
+        "6": "6: Large building, massive group (80) / Several days / 2km / Impeccable",
+        "7": "7: Colossal group (120) / A week / 3-4km / Legendary"
+      },
+      "Equilibrium": {
+        "Title": "Equilibrium Loss",
+        "0": "Minor distortion (no harm).",
+        "1": "Take lesser harm: <b>Distortion</b>.",
+        "2": "Take moderate harm: <b>Great Distortion</b>.",
+        "3": "Take severe harm: <b>Disconnection</b>.",
+        "4": "Take fatal harm: <b>Separation</b>."
+      }
+    },
+    "Roll": {
+      "Title": "Roll Dice",
+      "Button": "Roll",
+      "Submit": "Roll",
+      "Cancel": "Cancel",
+      "DiceNumber": "Dice",
+      "Modifier": "Add. Dice",
+      "ModifierHint": "Additional dice from boons, traits, abilities, potency or the Weaver's call; negative values remove dice.",
+      "Stress": "Stress",
+      "Summary": "Summary",
+      "Magnitude": "Magnitude",
+      "Eminence": "Eminence",
+      "PayWith": "Pay with",
+      "PayStress": "Stress",
+      "PayEminence": "Eminence use",
+      "Participants": "Additional participants",
+      "Type": {
+        "Title": "Roll Type",
+        "Challenge": "Challenge Roll",
+        "Push": "Push",
+        "Action": "Action Roll",
+        "Resistance": "Resistance Roll",
+        "Fortune": "Fortune Roll",
+        "GatherInformation": "Gather Information",
+        "Engagement": "Engagement Roll",
+        "Preparation": "Preparation / Journey Roll",
+        "Synthesis": "Synthesis Roll",
+        "Ritual": "Perform Ritual",
+        "Diversion": "Pursue Diversion",
+        "AcquireAsset": "Acquire Asset",
+        "LongTermProject": "Long-Term Project",
+        "ObtainResources": "Obtain Resources",
+        "ResolveEntanglement": "Resolve Entanglement",
+        "EntanglementStart": "Entanglement (Weaver)",
+        "Scavenge": "Scavenge"
+      },
+      "PositionEffect": "Position & Effect",
+      "Position": {
+        "Title": "Position",
+        "Controlled": "Controlled",
+        "Risky": "Risky",
+        "Desperate": "Desperate"
+      },
+      "Effect": {
+        "Title": "Effect",
+        "Zero": "No effect",
+        "Limited": "Limited",
+        "Standard": "Standard",
+        "Great": "Great",
+        "Extreme": "Extreme",
+        "Description": {
+          "Zero": "This action has poor, little, or no effect. 0 ticks.",
+          "Limited": "You achieve only a partial effect. How is your impact diminished? What effort remains? 1 tick.",
+          "Standard": "You achieve what would be expected as normal with this action. 2 ticks.",
+          "Great": "You achieve more than usual. What does the extra effort look like? 3 ticks.",
+          "Extreme": "Extreme effect! 5 ticks."
+        }
+      },
+      "Bonus": {
+        "or": "or",
+        "AddDice": "Bonus dice (max 3)",
+        "Push": "Push yourself (+1d, 2 stress)",
+        "PushEffect": "Push for +1 effect (2 stress)",
+        "DevilsBargain": "Devil's Bargain (+1d)",
+        "Assistance": "Assistance (+1d)",
+        "EminenceUse": "Mark an Eminence use (+1d)",
+        "Description": {
+          "Push": "You suffer {stress} stress.",
+          "DevilsBargain": "The Devil's Bargain occurs regardless of the outcome of the roll.",
+          "Assistance": "The character who assists takes 1 stress and might share any consequences.",
+          "EminenceUse": "An Eminence use was marked for this roll."
+        },
+        "PushAndDevils": "You cannot get bonus dice from both a push and a Devil's Bargain on the same roll.",
+        "NoEminenceUses": "No Eminence uses remain; roll without the bonus die or clear a use first."
+      },
+      "Scavenge": {
+        "Fail": "<strong>Nothing found.</strong> Everyone involved takes 2 stress.",
+        "Mixed": "Clear 1 resource box, restore one use of an item, or find a useful item. Everyone involved takes 1 stress.",
+        "Success": "Clear 1 resource box, restore one use of an item, or find a useful item.",
+        "Critical": "A total of 2 resource boxes cleared, two item uses restored, or two useful items found; the options can be combined.",
+        "Hint": "A fortune roll: one die per PC scavenging, adjusted by the Weaver. One roll for the whole Cell, once or twice per quest; it may trigger challenges or Tempting Fate."
+      },
+      "SufferTrauma": {
+        "Title": "Suffer Trauma",
+        "Description": "You would have {stress} stress: clear your stress track and suffer a level of <b>trauma</b>. You are taken out of the current scene and return shaken and drained. Choose a trauma trait."
+      },
+      "Result": {
+        "Exp": "{actor} marks 1 XP on {attribute} for a desperate roll.",
+        "Critical": "Critical",
+        "Success": "Full Success",
+        "Mixed": "Mixed Result",
+        "Fail": "Bad Outcome"
+      },
+      "Action": {
+        "Controlled": {
+          "Critical": "You do it with <strong>increased effect</strong>.",
+          "Success": "You do it.",
+          "Mixed": "You hesitate. Try a different approach, or do it with a consequence: a minor <strong>complication</strong> occurs, you have <strong>reduced effect</strong>, you suffer <strong>lesser harm</strong>, you end up in a <strong>risky</strong> position.",
+          "Fail": "You falter. Press on by taking a consequence, or try a different approach."
+        },
+        "Risky": {
+          "Critical": "You do it with <strong>increased effect</strong>.",
+          "Success": "You do it.",
+          "Mixed": "You do it, but there's a consequence: you suffer <strong>moderate harm</strong>, a <strong>complication</strong> occurs, you have <strong>reduced effect</strong>, you end up in a <strong>desperate</strong> position.",
+          "Fail": "Things go badly. You suffer <strong>severe harm</strong>, a <strong>complication</strong> occurs, you end up in a <strong>desperate</strong> position, you <strong>lose this opportunity</strong>."
+        },
+        "Desperate": {
+          "Critical": "You do it with <strong>increased effect</strong>.",
+          "Success": "You do it.",
+          "Mixed": "You do it, but there's a consequence: you suffer <strong>severe harm</strong>, a <strong>serious complication</strong> occurs, you have <strong>reduced effect</strong>.",
+          "Fail": "It's the worst outcome. You suffer <strong>fatal harm</strong>, a <strong>serious complication</strong> occurs, you <strong>lose this opportunity</strong> for action."
+        }
+      },
+      "Challenge": {
+        "Hint": "Companion Challenge Rolls: you succeed at the action; roll to overcome each challenge. 1d per dot in the pool, +1d per extra challenge, plus bonus dice. Each challenge takes one die: 6 avoids its consequence, 4-5 reduces it, 1-3 suffers it. Every 6 past the first gives an Edge.",
+        "Pool": "Pool",
+        "OtherPools": "Other",
+        "SynthesisHint": "Equilibrium loss is always a challenge; above your maximum magnitude, keeping control is another (Stress equal to the magnitude).",
+        "Challenges": "Challenges",
+        "Challenge": "Challenge",
+        "FirstPlaceholder": "What stands in the way (the Weaver sets it)",
+        "MorePlaceholder": "Additional challenge (+1d)",
+        "Unnamed": "Challenge {n}",
+        "TemptFate": "Tempt Fate",
+        "TemptFateDie": "Tempt Fate (+1d)",
+        "TemptFateDieDescription": "You accepted the Weaver's cost or an additional challenge for the bonus die; it applies regardless of the outcome.",
+        "TemptFateChallenge": "Tempting Fate",
+        "TemptFatePlaceholder": "The extra challenge you accept for the bonus die",
+        "TemptFateNote": "You took a bonus die by facing an additional challenge; its consequence applies as rolled.",
+        "EminenceEdge": "Mark an Eminence use: Edge spent now for +1 effect",
+        "EminenceEdgeUsed": "An Eminence use was marked for an Edge, spent on effect.",
+        "SpendEdge": "Spend banked Edge (+1d each)",
+        "Equilibrium": "Equilibrium loss",
+        "EquilibriumNone": "No Equilibrium loss.",
+        "Control": "Maintain control (Stress {stress})",
+        "ControlNote": "Stress cost of maintaining control: {stress}.",
+        "Summary": "{pool} pool against {count} challenge(s). Best dice are assigned in the order listed.",
+        "ZeroPool": "No rating: 2d rolled and the lower kept for the first die.",
+        "Die": "Die",
+        "Result": "Result",
+        "Outcome": {
+          "Success": "<strong>Success.</strong> You avoid the consequence.",
+          "Trouble": "<strong>Trouble.</strong> Reduced consequence, or push to avoid it.",
+          "Danger": "<strong>Danger.</strong> Full consequence, or push to reduce it."
+        },
+        "Level": {
+          "Success": "Success",
+          "Trouble": "Trouble",
+          "Danger": "Danger"
+        },
+        "RollLabel": "Roll:",
+        "DesperateNote": "Desperate: anything but a 6 is the full consequence (push to reduce it). XP marked.",
+        "Reassign": "Dice are yours to assign: swap them between challenges as you prefer.",
+        "Edge": "Edge",
+        "EdgeGained": "{n} Edge gained (banked: {total}). Spend it now for +1 effect, save it for +1d on a later roll, or give it to another player. Edge is lost when downtime begins.",
+        "EdgeSpent": "{n} Edge spent for bonus dice.",
+        "PushHint": "To push (once per challenge): use the Push roll to resist a consequence, raise effect or activate an ability."
+      },
+      "Push": {
+        "PurposeTitle": "Push to",
+        "Purpose": {
+          "Resist": "Resist a consequence",
+          "Effect": "Increase effect",
+          "Ability": "Activate a special ability"
+        },
+        "Effect": "<p>Your effect increases by one level.</p>",
+        "Ability": "<p>The special ability is activated.</p>",
+        "Cost": "<p>Suffer <strong>{stress}</strong> stress.</p>",
+        "FixedCost": "<p>Fixed-Cost Pushes: the push costs a flat 2 stress.</p>",
+        "Eminence": "<p>An Eminence use was marked: the push costs no stress.</p>",
+        "EminenceFree": "Mark an Eminence use: push without stress",
+        "Hint": "Once per challenge. Resisting rolls the attribute and costs stress from the resistance table (critical 0, 6: 1, 4-5: 2, 1-3: 3); raising effect or activating an ability costs a flat 2 stress.",
+        "HintFixed": "Once per challenge. Every push, including resistance, costs a flat 2 stress."
+      },
+      "Resistance": {
+        "Result": "<p>You <strong>reduce</strong> or <strong>avoid</strong> the consequence (the Weaver chooses).</p>",
+        "Regular": "<p>Suffer <strong>{stress}</strong> stress. A shield reduces this by 1 (heavy shield: 2).</p>",
+        "Critical": "<p>No stress. If resisting with a shield, clear 1 stress.</p>"
+      },
+      "Fortune": {
+        "Critical": "Exceptional result / Great, extreme effect.",
+        "Success": "Good result / Standard, full effect.",
+        "Mixed": "Mixed result / Limited, partial effect.",
+        "Fail": "Bad result / Poor, little effect."
+      },
+      "GatherInformation": {
+        "RollAs": "Roll as",
+        "Hint": "Common knowledge: the Weaver answers. An obstacle in the way: roll an action. No obstacle but not common knowledge: a fortune roll sets the quality of the information.",
+        "ChallengeHint": "Challenge Rolls: if the knowledge is obvious to your character, the Weaver tells you. Otherwise Tempt Fate (pay a cost or face a challenge), take a lead, or start a long-term project; roll as a challenge when there is a risk to overcome.",
+        "Result": {
+          "Critical": "<strong>Exceptional information.</strong> Not only is the information complete, but follow-up questions may expand into related areas or reveal more than you hoped.",
+          "Success": "<strong>Great information.</strong> The information is complete.",
+          "Mixed": "<strong>Good information.</strong> Clarifying and follow-up questions are possible.",
+          "Fail": "<strong>Incomplete or partial information.</strong> You need to gather more information, or try another method, to obtain answers."
+        }
+      },
+      "Engagement": {
+        "Critical": "You've already overcome the first obstacle, and you're in a <strong>controlled</strong> position for what's next.",
+        "Success": "You're in a <strong>controlled</strong> position when the action begins.",
+        "Mixed": "You're in a <strong>risky</strong> position when the action begins.",
+        "Fail": "You're in a <strong>desperate</strong> position when the action begins.",
+        "Factors": "<li>Start with <strong>1d</strong> for sheer luck.</li><li>Spent an additional resource? <strong>+1d</strong>. Approach matches the Cell's aptitude? <strong>+1d</strong>.</li><li>Location easy or friendly? <strong>+1d</strong>. Under strong opposition control or difficult? <strong>-1d</strong>.</li><li>Current entanglements that might limit the PCs? <strong>-1d</strong>.</li><li>Obstacles weaker against the approach? <strong>+1d</strong>. Approach less effective? <strong>-1d</strong>.</li><li>Allies lending assistance (they're unavailable next quest)? <strong>+1d</strong>. +3 status with an interested faction? <strong>+1d</strong>.</li><li>Any of the Cell (including cadres) have harm? <strong>-1d</strong>.</li>"
+      },
+      "Preparation": {
+        "Critical": "<strong>+1d</strong> to engagement and <strong>uncheck 1 resource</strong>. Describe why the preparations went exceptionally well or the journey was easier than expected.",
+        "Success": "<strong>+1d</strong> to engagement. Describe how your Cell arrived safely or the preparations helped.",
+        "Mixed": "<strong>Spend 1 resource</strong>. No bonus to engagement. Describe how you prevailed over any challenges. (No resources: -1d to engagement.)",
+        "Fail": "<strong>-1d</strong> to engagement and <strong>spend 1 resource</strong>, or check 2 resources and no penalty. Describe how things went wrong. (No resources: -2d to engagement.)",
+        "Hint": "A group action, not an action roll: the leader picks the action that fits the approach, each Cell member rolls it, the leader takes 1 stress per 1-3 result, and the best die is read on the table below.",
+        "Members": "Cell members rolling",
+        "Leader": "leader",
+        "NoCell": "No Cell linked: only your own roll is made.",
+        "LeaderStress": "The leader takes {stress} stress (one per roll of 1-3).",
+        "LeaderStressNone": "No roll of 1-3: the leader takes no stress.",
+        "Alt": {
+          "Participants": "Participating characters (+1d each)",
+          "ParticipantsNote": "{n} participant(s) lent assistance at no cost.",
+          "Hint": "Challenge Rolls: one player rolls the action that best fits the preparations or journey, +1d per additional PC. Cadres, experts, assets, spent Resources (no effect on Resource-driven Load) or other factors add dice; a long or hard journey can remove them (use Add. Dice). Take the highest die result.",
+          "Critical": "<strong>+1d</strong> to engagement and <strong>uncheck 1 resource</strong>. Describe why the preparations went exceptionally well or the journey was easier than expected.",
+          "Success": "<strong>+1d</strong> to engagement. Describe how your Cell arrived safely or the preparations helped.",
+          "Mixed": "Choose one: <strong>-1d</strong> to the engagement roll; <strong>spend 1 resource</strong>; <strong>each character takes 1 stress</strong>. Describe how you prevailed over any challenges you faced.",
+          "Fail": "Choose one: <strong>-1d</strong> to the engagement roll and <strong>spend 1 resource</strong>; <strong>each character takes 2 stress</strong>; <strong>-2d</strong> to the engagement roll. Describe how things went wrong with the preparations or during the journey."
+        }
+      },
+      "Synthesis": {
+        "Critical": "<strong>Great, extreme effect.</strong> Pay 1 stress or mark an Eminence use.",
+        "Success": "<strong>Good effect.</strong> Pay 2 stress or mark an Eminence use.",
+        "Mixed": "<strong>Mixed effect.</strong> Pay stress equal to half the magnitude (round down, minimum 2) or mark an Eminence use.",
+        "Fail": "<strong>Poor effect.</strong> Suffer Equilibrium loss. Pay stress equal to half the magnitude (round down, minimum 2) or mark an Eminence use.",
+        "Paid": "Paid with {payment}: <strong>{stress}</strong> stress.",
+        "PaidEminence": "Paid by marking an Eminence use.",
+        "MaxMagnitude": "Maximum magnitude for this character: <strong>{magnitude}</strong> (Resolve {resolve} + Vision {vision}).",
+        "OverMagnitude": "The chosen magnitude exceeds this character's maximum!",
+        "Hint": "Synthesis is a fortune roll of your Synthesis rating: no position or effect. The Weaver adjusts the effect level for how well the Eminence fits, ritual aids, chaotic surroundings, Z'bri corruption, and so on."
+      },
+      "Ritual": {
+        "Critical": "Magnitude equal to <strong>Vision +1</strong>.",
+        "Success": "Magnitude equal to <strong>Vision</strong>.",
+        "Mixed": "Magnitude equal to <strong>Vision -1</strong>.",
+        "Fail": "Magnitude equal to <strong>Vision -2</strong> (if the Cell has no Vision focus, the ritual fails).",
+        "Result": "Final magnitude: <strong>{magnitude}</strong>. The lead ritualist takes stress equal to the final magnitude, divided among participants.",
+        "Hint": "Roll the lead ritualist's Dream rating. Each additional participant adds +1 magnitude, up to the leader's Resolve plus the Cell's Vision."
+      },
+      "Diversion": {
+        "Regular": "You pursue your diversion. Clear <strong>{stress} stress</strong>.",
+        "Critical": "You pursue your diversion and clear <strong>all</strong> stress.",
+        "Obsession": "<p>You cleared more stress than you had marked: you are <strong>obsessed</strong> with your diversion. Choose one (or the Weaver suggests one):</p>",
+        "BadChoices": "<li><strong>Bad Choices.</strong> Start a 6-segment entanglement clock.</li>",
+        "BrokenWord": "<li><strong>Broken Word.</strong> An ally or contact isn't speaking to you until you make amends.</li>",
+        "BurnedBridges": "<li><strong>Burned Bridges.</strong> The Cell loses 1 favor with a faction you angered.</li>",
+        "Lost": "<li><strong>Lost.</strong> Your character vanishes for a few weeks. When they return, all stress and harm are cleared.</li>",
+        "Hint": "Roll the Cell's Community rating (if zero, roll 2d and take the lowest). Clear stress equal to the highest die.",
+        "Alt": {
+          "Hint": "Companion Downtime: spend 1 Resource and clear all stress. If your stress is 6 or more (8 with Sybarite) you are obsessed: the single die is read on the obsession table.",
+          "Spent": "1 Resource spent from the Cell.",
+          "Debt": "The Cell has no Resources available: go into debt to pursue the diversion (work out who is owed and start a 4-segment debt clock).",
+          "Cleared": "You pursue your diversion and clear <strong>all {stress} stress</strong>.",
+          "NotObsessed": "Stress was below {threshold}: no obsession, ignore the die.",
+          "Obsessed": "<strong>Obsessed.</strong> Stress was {threshold} or more; the die gives the complication (or choose one):",
+          "Table": {
+            "1": "<strong>Go Too Far.</strong> You overdo it: destroying property, offending the wrong person, or ending up on the wrong side of an argument. Take -1 Status with a faction or temporarily mark off an ally, contact or cadre until you make amends.",
+            "2": "<strong>Overgenerous.</strong> You are too loose with the Cell's Resources: spend 1 additional Resource (debt if the Cell has none).",
+            "3": "<strong>Burned Bridge.</strong> You say or do something you can't take back with someone who mattered to you. Mark them off as an ally until you make amends.",
+            "4": "<strong>Cause Trouble.</strong> Face a new entanglement or add a tick to an entanglement clock.",
+            "5": "<strong>Cut Off.</strong> You can no longer pursue your diversion where or with whom you normally would; find a new place, new people, or a new diversion.",
+            "6": "<strong>Wasted.</strong> Your diversion costs you a downtime activity."
+          }
+        }
+      },
+      "AcquireAsset": {
+        "Name": "Asset",
+        "NamePlaceholder": "Name it to record it on the Cell",
+        "Added": "<strong>{name}</strong> (quality {quality}) recorded on {cell}'s Assets tab.",
+        "Critical": "Asset quality equal to <strong>Community +2</strong>. Spend resources to raise the result further, up to twice the Cell's tier.",
+        "Success": "Asset quality equal to <strong>Community +1</strong>.",
+        "Mixed": "Asset quality equal to <strong>Community</strong>.",
+        "Fail": "Asset quality equal to <strong>Community -1</strong>.",
+        "Hint": "Roll the Cell's tier. Relic items (guns, explosives, artifacts) add +1d to the next entanglement roll."
+      },
+      "Project": {
+        "Clock": "Project clock",
+        "NoClock": "(apply by hand)",
+        "NamePlaceholder": "Name for a new project",
+        "Critical": "Mark <strong>4</strong> segments on the project clock.",
+        "Success": "Mark <strong>3</strong> segments on the project clock.",
+        "Mixed": "Mark <strong>2</strong> segments on the project clock.",
+        "Fail": "Mark <strong>1</strong> segment on the project clock."
+      },
+      "Resources": {
+        "Critical": "Uncheck <strong>all</strong> resource boxes.",
+        "Success": "Uncheck <strong>3</strong> resource boxes.",
+        "Mixed": "Uncheck <strong>2</strong> resource boxes.",
+        "Fail": "Uncheck <strong>1</strong> resource box.",
+        "Applied": "{boxes} box(es) unchecked on {cell}: {available}/{max} resources available."
+      },
+      "Entanglement": {
+        "Critical": "Clear <strong>4</strong> segments from the entanglement clock.",
+        "Success": "Clear <strong>3</strong> segments from the entanglement clock.",
+        "Mixed": "Clear <strong>2</strong> segments from the entanglement clock.",
+        "Fail": "Clear <strong>1</strong> segment from the entanglement clock.",
+        "Clock": "Entanglement clock",
+        "NoClock": "(apply by hand)",
+        "Applied": "<strong>{name}</strong> is now at {value}/{max}.",
+        "Resolved": "<strong>{name}</strong> is cleared and removed from the Cell's Entanglements."
+      },
+      "EntanglementStart": {
+        "Name": "New entanglement",
+        "NamePlaceholder": "Name it to add the clock to the Cell",
+        "Added": "<strong>{name}</strong> added to {cell}'s Entanglements at {value}/{max}.",
+        "Critical": "Fill <strong>0</strong> segments of the new entanglement clock.",
+        "Success": "Fill <strong>1</strong> segment of the new entanglement clock.",
+        "Mixed": "Fill <strong>2</strong> segments of the new entanglement clock.",
+        "Fail": "Fill <strong>4</strong> segments of the new entanglement clock.",
+        "Factors": "<li>Start with <strong>1d</strong>.</li><li>+1d if there is currently an entanglement clock in play.</li><li>+1d if the Cell lost status with an Outlook or caused issues in Hom.</li><li>+1d if the Cell committed high-profile, serious crimes.</li><li>+1d if the Cell angered spirits or the Z'bri.</li><li>+1d if the Cell acquired a troublesome item (guns, explosives, relics, artifacts).</li><li>+1d if the Cell lost status with a non-Outlook faction.</li><li>+1d if the Cell is at war with any faction.</li>"
+      }
+    },
+    "Settings": {
+      "HeaderButton": "Settings",
+      "Submit": "Save",
+      "ChildrenOfLilith": {
+        "Name": "Children of Lilith",
+        "Hint": "Enable the Companion's fifth Outlook and faction: the Child of Lilith Outlook appears in the Outlook dropdown on Fallen sheets, and the Children of Lilith faction is imported with the Outlook factions on the Cell sheet."
+      },
+      "Rules": {
+        "Challenge": {
+          "Name": "Alternate rules: Challenge rolls",
+          "Short": "Challenge Rolls",
+          "Hint": "Companion Chapter Seven. Challenge rolls replace action rolls, with Edge, pushes, Tempting Fate and the related special-ability text."
+        },
+        "FixedCostPushes": {
+          "Name": "Alternate rules: Fixed-cost pushes",
+          "Short": "Fixed-Cost Pushes",
+          "Hint": "With Challenge Rolls on, every push (including resisting a consequence) costs a flat 2 stress; the Push roll then skips the attribute roll."
+        },
+        "Harm": {
+          "Name": "Alternate rules: Harm",
+          "Short": "Harm",
+          "Hint": "Companion Chapter Seven. Harm has no dice or effect penalty: the Weaver invokes it for playbook XP. Any number of superficial, two lasting and one severe harm slot, Power Through for stress, a single 4-segment healing clock, scars, and the related special-ability and Infirmary text."
+        },
+        "Trauma": {
+          "Name": "Alternate rules: Trauma",
+          "Short": "Trauma",
+          "Hint": "Companion Chapter Seven. Invoke a trauma condition once per session to mark playbook XP (a bolt next to each trauma on the Fallen sheet), replacing the end-of-session trauma XP trigger."
+        },
+        "LoadLightHeavy": {
+          "Name": "Alternate rules: Light/Heavy Load",
+          "Short": "Light/Heavy Load",
+          "Hint": "Companion Chapter Seven. Two load levels (Light 4, Heavy 6), heavy items only at Heavy, encumbered above 6, items acquired during a quest tracked apart, and the scavenging roll."
+        },
+        "LoadResources": {
+          "Name": "Alternate rules: Resource-Driven Load",
+          "Short": "Resource-Driven Load",
+          "Hint": "Companion Chapter Seven. A Fallen may mark no more load boxes than the Cell has resources (the sheet caps load at the Cell's current resources), with acquired items tracked apart and the scavenging roll."
+        },
+        "AdvancementClocks": {
+          "Name": "Alternate rules: Advancement clocks",
+          "Short": "Advancement Clocks",
+          "Hint": "Companion Chapter Seven. Four shared 6-segment XP clocks spent on advances, replacing the attribute, playbook and Synthesis XP tracks."
+        },
+        "Downtime": {
+          "Name": "Alternate rules: Downtime",
+          "Short": "Downtime",
+          "Hint": "Companion Chapter Seven. Two downtime activities, resource-priced diversions, obsession, debt, supply clocks, Work and Train, and the related ability and Cell upgrade text."
+        }
+      }
+    },
+    "Track": {
+      "Clear": "Clear this track"
+    },
+    "Errors": {
+      "Item": {
+        "ExistsId": "An item with the same id already exists in this container.",
+        "ExistsName": "An item with the same name already exists in this container.",
+        "NotSupported": "The <b>{type} {item}</b> can't be added to this container.",
+        "NotExist": "The item <b>{type} {item}</b> does not exist, so it was removed from the list."
+      },
+      "Actor": {
+        "ExistsId": "An actor with the same id is already linked.",
+        "ExistsName": "An actor with the same name is already linked.",
+        "InPack": "Only actors that exist in the world can be linked; import it first.",
+        "NotSupported": "The <b>{type} {actor}</b> can't be added to this container.",
+        "NotExist": "The actor <b>{type} {actor}</b> does not exist, so it was removed from the linked actors.",
+        "CantAddYourself": "You cannot link an actor to itself.",
+        "NoPermission": "You don't have permission to create actors, so you cannot import them."
+      }
+    }
+  }
+}

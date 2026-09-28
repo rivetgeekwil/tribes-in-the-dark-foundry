@@ -1,0 +1,86 @@
+{
+  "_id": "jiFz9RnQtAsmFZFT",
+  "_key": "!actors!jiFz9RnQtAsmFZFT",
+  "name": "Marians",
+  "type": "faction",
+  "img": "systems/titd/ui/factions/ink/marians.png",
+  "system": {
+    "tier": {
+      "value": 1,
+      "max": 6
+    },
+    "hold": "strong",
+    "type": "tribe",
+    "summary": "The Lost Tribe of Mary the Forgiver: fewer than two hundred, hidden among the Seven Tribes",
+    "status": 0,
+    "favor": {
+      "value": 0,
+      "max": 9
+    },
+    "isOutlook": false,
+    "countsForCellTier": true,
+    "tracks": [],
+    "requires": "",
+    "advancement": {
+      "tier1": 0,
+      "tier2": 0,
+      "tier3": 0,
+      "tier4": 0
+    },
+    "territory": {
+      "value": "",
+      "show": false
+    },
+    "assets": {
+      "value": "",
+      "show": false
+    },
+    "quirks": {
+      "value": "",
+      "show": false
+    },
+    "members": [
+      {
+        "id": "XWvdZh2GadtOBatG",
+        "uuid": "Compendium.titd.npcs.Actor.XWvdZh2GadtOBatG",
+        "name": "Cana Nan'on",
+        "show": false
+      },
+      {
+        "id": "2dsPzplZvpADN8ey",
+        "uuid": "Compendium.titd.npcs.Actor.2dsPzplZvpADN8ey",
+        "name": "Lior Rutkin",
+        "show": false
+      }
+    ],
+    "relatedFactions": [],
+    "goals": [],
+    "situation": "",
+    "description": "<p>Those Marians who survived the spiritual despair of losing their Fatima, Mary the Forgiver, were cast adrift. Many took their own lives rather than continue without their beloved Fatima. The remainder of the adults spread out to the other Tribes, with a sizable majority joining the Evans. However, many of the children, as well as a small number of adults, embraced the child Fatima Agnes and formed the core of her nascent Tribe.</p><p>Today, fewer than two hundred Marians remain, their existence a closely held secret. These men and women work tirelessly to keep Mary's spirit and memory alive, helping the next generation awaken to and claim their Marian birthright.</p><p><b>Starting Tier:</b> I. <b>Location:</b> Vimary, Discarded Lands. <b>Allies:</b> Guides, Fallen, Keepers. <b>Enemies:</b> Shebans, Baba Yaga.</p><h3>Current Situation</h3><p>The Tribe of Mary is sadly dying out, and with it Mary's teachings of forgiveness. The Martyrs are desperately trying to find a way to keep the Tribe from disappearing, and the younger generation is chafing at hiding in the shadows. They question why their role in the Nation is not more visible, and advocate for embracing Agnes and her Tribe. The Black Marians would take even more direct action, but the Martyrs fear for the Tribe's future if it is exposed. The Wreathed are caught between the two positions, and the rift between the three groups could prove disastrous to the Tribe as a whole if it is not healed quickly.</p><h3>Starting Goals</h3><ul><li>Heal the rift between the Martyrs and Black Marians, and rein in reckless younger Marians.</li><li>Lead the Fallen to the secret truths of the world, to better prepare them to fulfill Joshua the Ravager's prophecy.</li><li>Help nurture Agnes so that she may grow into the Fatima she needs to be.</li></ul><h3>Quest Seeds</h3><ul><li>Rumor has spread of a child who came from the Outlands bearing the mark of Mary the Forgiver. No one knows who the child's parents are; Evans simply found her in Westholm. The Cell has been asked to find her and, if the rumors are true, deliver her to the Temple of Mary.</li><li>The Martyrs have seen a vision of a threat coming from the south of Vimary, consuming the island in blood and death. They wish to understand this emerging threat and possibly avert the vision, and the Fallen are their best hope.</li><li>The Watch has discovered the Temple of Mary and arrested several Martyrs. A close ally or contact of one of the PCs or the Cell is actually a Marian, who pleads with them to rescue the Martyrs. If they don't act soon, the Black Marians will take matters into their own hands.</li></ul><h3>Faces</h3><ul><li><b>Micha Avek</b> (Miri'on) was born a Yagan and has only recently been Awakened. A prophet and strong in Synthesis, Micha wanders Vimary, searching for and bearing witness to signs of the Forgiver's return. <i>Highlights:</i> Introspective, kind, spiritual.</li><li>One of the oldest living Marians, <b>Cana Nan'on</b> is the de facto leader of the Tribe and works tirelessly to ensure that her Tribe and Mary's vision endure. Cana's biggest concern is that the schisms within the Tribe could be its undoing, and she has vowed to do what it takes to heal the rift. <i>Highlights:</i> Visionary, prudent, solemn.</li><li><b>Lior Rutkin</b>'s father was a Black Marian and his mother was an Outlander. Lior's father disappeared shortly after Lior was born, and he was raised among his mother's people. Lior himself is a Black Marian, and now serves as a guard at the Temple of Mary. He chafes at the inaction he sees among the Martyrs. <i>Highlights:</i> Impetuous, dutiful, weary.</li></ul>"
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Marians",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/factions/marians.png"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 1400,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

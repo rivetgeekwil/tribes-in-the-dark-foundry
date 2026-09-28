@@ -1,0 +1,29 @@
+{
+  "_id": "yqIK5aDHU3jvwDFc",
+  "name": "+1 Cell Tier against Z'bri when a Child of Lilith is present (Children of Lilith)",
+  "type": "boon",
+  "img": "systems/titd/ui/items/boon.svg",
+  "system": {
+    "faction": "Children of Lilith",
+    "level": 4,
+    "active": false,
+    "description": "",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 511,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!yqIK5aDHU3jvwDFc"
+}

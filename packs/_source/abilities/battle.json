@@ -1,0 +1,32 @@
+{
+  "_id": "7EGVyOs9HSEvvH1L",
+  "name": "Battle",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/joanites.png",
+  "system": {
+    "type": "aspect",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p><b>Joanite Aspect.</b> You focus yourself through prayer, katas, and meditation, and gather the energies of a coming conflict into your own body.</p><p>Battle costs <b>4 stress</b> to activate and lasts a single fight. To use Battle, you must spend a full scene—at least several minutes—in preparation before a fight begins.</p><p>On a successful Synthesis roll, gain a <b>pool of three dice</b>. On a critical success, you gain four. You can spend the dice on any roll during the battle, including adding them to other characters' pools. Once the battle ends, the dice go away. Battle can be invoked multiple times during a long battle, but still requires being able to take at least a few minutes to perform the rituals. When using Battle more than once like this, the pool completely refreshes and any existing dice are lost.</p><p>On an unsuccessful roll, you enter the conflict in an unsteady and unbalanced state; you have <b>reduced effect on your first roll</b> during the scene.</p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 9000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!7EGVyOs9HSEvvH1L"
+}

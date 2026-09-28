@@ -1,0 +1,35 @@
+{
+  "_id": "CYfDzhKngcBciBbi",
+  "name": "Fine Ritual Implements",
+  "type": "gear",
+  "img": "systems/titd/ui/gear/tool.svg",
+  "system": {
+    "type": "playbook",
+    "category": "tool",
+    "fine": true,
+    "loadout": 1,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "equipped": false,
+    "broken": false,
+    "description": "<p>A fine silver bowl, quality incense, quicksilver, custom divinatory cards and dice, and potent hallucinogens. Ritual implements are very personal. <em>What is the one with the most meaning for you?</em></p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 5000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!CYfDzhKngcBciBbi"
+}

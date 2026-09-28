@@ -1,0 +1,35 @@
+{
+  "_id": "ooWDiaOMkFxaIPm3",
+  "name": "Fine Bow",
+  "type": "gear",
+  "img": "systems/titd/ui/gear/weapon.svg",
+  "system": {
+    "type": "playbook",
+    "category": "weapon",
+    "fine": true,
+    "loadout": 1,
+    "uses": {
+      "value": 0,
+      "max": 3
+    },
+    "equipped": false,
+    "broken": false,
+    "description": "<p>A high-quality bow, accurate out to 150 yards. It might be a traditional longbow, a recurve bow, or even a relic compound bow. <b>3 uses.</b> <em>What was the most challenging shot you've made with it?</em></p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 3600,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!ooWDiaOMkFxaIPm3"
+}

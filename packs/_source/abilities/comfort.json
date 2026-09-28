@@ -1,0 +1,34 @@
+{
+  "_id": "FnmWjSTtbuwDQiwg",
+  "name": "Comfort",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/evans.png",
+  "system": {
+    "type": "special",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p>You may make a Consort action during a quest to allow a Cell mate to <b>ignore the effects of a harm penalty</b> for the remainder of the quest. The harm isn't removed; it still must be recovered and occupies one of the character's harm slots.</p><p><em>How do you soothe others when they're in pain? Is it through words, actions, or simply being there for them?</em></p>",
+    "variants": {
+      "harm": "<p>You may make a Consort action during a quest to <b>remove a Cell member's level 1 Harm</b>. You can spend the Stress that another character would to Power Through Harm for them. Describe how you comfort them when you do this.</p><p><em>How do you soothe others when they're in pain? Is it through words, actions, or simply being there for them?</em></p>"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 1600,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!FnmWjSTtbuwDQiwg"
+}

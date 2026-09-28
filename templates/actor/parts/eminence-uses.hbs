@@ -1,0 +1,40 @@
+<div class="eminences eminence-uses">
+  <h3 class="titd-header">{{localize 'TITD.Eminences.Title'}}</h3>
+  <div class="eminence-row summary">
+    {{#unless nonTribal}}
+      <span class="eminence-chosen" data-tooltip="{{localize 'TITD.Eminences.Tribal'}}">
+        <label>{{localize 'TITD.Tribes.Tribe'}}</label>
+        <b>{{#if system.eminences.tribal}}{{localize (getValue config.eminences system.eminences.tribal)}}{{else}}—{{/if}}</b>
+      </span>
+    {{/unless}}
+    <span class="eminence-chosen" data-tooltip="{{localize 'TITD.Eminences.Outlook'}}">
+      <label>{{localize 'TITD.Outlooks.Outlook'}}</label>
+      <b>{{#if system.eminences.outlook}}{{localize (getValue config.eminences system.eminences.outlook)}}{{else}}—{{/if}}</b>
+    </span>
+    {{#if nonTribal}}{{#if awakened}}
+      <span class="eminence-chosen" data-tooltip="{{localize 'TITD.Eminences.SecondOutlook'}}">
+        <label>{{localize 'TITD.Outlooks.Outlook'}}</label>
+        <b>{{#if system.eminences.tribal}}{{localize (getValue config.eminences system.eminences.tribal)}}{{else}}—{{/if}}</b>
+      </span>
+    {{/if}}{{/if}}
+  </div>
+  {{#if rules.challenge}}
+    <div class="eminence-row edge" data-tooltip="{{localize 'TITD.Fallen.Edge.Hint'}}">
+      <label>{{localize 'TITD.Fallen.Edge.Title'}}</label>
+      <span class="edge-controls">
+        <a class="edge-change" data-delta="-1" title="{{localize 'TITD.Fallen.Edge.Spend'}}"><i class="fas fa-minus"></i></a>
+        <b class="edge-value">{{system.edge}}</b>
+        <a class="edge-change" data-delta="1" title="{{localize 'TITD.Fallen.Edge.Gain'}}"><i class="fas fa-plus"></i></a>
+        <a class="edge-eminence" title="{{localize 'TITD.Fallen.Edge.FromEminence'}}"><i class="fas fa-bolt"></i></a>
+      </span>
+    </div>
+  {{/if}}
+  <div class="eminence-row uses">
+    <label data-tooltip="{{localize 'TITD.Cell.Focuses.Description.Vision'}}">{{localize 'TITD.Eminences.Uses'}}</label>
+    <span class="uses-boxes">
+      {{#numLoop system.eminences.uses.max}}
+        <span class="eminence-use value-box {{#iff this "<" @root.system.eminences.uses.value}}active{{/iff}}" data-index="{{this}}"></span>
+      {{/numLoop}}
+    </span>
+  </div>
+</div>

@@ -1,0 +1,231 @@
+{
+  "_id": "aCiCVXJJLWyLtCcn",
+  "name": "Fallen Agnite",
+  "type": "playbook",
+  "img": "systems/titd/ui/playbooks/fallen-agnite.png",
+  "system": {
+    "tribe": "agnite",
+    "actions": {
+      "finesse": 1,
+      "lurk": 1,
+      "consort": 1
+    },
+    "eminences": [
+      "capriciousness",
+      "inspiration"
+    ],
+    "backgrounds": [
+      {
+        "name": "Barren",
+        "bonuses": "Force +2, Fight +1",
+        "ability": "Bounces Back or Scrounger",
+        "description": "Eventually, all children grow up. Those who cannot reproduce for the Tribe and aren't Banished are treated as second-class citizens, doing the work that the children can't do themselves."
+      },
+      {
+        "name": "Bully",
+        "bonuses": "Fight +1, Force +1, Influence +1",
+        "ability": "Bounces Back",
+        "description": "Some children are bigger and meaner than others, and they make sure everyone around them knows it."
+      },
+      {
+        "name": "Child",
+        "bonuses": "Consort +1, Trick +1, Influence +1",
+        "ability": "Playful",
+        "description": "The life of an Agnite Child is full of games, toys, and fun."
+      },
+      {
+        "name": "Favorite",
+        "bonuses": "Influence +2, Dream +1",
+        "ability": "Synthesis",
+        "description": "Being chosen by Agnes as a Favorite, no matter how briefly, leaves its mark and is a badge of honor."
+      },
+      {
+        "name": "Mascot",
+        "bonuses": "Trick +2, Finesse +1",
+        "ability": "Show Off",
+        "description": "Dahlians admire the playful energy of Agnites and will occasionally invite them to travel with their Caravan."
+      },
+      {
+        "name": "Scout",
+        "bonuses": "Survey +2, Finesse +1",
+        "ability": "Scrounger or Sneaky",
+        "description": "Not every Agnite can play all the time; someone has to find food, supplies, and new things to entertain Agnes."
+      },
+      {
+        "name": "Tattletale",
+        "bonuses": "Influence +2, Trick +1",
+        "ability": "I'm Rubber",
+        "description": "When there's blame to go around, someone has to be the one pointing the finger."
+      }
+    ],
+    "abilities": [
+      {
+        "id": "4PY6wgH3OyZuaQBG",
+        "uuid": "Compendium.titd.abilities.Item.4PY6wgH3OyZuaQBG",
+        "name": "Bounces Back",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "uY6RyFgx4zBTmrSW",
+        "uuid": "Compendium.titd.abilities.Item.uY6RyFgx4zBTmrSW",
+        "name": "I'm Rubber",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "Td0c7zgT2AjvMCNu",
+        "uuid": "Compendium.titd.abilities.Item.Td0c7zgT2AjvMCNu",
+        "name": "Me First!",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "XFCNuw9Js9eCs8LD",
+        "uuid": "Compendium.titd.abilities.Item.XFCNuw9Js9eCs8LD",
+        "name": "Playful",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "ILALHElHYNSRPEAQ",
+        "uuid": "Compendium.titd.abilities.Item.ILALHElHYNSRPEAQ",
+        "name": "Scrounger",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "N7gLvaSck3coDrZR",
+        "uuid": "Compendium.titd.abilities.Item.N7gLvaSck3coDrZR",
+        "name": "Show Off",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "ciCd2CjhdLyfCqEz",
+        "uuid": "Compendium.titd.abilities.Item.ciCd2CjhdLyfCqEz",
+        "name": "Sneaky",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "zMSBhUmqCIbCR6lJ",
+        "uuid": "Compendium.titd.abilities.Item.zMSBhUmqCIbCR6lJ",
+        "name": "Synthesis",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      }
+    ],
+    "inventory": [
+      {
+        "id": "YdC4BQDlTH7VSFrh",
+        "uuid": "Compendium.titd.gear.Item.YdC4BQDlTH7VSFrh",
+        "name": "Arts & Crafts Supplies",
+        "type": "gear",
+        "title": "gear",
+        "docType": "Item"
+      },
+      {
+        "id": "yycgCNoWii1MFHwh",
+        "uuid": "Compendium.titd.gear.Item.yycgCNoWii1MFHwh",
+        "name": "Backpack",
+        "type": "gear",
+        "title": "gear",
+        "docType": "Item"
+      },
+      {
+        "id": "Asxc4uLjYx6P8Bpz",
+        "uuid": "Compendium.titd.gear.Item.Asxc4uLjYx6P8Bpz",
+        "name": "Bag of Candy",
+        "type": "gear",
+        "title": "gear",
+        "docType": "Item"
+      },
+      {
+        "id": "WHr4osmeM688LOyZ",
+        "uuid": "Compendium.titd.gear.Item.WHr4osmeM688LOyZ",
+        "name": "Fine Toy",
+        "type": "gear",
+        "title": "gear",
+        "docType": "Item"
+      },
+      {
+        "id": "R8Bqww8JvAT1XIni",
+        "uuid": "Compendium.titd.gear.Item.R8Bqww8JvAT1XIni",
+        "name": "Small Relic Gadget",
+        "type": "gear",
+        "title": "gear",
+        "docType": "Item"
+      }
+    ],
+    "contacts": [
+      {
+        "id": "GywdKZBY3Lo3jwuP",
+        "uuid": "Compendium.titd.npcs.Actor.GywdKZBY3Lo3jwuP",
+        "name": "Hagbard",
+        "type": "npc",
+        "title": "npc",
+        "docType": "Actor"
+      },
+      {
+        "id": "5ufPUB2Rwv49JBql",
+        "uuid": "Compendium.titd.npcs.Actor.5ufPUB2Rwv49JBql",
+        "name": "Kymber Reva",
+        "type": "npc",
+        "title": "npc",
+        "docType": "Actor"
+      },
+      {
+        "id": "srqYUpF3n0Y9xz0E",
+        "uuid": "Compendium.titd.npcs.Actor.srqYUpF3n0Y9xz0E",
+        "name": "Kyrt the Free",
+        "type": "npc",
+        "title": "npc",
+        "docType": "Actor"
+      },
+      {
+        "id": "Z0Pnuj5ytv7IjZwt",
+        "uuid": "Compendium.titd.npcs.Actor.Z0Pnuj5ytv7IjZwt",
+        "name": "Puck",
+        "type": "npc",
+        "title": "npc",
+        "docType": "Actor"
+      },
+      {
+        "id": "C2tHQ5Xr535hReaw",
+        "uuid": "Compendium.titd.npcs.Actor.C2tHQ5Xr535hReaw",
+        "name": "Tobias",
+        "type": "npc",
+        "title": "npc",
+        "docType": "Actor"
+      }
+    ],
+    "summary": "A playful explorer",
+    "exp": "You addressed a challenge with playfulness or youthful exuberance.",
+    "description": "<p>The Fatima Agnes the Child embodies Capriciousness and Inspiration, and true to her nature, children and teenagers reign supreme in her Tribe. They live in a warren of underground spaces called Playground, filled with all manner of toys, amusements, and curiosities. Natural-born explorers, Agnites can be found throughout Vimary, looking to find new things to bring back to Agnes and their fellow playmates.</p><p>Fun defines Agnite social hierarchy, and being seen as boring is the surest way to lose status. What Agnes finds to be fun or not quickly becomes gospel, and the Fatima losing interest in or becoming bored with someone is a sure way to get Banished.</p><p><em>How has Banishment and being outside Agnes' protection forced you to grow up? In what ways have you matured? In what ways will you never grow up?</em></p><p><strong>XP trigger:</strong> When you play a Fallen Agnite, you earn XP when you've addressed a challenge with playfulness or youthful exuberance. Run around, ask endless questions, and be the first character to say, \"Ooh, what's that?\". When everyone is debating what to do, just make a choice and do it.</p><p><em>While the majority of Agnes' tribe are children, the assumption is that your Fallen character is at the very least a teenager or young adult. If you want to portray a younger character, have a conversation with the Weaver and other players about any ramifications, concerns, and boundaries.</em></p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!aCiCVXJJLWyLtCcn"
+}

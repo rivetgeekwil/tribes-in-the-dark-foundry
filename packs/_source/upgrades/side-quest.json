@@ -1,0 +1,35 @@
+{
+  "_id": "ud38n0DGyOgwcEkZ",
+  "name": "Side Quest",
+  "type": "upgrade",
+  "img": "systems/titd/ui/items/upgrade.svg",
+  "system": {
+    "focus": "community",
+    "key": "",
+    "group": "",
+    "boxes": {
+      "value": 0,
+      "max": 1
+    },
+    "description": "<p>You can use your Cell's Community rating in place of the action roll during a Side Quest downtime action, or add +1d to the action used.</p>",
+    "variants": {
+      "downtime": "<p><b>Side Jobs.</b> The Cell can add ticks equal to its Community rating to a side job clock. These ticks can be distributed among multiple clocks.</p>"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 40,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!ud38n0DGyOgwcEkZ"
+}

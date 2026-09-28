@@ -1,0 +1,35 @@
+{
+  "_id": "2RQgMAM2oDzSt2tQ",
+  "name": "Salvager's Rig",
+  "type": "gear",
+  "img": "systems/titd/ui/gear/tool.svg",
+  "system": {
+    "type": "playbook",
+    "category": "tool",
+    "fine": false,
+    "loadout": 2,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "equipped": false,
+    "broken": false,
+    "description": "<p><em>Keeper basic gear.</em> High-tensile braided rope, a collapsible grapnel, pry bars, and a battered crowbar. Often includes a multipurpose hand axe or machete for cutting through overgrowth or smashing through debris; it can be used in a pinch as a weapon but isn't durable enough for prolonged fighting.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 7400,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!2RQgMAM2oDzSt2tQ"
+}

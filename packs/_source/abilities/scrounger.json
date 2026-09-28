@@ -1,0 +1,32 @@
+{
+  "_id": "ILALHElHYNSRPEAQ",
+  "name": "Scrounger",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/agnites.png",
+  "system": {
+    "type": "special",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p>You're adept at finding useful things. Once per quest, you can take <b>two stress</b> to replenish one resource or acquire a helpful item.</p><p><em>Do you have a place you can repeatedly visit to find things, or are you always looking for new places to scavenge?</em></p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 600,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!ILALHElHYNSRPEAQ"
+}

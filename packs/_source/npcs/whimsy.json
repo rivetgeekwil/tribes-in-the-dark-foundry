@@ -1,0 +1,52 @@
+{
+  "_id": "N5yU5CDSY1iUIhXq",
+  "_key": "!actors!N5yU5CDSY1iUIhXq",
+  "name": "Whimsy",
+  "type": "npc",
+  "img": "systems/titd/ui/npcs/ink/whimsy.png",
+  "system": {
+    "summary": "A prominent fixer and Black Marketeer in Bazaar, Whimsy can get anything for a price and has contacts across Vimary, including Fallen, Keepers, and Outlanders. She takes few pains to hide what she does, which has attracted the attention of the Watch.",
+    "highlights": "Connected, calm, elusive, enterprising",
+    "category": "tribal",
+    "tribe": "dahlian",
+    "outlook": "",
+    "faction": "",
+    "affiliation": "",
+    "factions": [
+      {
+        "id": "MVwcpwQQtiMBOVDS",
+        "uuid": "Compendium.titd.factions.Actor.MVwcpwQQtiMBOVDS",
+        "name": "Dahlians"
+      }
+    ],
+    "pcs": [],
+    "cells": [],
+    "cellContact": false,
+    "description": ""
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Whimsy",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/npcs/whimsy.png"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 1000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

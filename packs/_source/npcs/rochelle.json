@@ -1,0 +1,52 @@
+{
+  "_id": "iXKJ3iwmMwyn8CwB",
+  "_key": "!actors!iXKJ3iwmMwyn8CwB",
+  "name": "Rochelle",
+  "type": "npc",
+  "img": "systems/titd/ui/actors/character.svg",
+  "system": {
+    "summary": "A former Joanite, Rochelle was Banished for questioning why Joan refuses to free Z'bri Serfs instead of killing them. Rochelle's Cell actively works to free Serfs from Z'bri subjugation, with assistance from the Doomsayer Havark. Their efforts are rarely successful, and lately she has started doubting that she knew better than Joan.",
+    "highlights": "Driven, dedicated, responsible",
+    "category": "fallen",
+    "tribe": "",
+    "outlook": "jacker",
+    "faction": "",
+    "affiliation": "",
+    "factions": [
+      {
+        "id": "oclAce7ZFArev1Qy",
+        "uuid": "Compendium.titd.factions.Actor.oclAce7ZFArev1Qy",
+        "name": "Jackers"
+      }
+    ],
+    "pcs": [],
+    "cells": [],
+    "cellContact": false,
+    "description": ""
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Rochelle",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/actors/character-token.svg"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 6100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

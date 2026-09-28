@@ -1,0 +1,67 @@
+{
+  "_id": "H1Bj8W3MpHPsmnMm",
+  "name": "Herite",
+  "type": "outlook",
+  "img": "systems/titd/ui/items/outlook.svg",
+  "system": {
+    "key": "herite",
+    "eminences": [
+      "freedom",
+      "recognition"
+    ],
+    "traits": [
+      {
+        "id": "UzeCgVTCcE0NhHTO",
+        "uuid": "Compendium.titd.traits.Item.UzeCgVTCcE0NhHTO",
+        "name": "Anarchic (Herite)",
+        "type": "trait",
+        "title": "trait",
+        "docType": "Item"
+      },
+      {
+        "id": "6rw9pBZzo81HfEDQ",
+        "uuid": "Compendium.titd.traits.Item.6rw9pBZzo81HfEDQ",
+        "name": "Defiant (Herite)",
+        "type": "trait",
+        "title": "trait",
+        "docType": "Item"
+      },
+      {
+        "id": "1vyAVTYBhrYv0bhV",
+        "uuid": "Compendium.titd.traits.Item.1vyAVTYBhrYv0bhV",
+        "name": "Subversive (Herite)",
+        "type": "trait",
+        "title": "trait",
+        "docType": "Item"
+      },
+      {
+        "id": "VLwqvqgirMmBTp1T",
+        "uuid": "Compendium.titd.traits.Item.VLwqvqgirMmBTp1T",
+        "name": "Suspicious (Herite)",
+        "type": "trait",
+        "title": "trait",
+        "docType": "Item"
+      }
+    ],
+    "summary": "Believers in personal freedom from the Fatimas, the Z'bri, or any authority at all",
+    "exp": "If you doubt something others accept, mark an XP.",
+    "description": "<p>Herites believe in personal freedom, from the Fatimas, the Z'bri, or any authority at all. After Banishment, they hone the rage and bitterness many Fallen feel into the drive to do something about it. Some Herites are violent radicals dedicated to overthrowing the Fatimas, or thieves and murderers exercising their \"freedom\", but many are teachers, providers, and protectors of those who cannot do so for themselves.</p><p><b>Eminences:</b> Freedom or Recognition.</p><p><b>XP Trigger:</b> If you doubt something others accept, mark an XP.</p><p>Choose Herite if you value freedom above all else.</p>",
+    "requires": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 200,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!H1Bj8W3MpHPsmnMm"
+}

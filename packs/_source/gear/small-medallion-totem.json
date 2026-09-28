@@ -1,0 +1,35 @@
+{
+  "_id": "dDWPeL5ag0nZCHA0",
+  "name": "Small Medallion/Totem",
+  "type": "gear",
+  "img": "systems/titd/ui/gear/gear.svg",
+  "system": {
+    "type": "basic",
+    "category": "gear",
+    "fine": false,
+    "loadout": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "equipped": false,
+    "broken": false,
+    "description": "<p>A small item blessed by a Fatima or a spirit. It weakly radiates Synthesis. Medallions or totems are often used for trading with or impressing people.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 400,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!dDWPeL5ag0nZCHA0"
+}

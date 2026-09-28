@@ -1,0 +1,35 @@
+{
+  "_id": "dCXydzfQcN1HL0mE",
+  "name": "Relic Fragment",
+  "type": "gear",
+  "img": "systems/titd/ui/gear/gear.svg",
+  "system": {
+    "type": "playbook",
+    "category": "gear",
+    "fine": false,
+    "loadout": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "equipped": false,
+    "broken": false,
+    "description": "<p>A small, twisted fragment of metal or a shard of fused glass and wire that was part of Joshua's body, on a leather or metal cord kept close to your body. It radiates a faint warmth and occasionally a dull sense of rage. <em>How was it recovered, and what did it cost?</em></p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 5700,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!dCXydzfQcN1HL0mE"
+}

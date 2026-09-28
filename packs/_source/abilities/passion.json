@@ -1,0 +1,32 @@
+{
+  "_id": "SuVWIXBLPbPCemoP",
+  "name": "Passion",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/magdalites.png",
+  "system": {
+    "type": "aspect",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p><b>Magdalite Aspect.</b> You fan the flames of the target's desires. A brush becomes a caress; a kiss becomes intoxication; a flicker of longing becomes an irresistible need. Passion can also inflame darker or more dangerous emotions in a subject, including anger, jealousy, and obsession.</p><p>Passion costs <b>4 stress</b> to activate and lasts a scene.</p><p>On a successful Synthesis roll, the target's will softens toward whatever you suggest or direct. Gain <b>+1d on Consort, Influence, or Trick</b> actions against the target. On a critical success, the target is wholly enthralled in ecstasy for the duration; they are completely unaware of anything else happening around them (though they may recall significant events later).</p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 9600,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!SuVWIXBLPbPCemoP"
+}

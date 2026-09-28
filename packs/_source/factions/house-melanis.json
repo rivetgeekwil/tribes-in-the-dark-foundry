@@ -1,0 +1,182 @@
+{
+  "_id": "5uFWNIS4tLpiHlG6",
+  "_key": "!actors!5uFWNIS4tLpiHlG6",
+  "name": "House Melanis",
+  "type": "faction",
+  "img": "systems/titd/ui/factions/ink/house-melanis.png",
+  "system": {
+    "tier": {
+      "value": 3,
+      "max": 6
+    },
+    "hold": "strong",
+    "type": "zbri",
+    "summary": "Z'bri House of dreamers, Qh'far, and Symbiots",
+    "status": 0,
+    "favor": {
+      "value": 0,
+      "max": 9
+    },
+    "isOutlook": false,
+    "countsForCellTier": true,
+    "tracks": [],
+    "requires": "",
+    "advancement": {
+      "tier1": 0,
+      "tier2": 0,
+      "tier3": 0,
+      "tier4": 0
+    },
+    "territory": {
+      "value": "",
+      "show": false
+    },
+    "assets": {
+      "value": "",
+      "show": false
+    },
+    "quirks": {
+      "value": "",
+      "show": false
+    },
+    "members": [
+      {
+        "id": "6wpyDNXIHbJ55iBA",
+        "uuid": "Compendium.titd.npcs.Actor.6wpyDNXIHbJ55iBA",
+        "name": "Eth'ian",
+        "show": false
+      },
+      {
+        "id": "CefYfT1doyIsDOYg",
+        "uuid": "Compendium.titd.npcs.Actor.CefYfT1doyIsDOYg",
+        "name": "Deacon Vytor",
+        "show": false
+      },
+      {
+        "id": "wdFLBoX7kAq76zO7",
+        "uuid": "Compendium.titd.npcs.Actor.wdFLBoX7kAq76zO7",
+        "name": "Tartarus",
+        "show": false
+      }
+    ],
+    "relatedFactions": [],
+    "goals": [],
+    "situation": "",
+    "description": "<p>House Melanis are the most spiritually attuned of the Z'bri Houses, masters of Sundering rituals, Qh'far, and Symbiots. Their Atmosphere sinks the mind into melancholy and dream.</p>"
+  },
+  "items": [
+    {
+      "_id": "zQLWY0mZ2V2j7NeK",
+      "name": "Gain a Sundering ritual",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "House Melanis",
+        "level": 1,
+        "active": false,
+        "description": "",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!5uFWNIS4tLpiHlG6.zQLWY0mZ2V2j7NeK"
+    },
+    {
+      "_id": "opvx6qkytFKkXpCN",
+      "name": "Barter equal to Cell tier +1",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "House Melanis",
+        "level": 1,
+        "active": false,
+        "description": "",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 200,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!5uFWNIS4tLpiHlG6.opvx6qkytFKkXpCN"
+    },
+    {
+      "_id": "zrS14R9ODjFNGv7h",
+      "name": "+1d to resist Melanis Atmosphere",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "House Melanis",
+        "level": 1,
+        "active": false,
+        "description": "",
+        "variants": {
+          "challenge": "<p>+1d to push to reduce consequences from Melanis Atmosphere</p>"
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 300,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!5uFWNIS4tLpiHlG6.zrS14R9ODjFNGv7h"
+    }
+  ],
+  "effects": [],
+  "prototypeToken": {
+    "name": "House Melanis",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/factions/house-melanis.png"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 1900,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

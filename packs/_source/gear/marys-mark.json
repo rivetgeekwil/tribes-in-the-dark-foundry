@@ -1,0 +1,35 @@
+{
+  "_id": "i4PEflSjGOxUtbf3",
+  "name": "Mary's Mark",
+  "type": "gear",
+  "img": "systems/titd/ui/gear/gear.svg",
+  "system": {
+    "type": "playbook",
+    "category": "gear",
+    "fine": false,
+    "loadout": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "equipped": false,
+    "broken": false,
+    "description": "<p>A tattoo, birthmark, or brand in an easily concealed place—the inside of the wrist, the nape of the neck, behind the ear, the sole of a foot. Any Marian who sees it knows you, and you know any Mark you see. Common forms include the crescent and banners that rose above Mary's shoulders; a stylized shooting star; a moth; a stylized flame or ivy leaf; a single stained-glass diamond; or a geometric shape reminiscent of the Temple's stonework. Mary's Mark can replace one playbook item from your birth Tribe. <em>What is your mark, where do you carry it, and who first recognized you by it?</em></p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 7700,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!i4PEflSjGOxUtbf3"
+}

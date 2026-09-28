@@ -1,0 +1,52 @@
+{
+  "_id": "zeolEV0DgF3uabv4",
+  "_key": "!actors!zeolEV0DgF3uabv4",
+  "name": "Havark",
+  "type": "npc",
+  "img": "systems/titd/ui/npcs/ink/havark.png",
+  "system": {
+    "summary": "Havark is an escaped Z'bri Serf, and even after years of freedom, his former life haunts him. An outsider by choice, he is often found in Bazaar preaching about the horrors of the Z'bri.",
+    "highlights": "Haunted, intense, pacifist",
+    "category": "fallen",
+    "tribe": "",
+    "outlook": "doomsayer",
+    "faction": "",
+    "affiliation": "",
+    "factions": [
+      {
+        "id": "1FIjhhIoK2d9tj44",
+        "uuid": "Compendium.titd.factions.Actor.1FIjhhIoK2d9tj44",
+        "name": "Doomsayers"
+      }
+    ],
+    "pcs": [],
+    "cells": [],
+    "cellContact": false,
+    "description": ""
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Havark",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/npcs/havark.png"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 3200,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

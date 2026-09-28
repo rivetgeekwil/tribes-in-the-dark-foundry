@@ -1,0 +1,34 @@
+{
+  "_id": "xCon02998FpHJGhn",
+  "name": "Scrounger's Resilience",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/keepers.png",
+  "system": {
+    "type": "special",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p>Years of surviving in the Rust Wastes or Outlands have made you much tougher than you look. During downtime, you automatically <b>clear one level 1 harm</b> without taking a recovery activity. In addition, when you repurpose scrap or salvaged materials to survive in the field (create shelter, makeshift gear for collecting rainwater, etc.), you gain <b>increased effect</b>.</p><p><em>What scars have the Wastes left on you? What's the worst thing you've survived out there, and who—if anyone—pulled you through it?</em></p>",
+    "variants": {
+      "harm": "<p>Add <b>one tick to your healing clock</b>, even if you do not take a recovery activity. When you repurpose scrap or salvage to survive in the field, you gain <b>increased effect</b>.</p><p><em>What scars have the Wastes left on you? What's the worst thing you've survived out there, and who—if anyone—pulled you through it?</em></p>"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 6400,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!xCon02998FpHJGhn"
+}

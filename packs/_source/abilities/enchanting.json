@@ -1,0 +1,34 @@
+{
+  "_id": "3FLdiZY2phj17gyk",
+  "name": "Enchanting",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/magdalites.png",
+  "system": {
+    "type": "special",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p><b>Push yourself</b> to make someone completely at ease with you and oblivious to what is happening around them when you Consort with them. Whether it's dazzling conversation, stunning beauty, flirtatiousness, or simple sex, you can thoroughly distract someone. They will be oblivious to what is happening around them at the time, but may recall significant events later on.</p><p><em>How do you captivate people so completely? Is it raw sexuality, charm, mystery, or something more subtle?</em></p>",
+    "variants": {
+      "challenge": "<p>Get <b>+1d when you push yourself</b> to make someone oblivious to what is happening around them and attentive only to you.</p><p><em>How do you captivate people so completely? Is it raw sexuality, charm, mystery, or something more subtle?</em></p>"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 3300,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!3FLdiZY2phj17gyk"
+}

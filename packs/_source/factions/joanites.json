@@ -1,0 +1,200 @@
+{
+  "_id": "GIfeRpdW9eJcv7fB",
+  "_key": "!actors!GIfeRpdW9eJcv7fB",
+  "name": "Joanites",
+  "type": "faction",
+  "img": "systems/titd/ui/factions/ink/joanites.png",
+  "system": {
+    "tier": {
+      "value": 4,
+      "max": 6
+    },
+    "hold": "strong",
+    "type": "tribe",
+    "summary": "The Tribe of Joan the Warrior: the steadfast guardians of the Seven Tribes and the Watch",
+    "status": 0,
+    "favor": {
+      "value": 0,
+      "max": 9
+    },
+    "isOutlook": false,
+    "countsForCellTier": true,
+    "tracks": [],
+    "requires": "",
+    "advancement": {
+      "tier1": 0,
+      "tier2": 0,
+      "tier3": 0,
+      "tier4": 0
+    },
+    "territory": {
+      "value": "",
+      "show": false
+    },
+    "assets": {
+      "value": "",
+      "show": false
+    },
+    "quirks": {
+      "value": "",
+      "show": false
+    },
+    "members": [
+      {
+        "id": "kitmK2BTOkyczati",
+        "uuid": "Compendium.titd.npcs.Actor.kitmK2BTOkyczati",
+        "name": "Karl Uhan'on",
+        "show": false
+      },
+      {
+        "id": "6BFaKCVRNrmBx0AE",
+        "uuid": "Compendium.titd.npcs.Actor.6BFaKCVRNrmBx0AE",
+        "name": "Micah Ben'on",
+        "show": false
+      },
+      {
+        "id": "PrRp7RiUpaM7tPfE",
+        "uuid": "Compendium.titd.npcs.Actor.PrRp7RiUpaM7tPfE",
+        "name": "Nostra Guy'on",
+        "show": false
+      },
+      {
+        "id": "7dBve2uqVQRi8eMy",
+        "uuid": "Compendium.titd.npcs.Actor.7dBve2uqVQRi8eMy",
+        "name": "Shera Uhan'on",
+        "show": false
+      },
+      {
+        "id": "pnzAz7xdtPucngyB",
+        "uuid": "Compendium.titd.npcs.Actor.pnzAz7xdtPucngyB",
+        "name": "Yasmin Luther'on",
+        "show": false
+      },
+      {
+        "id": "NpsLqCq4N865Ft4b",
+        "uuid": "Compendium.titd.npcs.Actor.NpsLqCq4N865Ft4b",
+        "name": "Gi Jess'on",
+        "show": false
+      }
+    ],
+    "relatedFactions": [],
+    "goals": [],
+    "situation": "",
+    "description": "<p>Joan the Warrior's Tribe are the steadfast guardians of the Seven Tribes, raised to fight from childhood and embodying Devotion and Fury. Honor is the pillar of their society. The Watch, drawn from their ranks, claims to maintain order in Bazaar and elsewhere. The Joanites are a tier IV faction, able to field units of up to 120 warriors.</p>"
+  },
+  "items": [
+    {
+      "_id": "ScvfGznfabzwSss5",
+      "name": "+1d Prowess resist against non-Tribals",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Joanites",
+        "level": 1,
+        "active": false,
+        "description": "",
+        "variants": {
+          "challenge": "<p>+1d to push with Prowess against non-Tribals</p>"
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!GIfeRpdW9eJcv7fB.ScvfGznfabzwSss5"
+    },
+    {
+      "_id": "nSMroQynW1bWAjBj",
+      "name": "Barter equal to Cell tier +1",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Joanites",
+        "level": 1,
+        "active": false,
+        "description": "",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 200,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!GIfeRpdW9eJcv7fB.nSMroQynW1bWAjBj"
+    },
+    {
+      "_id": "t52U0TKel4HksXuv",
+      "name": "+1d on journey rolls in Tribal lands",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Joanites",
+        "level": 1,
+        "active": false,
+        "description": "",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 300,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!GIfeRpdW9eJcv7fB.t52U0TKel4HksXuv"
+    }
+  ],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Joanites",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/factions/joanites.png"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 900,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

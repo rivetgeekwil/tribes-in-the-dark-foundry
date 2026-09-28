@@ -1,0 +1,28 @@
+{
+  "_id": "rvnuhIzYoFjfMLXC",
+  "name": "Divination",
+  "type": "ritual",
+  "img": "systems/titd/ui/items/ritual.svg",
+  "system": {
+    "ritualType": "divination",
+    "eminence": "",
+    "magnitude": 0,
+    "description": "<p>Your rituals can reveal an omen, vision, or portent of the past, present, or future. You can ask a question of the Weaver based on the ritual's magnitude. Magnitude 1 provides a vague answer open to many interpretations. Magnitude 2 provides an indirect answer. Magnitude 3 provides a direct answer. Additional magnitude allows multiple questions to be asked.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!rvnuhIzYoFjfMLXC"
+}

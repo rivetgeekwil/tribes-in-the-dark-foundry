@@ -1,0 +1,28 @@
+{
+  "_id": "o4HzwxcCP46C6Tzc",
+  "name": "Searcher (Doomsayer)",
+  "type": "trait",
+  "img": "systems/titd/ui/factions/ink/doomsayers.png",
+  "system": {
+    "outlook": "doomsayer",
+    "active": false,
+    "description": "<p><b>Potency</b> when Studying to uncover hidden knowledge.</p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 400,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!o4HzwxcCP46C6Tzc"
+}

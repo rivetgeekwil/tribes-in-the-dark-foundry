@@ -1,0 +1,60 @@
+@use "utils/variables" as vars;
+
+@mixin styles {
+  &.clock {
+    .header-button {
+      font-size: 0;
+
+      i {
+        font-size: medium;
+      }
+    }
+
+    .sheet-header {
+      display: block;
+
+      .clock-name {
+        border: none;
+        text-align: center;
+      }
+
+      .clock-img-block {
+        margin: 0 auto;
+        width: 90%;
+
+        .clock-img {
+          border: none;
+          width: 100%;
+          height: auto;
+        }
+      }
+
+      .clock-controls {
+        display: flex;
+        justify-content: center;
+        gap: 14px;
+        margin: 4px 0 8px;
+        font-size: large;
+
+        a {
+          color: vars.$ink;
+          cursor: pointer;
+
+          &:hover {
+            color: vars.$rust;
+            text-shadow: none;
+          }
+        }
+      }
+
+      .clock-info {
+        font-family: vars.$font-secondary;
+        text-align: center;
+
+        .clear-input {
+          max-width: 20px;
+        }
+      }
+    }
+  }
+}

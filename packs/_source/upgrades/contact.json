@@ -1,0 +1,33 @@
+{
+  "_id": "FG3dK7YDwBYK41m7",
+  "name": "Contact",
+  "type": "upgrade",
+  "img": "systems/titd/ui/items/upgrade.svg",
+  "system": {
+    "focus": "community",
+    "key": "",
+    "group": "",
+    "boxes": {
+      "value": 0,
+      "max": 3
+    },
+    "description": "<p>Your Cell has an additional contact. This contact can be from a playbook contact list, the Cell contact list, faction NPCs, or a new NPC. The quality of this contact is equal to your Cell's Community rating. This upgrade can be chosen multiple times. Choosing an additional contact from the Cell contact list does not affect any faction status.</p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 20,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!FG3dK7YDwBYK41m7"
+}

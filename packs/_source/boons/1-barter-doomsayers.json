@@ -1,0 +1,29 @@
+{
+  "_id": "PYzC8Gn1X3eKcqoa",
+  "name": "+1 Barter (Doomsayers)",
+  "type": "boon",
+  "img": "systems/titd/ui/items/boon.svg",
+  "system": {
+    "faction": "Doomsayers",
+    "level": 1,
+    "active": false,
+    "description": "<p>The Cell gains 1 barter.</p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!PYzC8Gn1X3eKcqoa"
+}

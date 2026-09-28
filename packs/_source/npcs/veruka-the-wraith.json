@@ -1,0 +1,52 @@
+{
+  "_id": "IwWepoXVhjAIASsh",
+  "_key": "!actors!IwWepoXVhjAIASsh",
+  "name": "Veruka the Wraith",
+  "type": "npc",
+  "img": "systems/titd/ui/npcs/ink/veruka-the-wraith.png",
+  "system": {
+    "summary": "An ancient ex-Yagan Mordred, Veruka was a child during the Liberation, having been born in the Z'bri Camps. She was Banished by Baba Yaga, after refusing to die when the Fatima said it was her time. She is a powerful Dreamer and knows secrets Baba Yaga had only shared with her before she was Banished. Veruka's portents of the future are accurate more often than not.",
+    "highlights": "Wise, frail, eerie",
+    "category": "fallen",
+    "tribe": "",
+    "outlook": "doomsayer",
+    "faction": "",
+    "affiliation": "",
+    "factions": [
+      {
+        "id": "1FIjhhIoK2d9tj44",
+        "uuid": "Compendium.titd.factions.Actor.1FIjhhIoK2d9tj44",
+        "name": "Doomsayers"
+      }
+    ],
+    "pcs": [],
+    "cells": [],
+    "cellContact": true,
+    "description": "<p>A Cell contact: +1 status with Doomsayers, -1 status with Yagans.</p>"
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Veruka the Wraith",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/npcs/veruka-the-wraith.png"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 3500,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

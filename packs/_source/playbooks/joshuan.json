@@ -1,0 +1,212 @@
+{
+  "_id": "ukQuWfsGV44QgWPb",
+  "name": "Joshuan",
+  "type": "playbook",
+  "img": "systems/titd/ui/playbooks/joshuan.png",
+  "system": {
+    "tribe": "joshuan",
+    "actions": {
+      "fight": 1,
+      "force": 2
+    },
+    "eminences": [
+      "force",
+      "vengeance"
+    ],
+    "backgrounds": [
+      {
+        "name": "Outrunner",
+        "bonuses": "Hunt +1, Lurk +1, Survey +1",
+        "ability": "Outrunner",
+        "description": "Scouts, spies, and far-ranging agents who patrol the Outlands and infiltrate Vimary under false identities. Outrunners are the Tribe's eyes and ears."
+      },
+      {
+        "name": "Lamentor",
+        "bonuses": "Dream +1, Influence +1, Study +1",
+        "ability": "Restless Dead",
+        "description": "Joshuans who tend isolated shrines, recite the names of the dead, and channel what remains of the Tribe's connection to the River of Dream. Lamentors walk the line between rage and grief."
+      },
+      {
+        "name": "Ravager",
+        "bonuses": "Fight +2, Force +1",
+        "ability": "Scarred",
+        "description": "Ravagers are the masked shock troops of the Joshuan Tribe, subjecting themselves to pain to help them channel their rage and anger."
+      },
+      {
+        "name": "Vanguard",
+        "bonuses": "Fight +1, Force +1, Influence +1",
+        "ability": "Vanguard's Discipline",
+        "description": "The warrior-priests and leadership of the Tribe. Vanguards enforce Joshua's principles, lead war councils, and decide who lives and dies."
+      }
+    ],
+    "abilities": [
+      {
+        "id": "oRx9m0CCeiiZVUcx",
+        "uuid": "Compendium.titd.abilities.Item.oRx9m0CCeiiZVUcx",
+        "name": "Not My Time",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "EDiS6CPo0xSCRqTB",
+        "uuid": "Compendium.titd.abilities.Item.EDiS6CPo0xSCRqTB",
+        "name": "Outrunner",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "0kv8YqKmQX7EAgQc",
+        "uuid": "Compendium.titd.abilities.Item.0kv8YqKmQX7EAgQc",
+        "name": "Ravager's Fury",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "UguQYsG0C4ELNRYA",
+        "uuid": "Compendium.titd.abilities.Item.UguQYsG0C4ELNRYA",
+        "name": "Restless Dead",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "TMtPrmqAUqoXBiId",
+        "uuid": "Compendium.titd.abilities.Item.TMtPrmqAUqoXBiId",
+        "name": "Scarred",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "MRJ7upMGXoPCPZfa",
+        "uuid": "Compendium.titd.abilities.Item.MRJ7upMGXoPCPZfa",
+        "name": "Vanguard's Discipline",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "11SwHEQoP3E0wfLR",
+        "uuid": "Compendium.titd.abilities.Item.11SwHEQoP3E0wfLR",
+        "name": "War-Cry",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "zMSBhUmqCIbCR6lJ",
+        "uuid": "Compendium.titd.abilities.Item.zMSBhUmqCIbCR6lJ",
+        "name": "Synthesis",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      }
+    ],
+    "inventory": [
+      {
+        "id": "JTtFf5EyVdbU2PAJ",
+        "uuid": "Compendium.titd.gear.Item.JTtFf5EyVdbU2PAJ",
+        "name": "Fine Bow (Joshuan)",
+        "type": "gear",
+        "title": "gear",
+        "docType": "Item"
+      },
+      {
+        "id": "VnwmdII7NztK4mgt",
+        "uuid": "Compendium.titd.gear.Item.VnwmdII7NztK4mgt",
+        "name": "Fine Signal Horn",
+        "type": "gear",
+        "title": "gear",
+        "docType": "Item"
+      },
+      {
+        "id": "zarpmdwZPnYUHHU2",
+        "uuid": "Compendium.titd.gear.Item.zarpmdwZPnYUHHU2",
+        "name": "Fine Weapon",
+        "type": "gear",
+        "title": "gear",
+        "docType": "Item"
+      },
+      {
+        "id": "dATlrqW48Q1meSoI",
+        "uuid": "Compendium.titd.gear.Item.dATlrqW48Q1meSoI",
+        "name": "Outrunner's Kit",
+        "type": "gear",
+        "title": "gear",
+        "docType": "Item"
+      },
+      {
+        "id": "dCXydzfQcN1HL0mE",
+        "uuid": "Compendium.titd.gear.Item.dCXydzfQcN1HL0mE",
+        "name": "Relic Fragment",
+        "type": "gear",
+        "title": "gear",
+        "docType": "Item"
+      }
+    ],
+    "contacts": [
+      {
+        "id": "ISwuNHQomTV65h3V",
+        "uuid": "Compendium.titd.npcs.Actor.ISwuNHQomTV65h3V",
+        "name": "Erihka the Troubled",
+        "type": "npc",
+        "title": "npc",
+        "docType": "Actor"
+      },
+      {
+        "id": "fDD6X7PjPyjTdngV",
+        "uuid": "Compendium.titd.npcs.Actor.fDD6X7PjPyjTdngV",
+        "name": "John Paxton",
+        "type": "npc",
+        "title": "npc",
+        "docType": "Actor"
+      },
+      {
+        "id": "u9Ripf5PRhVQenZJ",
+        "uuid": "Compendium.titd.npcs.Actor.u9Ripf5PRhVQenZJ",
+        "name": "Jonhur the Chosen",
+        "type": "npc",
+        "title": "npc",
+        "docType": "Actor"
+      },
+      {
+        "id": "lSp0nibEnYjcVL3T",
+        "uuid": "Compendium.titd.npcs.Actor.lSp0nibEnYjcVL3T",
+        "name": "Mek",
+        "type": "npc",
+        "title": "npc",
+        "docType": "Actor"
+      },
+      {
+        "id": "s3PjbG0Gkyy1WnZw",
+        "uuid": "Compendium.titd.npcs.Actor.s3PjbG0Gkyy1WnZw",
+        "name": "Torren",
+        "type": "npc",
+        "title": "npc",
+        "docType": "Actor"
+      }
+    ],
+    "summary": "A scarred warrior and guardian",
+    "exp": "You addressed a challenge with a show of strength or force.",
+    "description": "<p>Joshuan society is built on endurance, duty, and the anticipation of death, all in the name of the lost Fatima, Joshua the Ravager. Yet your Tribe is dying. Born into a self-imposed exile, with Vimary and the Tribes little more than tales told to Joshuan children, the Tribe has lost its way. The Tribe's leaders, the Vanguard, remain bound to the ways of the past. You have left your people behind to join the so-called Eighth Tribe, in the hope that they truly are building the future.</p><p><em>What drew you to the Fallen? Do you see them as the inheritors of Joshua's prophecy, or are you judging that for yourself?</em></p><p><strong>Eminences:</strong> Force governs physical strength, electrical energy, and the overwhelming application of will; when you channel Force, the world bends or breaks. Vengeance lets you turn pain and injustice into action, striking back against those who have wronged you or those you protect. Joshuans are fully Awakened once they join the Fallen, but possess only <b>one</b> of these two Eminences; they gain an Outlook Eminence when they choose an Outlook.</p><p><strong>The Break:</strong> A \"crime\" isn't the only reason a Joshuan may have broken with their people. Instead of a Crime, record a Break: exile, defector, orphaned, refugee, wayfarer, or write in your own.</p><p><strong>XP trigger:</strong> When you play a Joshuan, you earn XP when you address a challenge with a show of strength or force.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 800,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!ukQuWfsGV44QgWPb"
+}

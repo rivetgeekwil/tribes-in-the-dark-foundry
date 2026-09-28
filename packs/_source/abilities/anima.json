@@ -1,0 +1,32 @@
+{
+  "_id": "PHyV7G2zb3xKUft8",
+  "name": "Anima",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/evans.png",
+  "system": {
+    "type": "aspect",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p><b>Evan Aspect.</b> You can accelerate the flow of life within someone, causing bones to knit, flesh to close, and disease to be cured.</p><p>Anima costs <b>4 stress</b> to activate. Its effect happens instantly.</p><p>On a successful Synthesis roll, <b>reduce one instance of harm</b> on a character by one level: fatal harm becomes severe, and severe harm becomes moderate. On a critical success, reduce it by two levels. This includes harm levels on cadres or experts. You cannot use Anima on the same character or cadre more than once per day.</p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 8700,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!PHyV7G2zb3xKUft8"
+}

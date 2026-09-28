@@ -1,0 +1,29 @@
+{
+  "_id": "hsnNaU05Hxpv5vGw",
+  "name": "Learn the Rage Aspect (Children of Lilith)",
+  "type": "boon",
+  "img": "systems/titd/ui/items/boon.svg",
+  "system": {
+    "faction": "Children of Lilith",
+    "level": 2,
+    "active": false,
+    "description": "<p>A Cell member who changes their Outlook to Child of Lilith can spend playbook XP to learn the Rage Aspect. <b>Locked</b> until the Rage Aspect milestone is complete.</p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 504,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!hsnNaU05Hxpv5vGw"
+}

@@ -1,0 +1,32 @@
+{
+  "_id": "CRqIjGvSFSgj4yOb",
+  "name": "Legacy of the Fall",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/keepers.png",
+  "system": {
+    "type": "special",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p>Your extensive studies have granted you profound insights into the World Before and the Fall. You gain <b>potency</b> whenever you study ancient texts and lore to uncover knowledge or artifacts. Additionally, once per downtime phase, gain <b>+1 result level</b> to a long-term project involving historical or technological research.</p><p><em>Which truth about the World Before troubles you most? Do you believe they brought the Fall on themselves? What have you learned that you've chosen not to share?</em></p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 6000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!CRqIjGvSFSgj4yOb"
+}

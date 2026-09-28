@@ -1,0 +1,32 @@
+{
+  "_id": "QQpn1EBIIQRwTCP9",
+  "name": "Mary's Sight",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/marians.png",
+  "system": {
+    "type": "special",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p>Mary saw what others hid. Gain <b>potency</b> when you seek the truth that a person or place is concealing. <b>Push yourself</b> to perceive the spiritual nature of what you examine: corruption, possession, grief, guilt, or grace.</p><p><em>What did you first see that you wished you hadn't?</em></p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 6700,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!QQpn1EBIIQRwTCP9"
+}

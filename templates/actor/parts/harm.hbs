@@ -1,0 +1,48 @@
+<div class="harm">
+  <div class="titd-header harm-header">
+    <h3>{{localize "TITD.Fallen.Harms.Harm"}}</h3>
+    <span class="recovery-title">{{localize "TITD.Fallen.Harms.Recovery"}}</span>
+  </div>
+
+  <div class="harm-table">
+    <div class="harm-level">1</div>
+    <div class="harm-name"><input class="clear-input" name="system.harm.lesser.0" type="text"
+        value="{{system.harm.lesser.[0]}}" placeholder="{{localize 'TITD.Fallen.Harms.Lesser'}}" /></div>
+    <div class="harm-name"><input class="clear-input" name="system.harm.lesser.1" type="text"
+        value="{{system.harm.lesser.[1]}}" /></div>
+    <div class="harm-effect">{{localize "TITD.Fallen.Harms.Effect.Lesser"}}</div>
+    <div class="harm-recovery">
+      <div class="value-step-block" data-value="{{system.recovery.lesser.value}}" data-key="system.recovery.lesser.value">
+        {{#numLoop system.recovery.lesser.max}}<span class="value-step value-box" data-index="{{this}}"></span>{{/numLoop}}
+      </div>
+    </div>
+
+    <div class="harm-level">2</div>
+    <div class="harm-name"><input class="clear-input" name="system.harm.moderate.0" type="text"
+        value="{{system.harm.moderate.[0]}}" placeholder="{{localize 'TITD.Fallen.Harms.Moderate'}}" /></div>
+    <div class="harm-name"><input class="clear-input" name="system.harm.moderate.1" type="text"
+        value="{{system.harm.moderate.[1]}}" /></div>
+    <div class="harm-effect">{{localize "TITD.Fallen.Harms.Effect.Moderate"}}</div>
+    <div class="harm-recovery">
+      <div class="value-step-block" data-value="{{system.recovery.moderate.value}}" data-key="system.recovery.moderate.value">
+        {{#numLoop system.recovery.moderate.max}}<span class="value-step value-box" data-index="{{this}}"></span>{{/numLoop}}
+      </div>
+    </div>
+
+    <div class="harm-level">3</div>
+    <div class="harm-name full-width"><input class="clear-input" name="system.harm.severe" type="text"
+        value="{{system.harm.severe}}" placeholder="{{localize 'TITD.Fallen.Harms.Severe'}}" /></div>
+    <div class="harm-effect">{{localize "TITD.Fallen.Harms.Effect.Severe"}}</div>
+    <div class="harm-recovery">
+      <div class="value-step-block" data-value="{{system.recovery.severe.value}}" data-key="system.recovery.severe.value">
+        {{#numLoop system.recovery.severe.max}}<span class="value-step value-box" data-index="{{this}}"></span>{{/numLoop}}
+      </div>
+    </div>
+
+    <div class="harm-level">4</div>
+    <div class="harm-name full-width"><input class="clear-input" name="system.harm.fatal" type="text"
+        value="{{system.harm.fatal}}" placeholder="{{localize 'TITD.Fallen.Harms.Fatal'}}" /></div>
+    <div class="harm-effect">{{localize "TITD.Fallen.Harms.Effect.Fatal"}}</div>
+    <div class="harm-recovery"></div>
+  </div>
+</div>

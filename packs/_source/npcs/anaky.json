@@ -1,0 +1,52 @@
+{
+  "_id": "zNuS5Dvxr0lwj6Kf",
+  "_key": "!actors!zNuS5Dvxr0lwj6Kf",
+  "name": "Anaky",
+  "type": "npc",
+  "img": "systems/titd/ui/actors/character.svg",
+  "system": {
+    "summary": "One of Dahlia's top Little Tricksters and the leader of the Hidden Caravan, Anaky expertly disguises herself as members of other Tribes to gather secrets. Though invaluable to Dahlia, she doesn't know how to be herself, and possibly even who she truly is.",
+    "highlights": "Flamboyant, cavalier, irreverent",
+    "category": "tribal",
+    "tribe": "dahlian",
+    "outlook": "",
+    "faction": "",
+    "affiliation": "",
+    "factions": [
+      {
+        "id": "MVwcpwQQtiMBOVDS",
+        "uuid": "Compendium.titd.factions.Actor.MVwcpwQQtiMBOVDS",
+        "name": "Dahlians"
+      }
+    ],
+    "pcs": [],
+    "cells": [],
+    "cellContact": false,
+    "description": ""
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Anaky",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/actors/character-token.svg"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 4200,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

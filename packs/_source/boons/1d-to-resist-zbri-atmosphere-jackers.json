@@ -1,0 +1,31 @@
+{
+  "_id": "4jdZfVF6YHvLC6QK",
+  "name": "+1d to resist Z'bri Atmosphere (Jackers)",
+  "type": "boon",
+  "img": "systems/titd/ui/items/boon.svg",
+  "system": {
+    "faction": "Jackers",
+    "level": 2,
+    "active": false,
+    "description": "",
+    "variants": {
+      "challenge": "<p>+1d to push to reduce consequences from Z'bri Atmosphere</p>"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 304,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!4jdZfVF6YHvLC6QK"
+}

@@ -1,0 +1,34 @@
+{
+  "_id": "g5srfhiTDQhtmIGW",
+  "name": "Fleshcrafter",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/yagans.png",
+  "system": {
+    "type": "special",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p>Once per quest or downtime phase, you can tend to another character's wounds and they can <b>mark a recovery tick</b>. You may study corpses (human, animal, or otherwise) to gather information.</p><p><em>How did you learn to mend the body: was it passed down, self-taught, or something darker? Do you see your work as a gift or a burden?</em></p>",
+    "variants": {
+      "downtime": "<p>You can perform as an <b>Expert (Healer)</b> during downtime, with quality equal to your Craft rating. You may study corpses to Gather Information.</p><p><em>How did you learn to mend the body: was it passed down, self-taught, or something darker? Do you see your work as a gift or a burden?</em></p>"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 4400,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!g5srfhiTDQhtmIGW"
+}

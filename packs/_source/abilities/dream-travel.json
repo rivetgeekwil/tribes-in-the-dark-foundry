@@ -1,0 +1,32 @@
+{
+  "_id": "JRrx9lEXJTy5keQk",
+  "name": "Dream Travel",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/yagans.png",
+  "system": {
+    "type": "aspect",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p><b>Yagan Aspect.</b> When you enter a dreaming state—either asleep or in a trance—your spirit can leave your body and move freely in the River of Dream. Your spirit can perceive the real world for a stone's throw away from your physical body in all directions, or travel through the River of Dream and interact with it. You can also possess small animals such as rats, cats, or birds, allowing you to move about the real world and perceive it through the animal's senses.</p><p>Dream Travel costs <b>2 stress</b> to activate and lasts for a scene. You must be asleep or in a trance, and in an environment that would allow you to remain that way; Dream Travel cannot be performed in a noisy or chaotic environment. Your body is completely vulnerable while your spirit is outside of it; your heart beats and you breathe, albeit very slowly, but your physical form cannot take any action until your spirit returns.</p><p>To awaken, your spirit must find its way back into your body. If your spirit becomes lost or is unable to return, your body will die of starvation or dehydration. Using Dream Travel while sleeping is not restful, which accounts for the stress cost.</p><p>On a successful Synthesis roll, your spirit departs your body. For an additional stress cost, you can do the following:</p><ul><li><b>+0 stress:</b> Move about and observe the physical world within the immediate area (a stone's throw).</li><li><b>+1 stress:</b> Enter another's Dream orb or leave your body to freely travel the River of Dream. Leaving a Dream orb does not cost additional stress.</li><li><b>+2 stress:</b> Possess an animal. When possessing an animal, you perceive the world through its senses and control its physical actions. You have to spend stress to leave the animal's body just like your own.</li><li><b>+3 stress:</b> Travel to the Shores.</li><li><b>+4 stress:</b> Travel to the Fold. Doing so requires knowing one of the hidden paths to reach it.</li></ul><p>Multiple actions can be taken while you are Dream Traveling—you just have to pay the stress. For example, you can enter the River of Dream, travel through it, and then possess an animal, by paying a total of 3 additional stress. To re-enter the River of Dream to return to your body, you have to pay 1 more stress.</p><p><b>Taking action in the River of Dream:</b> Projecting one's spirit into the River of Dream is neither like Dreaming nor physically entering the River. You can use Synthesis normally but without any bonus to Synthesis rolls. You can change your appearance or manifest weapons or items by making an appropriate action roll (for example, a Craft roll to manifest a sword and shield, and a Fight roll to use them). Any harm you take while in spirit form is very real, and you will have it when you awaken. If you possess an animal and the animal is harmed, you will take psychic harm of a level equivalent to the animal's physical injury (e.g., if the animal loses a leg, you will take severe harm, and if the animal is killed, you will take fatal harm). You cannot resist the animal's injury, but can resist the psychic harm you take.</p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 10200,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!JRrx9lEXJTy5keQk"
+}

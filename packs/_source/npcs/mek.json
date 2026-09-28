@@ -1,0 +1,52 @@
+{
+  "_id": "lSp0nibEnYjcVL3T",
+  "_key": "!actors!lSp0nibEnYjcVL3T",
+  "name": "Mek",
+  "type": "npc",
+  "img": "systems/titd/ui/npcs/ink/mek.png",
+  "system": {
+    "summary": "Considered by many to be the leader of the Jackers, Mek is a formidable ex-Joanite who often leads raids into the Serf lands or north of Vimary.",
+    "highlights": "Determined, stoic, honorable",
+    "category": "fallen",
+    "tribe": "",
+    "outlook": "jacker",
+    "faction": "",
+    "affiliation": "",
+    "factions": [
+      {
+        "id": "oclAce7ZFArev1Qy",
+        "uuid": "Compendium.titd.factions.Actor.oclAce7ZFArev1Qy",
+        "name": "Jackers"
+      }
+    ],
+    "pcs": [],
+    "cells": [],
+    "cellContact": true,
+    "description": "<p>A Cell contact (Mek the Jacker): +1 status with Jackers, -1 status with Joanites.</p>"
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Mek",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/npcs/mek.png"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 2000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "_id": "DyV4RgqHDMUii5zb",
+  "_key": "!actors!DyV4RgqHDMUii5zb",
+  "name": "Barber",
+  "type": "npc",
+  "img": "systems/titd/ui/actors/character.svg",
+  "system": {
+    "summary": "An imposing former Dahlian, Barber runs Junks, part tavern and part boarding house. Barber is unusual in two notable ways. First, he has no known affiliation with any Outlook. Second, he takes in all newcomers, no questions asked. They are welcome to stay as long as they need, provided they earn their keep working around Junks, answer any question Barber asks truthfully, and perform one favor Barber asks of them, no matter what it is or when he asks it. Barber considers anybody under his roof to be under his protection, and Junks is considered neutral ground by nearly all Fallen. It's a poorly kept secret that Barber keeps a relic shotgun under the bar for when someone decides to press the issue.",
+    "highlights": "",
+    "category": "fallen",
+    "tribe": "",
+    "outlook": "",
+    "faction": "",
+    "affiliation": "",
+    "factions": [],
+    "pcs": [],
+    "cells": [],
+    "cellContact": true,
+    "description": "<p>A Cell contact: +1 status with Lightbringers, -1 status with Herites.</p>"
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Barber",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/actors/character-token.svg"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 1100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "_id": "LYamXz0YR7wJDp1o",
+  "name": "Dream Warrior",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/joanites.png",
+  "system": {
+    "type": "special",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p>You can infuse your hands and weapons with Synthesis. As a result, you gain <b>potency in combat vs. spirits</b> and can grapple with spirits to restrain and capture them.</p><p><em>When you imbue yourself with Dream, how do you do it? What does it look like?</em></p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 2500,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!LYamXz0YR7wJDp1o"
+}

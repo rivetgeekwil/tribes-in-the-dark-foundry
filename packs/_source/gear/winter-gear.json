@@ -1,0 +1,35 @@
+{
+  "_id": "T0VjerQDgPaaj30F",
+  "name": "Winter Gear",
+  "type": "gear",
+  "img": "systems/titd/ui/gear/gear.svg",
+  "system": {
+    "type": "basic",
+    "category": "gear",
+    "fine": false,
+    "loadout": 2,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "equipped": false,
+    "broken": false,
+    "description": "<p>Furs, fur-lined gloves and boots, face-covering with eye protection, and snowshoes. Provides protection even in sub-freezing temperatures.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 600,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!T0VjerQDgPaaj30F"
+}

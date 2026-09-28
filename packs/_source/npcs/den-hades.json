@@ -1,0 +1,46 @@
+{
+  "_id": "hZhhVWs8kFVhHEJ4",
+  "_key": "!actors!hZhhVWs8kFVhHEJ4",
+  "name": "Den-Hades",
+  "type": "npc",
+  "img": "systems/titd/ui/npcs/ink/den-hades.png",
+  "system": {
+    "summary": "Den-Hades is Halos' lover. Nobody knows where she came from or what her crimes were—Halos may not even know. She actively seeks out newly Fallen to teach about Dreaming and Synthesis, and Fallen pursuing enlightenment often come to her. She is extremely abusive to her students. Frequently, she can be found at the Doomsayer Temple, ranting and raving about the prophecies that she says fill her head. Like Halos, Den-Hades suffers from several congenital deformities, but they are not as evident as his and do not seem to hinder her.",
+    "highlights": "Angry, haunted, crude",
+    "category": "other",
+    "tribe": "",
+    "outlook": "",
+    "faction": "Guides",
+    "affiliation": "",
+    "factions": [],
+    "pcs": [],
+    "cells": [],
+    "cellContact": true,
+    "description": "<p>A Cell contact: +1 status with Doomsayers, -1 status with Yagans.</p>"
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Den-Hades",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/npcs/den-hades.png"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 3600,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

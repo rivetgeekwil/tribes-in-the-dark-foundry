@@ -1,0 +1,34 @@
+{
+  "_id": "MRJ7upMGXoPCPZfa",
+  "name": "Vanguard's Discipline",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/joshuans.png",
+  "system": {
+    "type": "special",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p>You may expend your <b>special armor</b> to resist a consequence resulting from fear, despair, or emotional manipulation, or push yourself when leading others in a dangerous situation. When you lead a group <b>Fight or Force</b> action, take <b>one less stress</b> for each character that rolled a 1-3.</p><p><em>What would Joshua demand of you in this moment? Is your discipline a shield or a cage?</em></p>",
+    "variants": {
+      "challenge": "<p>You may expend your <b>special armor</b> to push to reduce a consequence resulting from fear, despair, or emotional manipulation, or to push yourself when leading others in a dangerous situation. When you lead a group Fight or Force action, take <b>one less Stress</b> for each teammate who assigns a 1-3 to their challenge.</p><p><em>What would Joshua demand of you in this moment? Is your discipline a shield or a cage?</em></p>"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 5600,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!MRJ7upMGXoPCPZfa"
+}

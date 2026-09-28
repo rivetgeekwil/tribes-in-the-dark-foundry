@@ -1,0 +1,32 @@
+{
+  "_id": "GThu8pMCcQ2MdPgX",
+  "name": "Treason",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/magdalites.png",
+  "system": {
+    "type": "aspect",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p><b>Magdalite Aspect.</b> You can read a target's secrets, weaknesses, and desires: a bad hip, the fear of Banishment, the name of someone they are protecting. The only thing gained is knowledge.</p><p>Treason costs <b>3 stress</b> to activate; it lasts long enough to gain the information.</p><p>A successful Synthesis roll acts as a <b>Gather Information</b> roll, except the questions that can be asked are any of the target's meaningful secrets, weaknesses, or hidden desires—physical, psychological, or circumstantial.</p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 9700,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!GThu8pMCcQ2MdPgX"
+}

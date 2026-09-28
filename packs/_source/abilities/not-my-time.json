@@ -1,0 +1,34 @@
+{
+  "_id": "oRx9m0CCeiiZVUcx",
+  "name": "Not My Time",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/joshuans.png",
+  "system": {
+    "type": "special",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p>You have seen the vision of your death, and this isn't it. When you make a <b>desperate action using Fight or Hunt</b>, you can mark <b>special armor</b> to push yourself instead of taking stress. If you use this ability when the fictional circumstances actually match your death vision, your action automatically has <b>great effect</b> (even if it would have had no effect). However, on any roll less than a 6, you take <b>fatal (level 4) harm</b>.</p><p><em>What was your death vision? How do you know when a fight is yours to win? Is it a feeling in your gut, a stillness in your mind, or do you see the vision flickering at the edges of your sight?</em></p>",
+    "variants": {
+      "challenge": "<p>When you face a desperate challenge using Fight or Hunt, mark <b>special armor</b> to push yourself. If the fictional circumstances match your death vision, your action automatically has <b>great effect</b>—even if it would have had none—but if you assign any result lower than a 6 to that challenge, you take <b>fatal (level 4) Harm</b>.</p><p><em>What was your death vision? How do you know when a fight is yours to win? Is it a feeling in your gut, a stillness in your mind, or do you see the vision flickering at the edges of your sight?</em></p>"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 5100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!oRx9m0CCeiiZVUcx"
+}

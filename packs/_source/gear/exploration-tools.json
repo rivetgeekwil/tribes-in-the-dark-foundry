@@ -1,0 +1,35 @@
+{
+  "_id": "Gqg53B7WaprwoOWU",
+  "name": "Exploration Tools",
+  "type": "gear",
+  "img": "systems/titd/ui/gear/tool.svg",
+  "system": {
+    "type": "basic",
+    "category": "tool",
+    "fine": false,
+    "loadout": 2,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "equipped": false,
+    "broken": false,
+    "description": "<p>Heavy rope, pitons, heavy mallet, pry bar, torches, a fire axe or a machete.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 900,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!Gqg53B7WaprwoOWU"
+}

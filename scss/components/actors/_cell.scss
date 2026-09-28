@@ -1,0 +1,421 @@
+@use "utils/variables" as vars;
+
+@mixin styles {
+  &.cell {
+    min-width: 860px;
+
+    .sheet-header {
+      row-gap: 5px;
+      margin-bottom: vars.$padding-md;
+
+      .img-block {
+        font-family: vars.$font-secondary;
+
+        .profile-img {
+          border: none;
+          width: 100%;
+          height: auto;
+          max-height: 160px;
+          object-fit: cover;
+
+          &.no-img {
+            display: block;
+            opacity: 0;
+            outline: 1px dashed vars.$grey;
+            outline-offset: -1px;
+            height: 100px;
+            cursor: pointer;
+
+            &:hover {
+              opacity: 1;
+            }
+          }
+        }
+
+        .tier-block {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          border-top: vars.$border-hard;
+          padding-top: 3px;
+
+          .tier {
+            display: flex;
+            gap: vars.$padding-sm;
+            align-items: center;
+          }
+        }
+
+        .resources {
+          margin-top: 3px;
+
+          .resource-boxes {
+            display: flex;
+            gap: 4px;
+            padding: 4px 0;
+
+            .resource-box {
+              display: inline-block;
+              cursor: pointer;
+              border: 1px solid vars.$ink;
+              background: vars.$bone-light;
+              width: 16px;
+              height: 16px;
+            }
+
+            .resource-box.active {
+              background: vars.$ink;
+            }
+          }
+
+          .barter {
+            display: flex;
+            gap: 5px;
+            align-items: center;
+
+            input {
+              border-bottom: vars.$border;
+            }
+          }
+        }
+      }
+
+      .header-fields {
+        font-family: vars.$font-secondary;
+
+        .cell-name {
+          margin: 0;
+          border-bottom: vars.$border-hard;
+
+          input {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            font-size: x-large;
+          }
+        }
+
+        .brief-info {
+          margin: 5px 0;
+
+          .prop {
+            display: block;
+
+            .prop-label {
+              display: block;
+              font-size: small;
+              color: vars.$grey;
+            }
+
+            .prop-input {
+              width: 100%;
+              padding: 0;
+            }
+          }
+        }
+
+        .sanctuary-desc {
+          .prop-label {
+            font-size: small;
+            color: vars.$grey;
+          }
+
+          input {
+            border-bottom: vars.$border;
+          }
+        }
+
+        .members {
+          margin-top: vars.$padding-sm;
+
+          .item-header {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+
+            .item-control {
+              margin: 0 3px;
+            }
+          }
+
+          .member-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: vars.$padding-md;
+            margin: 0;
+            padding: 3px;
+            list-style: none;
+            font-size: small;
+
+            .item {
+              display: flex;
+              align-items: center;
+              gap: 3px;
+              margin: 0;
+              padding: 0;
+              border: none;
+              background: none;
+
+              .item-name {
+                font-weight: bold;
+              }
+
+              .actor-delete {
+                font-size: x-small;
+                opacity: 0.6;
+
+                &:hover {
+                  opacity: 1;
+                }
+              }
+            }
+
+            .hint {
+              font-style: italic;
+              color: vars.$grey;
+            }
+          }
+        }
+
+        .outlook-tiers {
+          margin-top: vars.$padding-sm;
+
+          .outlook-tier-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: vars.$padding-md;
+            padding: 3px;
+            font-size: small;
+
+            .load-outlooks {
+              font-style: italic;
+            }
+          }
+        }
+      }
+    }
+
+    .sheet-body {
+      .focuses {
+        .focus {
+          background: vars.$dark-paper;
+          padding: 0 0 5px 0;
+
+          .focus-rating {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 5px;
+
+            .boxes-count {
+              font-size: small;
+              font-family: vars.$font-primary;
+              color: vars.$grey;
+            }
+
+            .boxes-count.over {
+              color: vars.$rust;
+              font-weight: bold;
+            }
+          }
+
+          .upgrades {
+            padding: 0 5px;
+
+            .item-header {
+              height: 14px;
+            }
+
+            .upgrade-group {
+              margin: 4px 0 2px;
+              font-size: small;
+              font-weight: bold;
+              border-bottom: vars.$border;
+            }
+
+            .item.grouped .item-description {
+              padding-left: 8px;
+            }
+
+            .item {
+              margin-bottom: 3px;
+
+              .item-description {
+                display: flex;
+                gap: 5px;
+                align-items: center;
+                font-size: small;
+              }
+
+              .upgrade-boxes {
+                display: inline-flex;
+                gap: 2px;
+
+                .value-box {
+                  width: 11px;
+                  height: 11px;
+                }
+              }
+            }
+          }
+        }
+      }
+
+      .cadres-container {
+        .members,
+        .contacts {
+          .item-header {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+
+            .item-control {
+              margin: 0 3px;
+            }
+          }
+
+          .hint {
+            font-size: small;
+            font-style: italic;
+            color: vars.$grey;
+            padding: 2px 4px;
+          }
+        }
+
+        .cadres .item-name {
+          font-weight: bold;
+        }
+
+        .condition {
+          font-style: italic;
+          font-size: small;
+        }
+      }
+
+      .assets-tab .assets,
+      .entanglements-tab .entanglements {
+        .assets-header {
+          display: flex;
+          align-items: center;
+          gap: 4px;
+
+          .item-control {
+            margin: 0 3px;
+          }
+        }
+
+        .hint {
+          padding: 2px 4px;
+          font-size: small;
+          font-style: italic;
+          color: vars.$grey;
+        }
+
+        .asset-table {
+          display: grid;
+          grid-template-columns: 1fr 120px 60px 110px 1fr 24px;
+
+          &.entanglement-table {
+            grid-template-columns: 1fr 120px 50px 190px 1fr 24px;
+          }
+          align-items: center;
+          gap: 2px 6px;
+          font-size: small;
+
+          .asset-head {
+            padding-bottom: 2px;
+            border-bottom: vars.$border;
+            font-weight: bold;
+            color: vars.$grey;
+          }
+
+          .asset-cell {
+            display: flex;
+            align-items: center;
+            min-width: 0;
+
+            input,
+            select {
+              width: 100%;
+              font-size: small;
+            }
+
+            .asset-quality {
+              text-align: center;
+            }
+
+            span.asset-quality.derived {
+              width: 100%;
+              font-weight: bold;
+            }
+
+            .asset-delete {
+              opacity: 0.6;
+
+              &:hover {
+                opacity: 1;
+              }
+            }
+          }
+
+          .supply-block {
+            display: inline-flex;
+            align-items: center;
+            gap: 2px;
+
+            &.full .supply-step.active {
+              background: vars.$rust;
+              border-color: vars.$rust;
+            }
+
+            .asset-supply-clear,
+            .entanglement-clear {
+              margin-right: 3px;
+              font-size: x-small;
+              opacity: 0.5;
+
+              &:hover {
+                opacity: 1;
+              }
+            }
+
+            .supply-step {
+              display: inline-block;
+              cursor: pointer;
+              border: 1px solid vars.$ink;
+              background: vars.$bone-light;
+              width: 12px;
+              height: 12px;
+
+              &.active {
+                background: vars.$ink;
+              }
+            }
+          }
+        }
+      }
+
+      .factions-toolbar {
+        margin-bottom: vars.$padding-sm;
+        text-align: right;
+        font-size: small;
+      }
+
+      .related-faction {
+        .item.outlook .item-name::after {
+          margin-left: 4px;
+          content: "\2605";
+          font-size: x-small;
+        }
+      }
+
+      .cell-notes .goals {
+        margin-bottom: vars.$padding-md;
+
+        .item-description {
+          padding-top: vars.$padding-sm;
+        }
+      }
+    }
+  }
+}

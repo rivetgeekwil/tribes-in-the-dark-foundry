@@ -1,0 +1,34 @@
+{
+  "_id": "3XhXpzLFVSrSIheD",
+  "name": "Guile",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/dahlians.png",
+  "system": {
+    "type": "special",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p>You can expend your <b>special armor</b> to resist a complication from being deceived, or push yourself to deceive someone.</p><p><em>Are you a natural liar, or do you just know how to twist the truth? How do you spot when someone is trying to turn the tables on you?</em></p>",
+    "variants": {
+      "challenge": "<p>You can expend your <b>special armor</b> to push to resist a complication from being deceived or to deceive someone.</p><p><em>Are you a natural liar, or do you just know how to twist the truth? How do you spot when someone is trying to turn the tables on you?</em></p>"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 1100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!3XhXpzLFVSrSIheD"
+}

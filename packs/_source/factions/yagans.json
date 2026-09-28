@@ -1,0 +1,180 @@
+{
+  "_id": "C7AVn80tl4lAEtF2",
+  "_key": "!actors!C7AVn80tl4lAEtF2",
+  "name": "Yagans",
+  "type": "faction",
+  "img": "systems/titd/ui/factions/ink/yagans.png",
+  "system": {
+    "tier": {
+      "value": 3,
+      "max": 6
+    },
+    "hold": "strong",
+    "type": "tribe",
+    "summary": "The Tribe of Baba Yaga the Crone: adepts of death and spirit, keepers of the Tribes' spiritual heritage",
+    "status": 0,
+    "favor": {
+      "value": 0,
+      "max": 9
+    },
+    "isOutlook": false,
+    "countsForCellTier": true,
+    "tracks": [],
+    "requires": "",
+    "advancement": {
+      "tier1": 0,
+      "tier2": 0,
+      "tier3": 0,
+      "tier4": 0
+    },
+    "territory": {
+      "value": "",
+      "show": false
+    },
+    "assets": {
+      "value": "",
+      "show": false
+    },
+    "quirks": {
+      "value": "",
+      "show": false
+    },
+    "members": [
+      {
+        "id": "bPS9pvR4mYAnMXDJ",
+        "uuid": "Compendium.titd.npcs.Actor.bPS9pvR4mYAnMXDJ",
+        "name": "Faust Verkin",
+        "show": false
+      },
+      {
+        "id": "CL5NhU5jIEJiHSmp",
+        "uuid": "Compendium.titd.npcs.Actor.CL5NhU5jIEJiHSmp",
+        "name": "Grandm're D'cembre",
+        "show": false
+      },
+      {
+        "id": "Q5toV8tDcZIpJ1vY",
+        "uuid": "Compendium.titd.npcs.Actor.Q5toV8tDcZIpJ1vY",
+        "name": "Sarah Verkin",
+        "show": false
+      }
+    ],
+    "relatedFactions": [],
+    "goals": [],
+    "situation": "",
+    "description": "<p>The Tribe of Baba Yaga the Crone are the keepers of the Seven Tribes' spiritual heritage. Adepts of death and spirit, Yagans perform death rites for all Tribals so that Baba Yaga can guide their souls through the Fold. Holding Eminence over Fate and Death, they are respected for their wisdom and feared for their demeanor.</p>"
+  },
+  "items": [
+    {
+      "_id": "nB16KbqHW0uJaOiR",
+      "name": "+1d using Synthesis, once per session",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Yagans",
+        "level": 1,
+        "active": false,
+        "description": "",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!C7AVn80tl4lAEtF2.nB16KbqHW0uJaOiR"
+    },
+    {
+      "_id": "LTLyRqCXEz5WiJtc",
+      "name": "Barter equal to Cell tier +1",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Yagans",
+        "level": 1,
+        "active": false,
+        "description": "",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 200,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!C7AVn80tl4lAEtF2.LTLyRqCXEz5WiJtc"
+    },
+    {
+      "_id": "waDJGGO22gdWyGch",
+      "name": "+1 Dream when navigating the River of Dream",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Yagans",
+        "level": 1,
+        "active": false,
+        "description": "",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 300,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!C7AVn80tl4lAEtF2.waDJGGO22gdWyGch"
+    }
+  ],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Yagans",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/factions/yagans.png"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 1200,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "_id": "UME3tQpQwoyhlYG2",
+  "name": "Prescience",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/terashebans.png",
+  "system": {
+    "type": "special",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p>You can <b>assist a Cell member or ally without incurring stress</b> twice per quest. Describe how you were able to anticipate that the other PC would need assistance.</p><p><em>How do you always seem to know what's coming? Is it intuition, pattern recognition, or something else?</em></p>",
+    "variants": {
+      "challenge": "<p>You excel at making last-minute adjustments to plans. Twice per quest, describe how your foresight adds <b>+1d to a teammate's roll</b>, or invoke a flashback without paying Stress.</p><p><em>How do you always seem to know what's coming? Is it intuition, pattern recognition, or something else?</em></p>"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 4200,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!UME3tQpQwoyhlYG2"
+}

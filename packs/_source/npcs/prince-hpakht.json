@@ -1,0 +1,52 @@
+{
+  "_id": "hva0tDZps4nPrb8D",
+  "_key": "!actors!hva0tDZps4nPrb8D",
+  "name": "Prince H'pakht",
+  "type": "npc",
+  "img": "systems/titd/ui/actors/character.svg",
+  "system": {
+    "summary": "One of the first Z'bri to cross the Fold, H'pakht became The City Heiypacht during the Fall, engulfing millions of human minds. While it joined the Flemis Collective during the Camps, when the Rakh Flemis split from the Skkr after the Liberation, H'pakht went its own way, hiding underground. They have been waiting ever since for the opportunity to inhabit a single human body, convinced that this will let them truly know The Seed.",
+    "highlights": "Eerily friendly, condescending, obsessed with the past",
+    "category": "other",
+    "tribe": "",
+    "outlook": "",
+    "faction": "House Flemis",
+    "affiliation": "",
+    "factions": [
+      {
+        "id": "vikm54Nt0lIhAQFU",
+        "uuid": "Compendium.titd.factions.Actor.vikm54Nt0lIhAQFU",
+        "name": "House Flemis"
+      }
+    ],
+    "pcs": [],
+    "cells": [],
+    "cellContact": false,
+    "description": ""
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Prince H'pakht",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/actors/character-token.svg"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 6600,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

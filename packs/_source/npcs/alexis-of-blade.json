@@ -1,0 +1,52 @@
+{
+  "_id": "OrB2HJ8VOwytYOFk",
+  "_key": "!actors!OrB2HJ8VOwytYOFk",
+  "name": "Alexis of Blade",
+  "type": "npc",
+  "img": "systems/titd/ui/npcs/ink/alexis-of-blade.png",
+  "system": {
+    "summary": "A former Magdalite, Alexis has not formally joined any Cell. Instead, she goes wherever the action is. She is close friends with the Lightbringers Altara Ven and Evangel Black.",
+    "highlights": "Alluring, impulsive, stubborn",
+    "category": "fallen",
+    "tribe": "",
+    "outlook": "jacker",
+    "faction": "",
+    "affiliation": "",
+    "factions": [
+      {
+        "id": "oclAce7ZFArev1Qy",
+        "uuid": "Compendium.titd.factions.Actor.oclAce7ZFArev1Qy",
+        "name": "Jackers"
+      }
+    ],
+    "pcs": [],
+    "cells": [],
+    "cellContact": true,
+    "description": "<p>A Cell contact: +1 status with Jackers, -1 status with Herites.</p>"
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Alexis of Blade",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/npcs/alexis-of-blade.png"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 2100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "_id": "De300W0myRWqD0fe",
+  "name": "Divination",
+  "type": "upgrade",
+  "img": "systems/titd/ui/items/upgrade.svg",
+  "system": {
+    "focus": "vision",
+    "key": "",
+    "group": "Rituals",
+    "boxes": {
+      "value": 0,
+      "max": 1
+    },
+    "description": "<p>Your rituals can reveal an omen, vision, or portent of the past, present, or future. You can ask a question of the Weaver based on the ritual's magnitude. Magnitude 1 provides a vague answer open to many interpretations. Magnitude 2 provides an indirect answer. Magnitude 3 provides a direct answer. Additional magnitude allows multiple questions to be asked.</p><p>Each ritual type costs one upgrade. The Cell knows a number of rituals of that type equal to its Vision Focus.</p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 30,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!De300W0myRWqD0fe"
+}

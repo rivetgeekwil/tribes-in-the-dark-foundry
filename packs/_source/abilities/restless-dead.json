@@ -1,0 +1,34 @@
+{
+  "_id": "UguQYsG0C4ELNRYA",
+  "name": "Restless Dead",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/joshuans.png",
+  "system": {
+    "type": "special",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p>Baba Yaga has forsaken the Joshuan dead, and they wander as restless spirits unless put to rest. You can sense their presence and communicate with them. When you Dream to contact or perceive restless Joshuan spirits, you gain <b>+1d and increased effect</b>. You can <b>push yourself</b> to put a spirit to rest.</p><p><em>Which of the restless dead do you recognize? What do they ask of you that you cannot give?</em></p>",
+    "variants": {
+      "challenge": "<p>You can sense the presence of restless Joshuan spirits and communicate with them. When you Dream to contact or perceive them, take <b>+1d to your challenge roll</b> and gain <b>increased effect</b>. You can push yourself to put a spirit to rest.</p><p><em>Which of the restless dead do you recognize? What do they ask of you that you cannot give?</em></p>"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 5400,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!UguQYsG0C4ELNRYA"
+}

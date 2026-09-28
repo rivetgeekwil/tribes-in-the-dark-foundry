@@ -1,0 +1,35 @@
+{
+  "_id": "qqmVjC95fHTlZR0Q",
+  "name": "Compass & Maps (Keeper)",
+  "type": "gear",
+  "img": "systems/titd/ui/gear/gear.svg",
+  "system": {
+    "type": "playbook",
+    "category": "gear",
+    "fine": false,
+    "loadout": 1,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "equipped": false,
+    "broken": false,
+    "description": "<p><em>Keeper basic gear.</em> Maps of the Rust Wastes; Vimary and the nearby Outlands; locations of Keeper outposts; your local area with boltholes and caches marked with your notes.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 6500,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!qqmVjC95fHTlZR0Q"
+}

@@ -1,0 +1,451 @@
+{
+  "_id": "2IH5ABN7PJDGchd7",
+  "_key": "!actors!2IH5ABN7PJDGchd7",
+  "name": "Children of Lilith",
+  "type": "faction",
+  "img": "systems/titd/ui/factions/ink/children-of-lilith.png",
+  "system": {
+    "tier": {
+      "value": 0,
+      "max": 3
+    },
+    "hold": "strong",
+    "type": "outlook",
+    "summary": "Philosopher-warriors of the Fifth Outlook, sworn to Lilith the Liberator, the destruction of the Z'bri, and a Fallen nation",
+    "status": 0,
+    "favor": {
+      "value": 0,
+      "max": 9
+    },
+    "isOutlook": true,
+    "countsForCellTier": false,
+    "tracks": [
+      4,
+      6,
+      8
+    ],
+    "requires": "childrenOfLilith",
+    "advancement": {
+      "tier1": 0,
+      "tier2": 0,
+      "tier3": 0,
+      "tier4": 0
+    },
+    "territory": {
+      "value": "",
+      "show": false
+    },
+    "assets": {
+      "value": "",
+      "show": false
+    },
+    "quirks": {
+      "value": "",
+      "show": false
+    },
+    "members": [
+      {
+        "id": "yehw83bGiCDuRSfh",
+        "uuid": "Compendium.titd.npcs.Actor.yehw83bGiCDuRSfh",
+        "name": "Lilith the Liberator",
+        "show": false
+      },
+      {
+        "id": "JGPJCZ438iyEcqku",
+        "uuid": "Compendium.titd.npcs.Actor.JGPJCZ438iyEcqku",
+        "name": "Ardatli Macque",
+        "show": false
+      },
+      {
+        "id": "N9I04MMCAyG5LswT",
+        "uuid": "Compendium.titd.npcs.Actor.N9I04MMCAyG5LswT",
+        "name": "Cerah",
+        "show": false
+      },
+      {
+        "id": "Q7Hq9HXpJ3ffGGCv",
+        "uuid": "Compendium.titd.npcs.Actor.Q7Hq9HXpJ3ffGGCv",
+        "name": "Kallisti the Fair",
+        "show": false
+      }
+    ],
+    "relatedFactions": [],
+    "goals": [],
+    "situation": "",
+    "description": "<p>The Children of Lilith are a fifth Outlook among the Fallen—philosopher-warriors who claim a lost Joshuan Eminence and swear an oath to destroy the Z'bri and build the Eighth Tribe into a nation of their own. They carry Joshua's fury in their hearts and the promise of the Fatima Lilith in their souls.</p><p><b>Starting Tier:</b> 0. <b>Locations:</b> Hom, Haven. <b>Allies:</b> Sympathetic Jacker Cells, Joanite defectors, Lightbringers. <b>Enemies:</b> Evans, Herites, Shebans, Yagans, Z'bri. <b>Eminences:</b> Force or Vengeance.</p><h3>How the Children Come to Be</h3><p>Choose the origin that best serves your cycle, or blend several. <b>A Gift from the Trickster:</b> Lilith is Dahlia's handiwork, woven from relics of Joshua with potent Synthesis as a lesson for the Fallen; Dahlia did not anticipate how much of Joshua remained, nor that his lingering spirit would take root and grow a will of its own. <b>A True Daughter:</b> Lilith is exactly who she says she is, the daughter of Joshua, the first new Fatima born since Agnes, and her arrival is a potential schism that could make or break the Eighth Tribe. <b>A Z'bri Deception:</b> Lilith is a Z'bri construct powered by a heartstone and animated with Old Arts subtle enough to read as Synthesis; the Crusade against the Z'bri is itself a Z'bri plot. <b>A Movement Without a Messiah:</b> there is no Lilith; the Children are a movement stitched together from visions, prophecies, Jacker fury, and Lightbringer hunger for a cause, and Joshua's daughter is a symbol of the Fallen's refusal to bend the knee.</p><h3>Faction Advancement</h3><p>The Children's advancement is shorter and caps at Tier III: Tier I is 4 segments, Tier II 6, Tier III 8. After Lilith's reign is over, the Children remain cohesive but stop growing. Their Tier does not count toward the overall Fallen faction Tier, is not a factor in determining Cell Tier, and the Children do not need to advance to move the Fallen forward as a whole. If Lilith endures, the Weaver may raise the Tier maximum to IV from the sheet settings.</p><p><b>Milestones</b> are goal clocks filled by events in the fiction; completing one adds 2 ticks to the Outlook's advancement track.</p><ul><li><b>Founding the Outlook (4 segments).</b> Until complete, the Outlook does not exist. Once finished, new characters can choose Child of Lilith, and existing characters can change to it when they fill their playbook XP track.</li><li><b>The Rage Aspect (4 segments).</b> The Rage Aspect manifests among the Children. It can be taught by a Child who knows it, using the standard rules for learning Aspects, or selected as a faction boon.</li><li><b>Raids into Hl'kar (4 segments).</b> Can be reached multiple times, once per successful raid. Each raid automatically advances the Reckoning clock.</li><li><b>Raising Haven (4 segments).</b> Lilith raises Haven from the Great River, or the Children claim and fortify a place of their own. Cells that include a Child of Lilith can then relocate their sanctuary to Haven.</li><li><b>The Forge (4 segments).</b> A forge is established that can shape Lilithian weapons—fine weapons with potency against Z'bri.</li></ul><p><b>Haven</b> is a strip of submerged land in the Great River between Hom and the Outlands that Lilith is capable of raising (or, without her, the Children may raise using Synthesis and the Eminence of Force). It provides arable land for the Fallen, a large ruin the Children rebuild as Lilith's palace, and other ruins for fortifications and homes.</p><h3>The Reckoning</h3><p>The Children's story bends, eventually, toward a confrontation. Represent it with a clock (8 segments is a good default). It doesn't have to wait for Tier III and doesn't always end in Lilith's death: Tera Sheba and Joan may move to destroy her; Dahlia may try to rein in her creation; the Baron may decree she must die; the Herites may organize against her; the Children may face her themselves; or no one brings her down at all, and her presence may even allow the Children to reach Tier IV.</p><h3>Lilith the Liberator</h3><p>Towering, alien, and powerful, with Eminences of Force and Vengeance, Lilith believes herself a true Fatima and Joshua's heir. Her body is composed of fragments of Joshua's remains: the head of his great hammer forms her head, and portions of the Ravager's face, including his massive eye patch, make up her torso. She carries a great staff that she later reshapes into a massive spear. Play her as present, deliberate, and sparing with words; whatever she is in your cycle, play her as though she utterly believes in herself.</p>"
+  },
+  "items": [
+    {
+      "_id": "D6nu1LSc3vipdbCv",
+      "name": "+1 Barter",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Children of Lilith",
+        "level": 1,
+        "active": false,
+        "description": "<p>The Cell gains 1 barter.</p>",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!2IH5ABN7PJDGchd7.D6nu1LSc3vipdbCv"
+    },
+    {
+      "_id": "WuRGFNKS2yjUtccR",
+      "name": "Replace an Eminence with Force",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Children of Lilith",
+        "level": 1,
+        "active": false,
+        "description": "<p>A Cell member who changes their Outlook to Child of Lilith can replace one of their Eminences with Force. <b>Locked</b> until the Founding the Outlook milestone is complete.</p>",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 200,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!2IH5ABN7PJDGchd7.WuRGFNKS2yjUtccR"
+    },
+    {
+      "_id": "pAujdhoJAbWTHZnj",
+      "name": "Child of Lilith PCs check a new Outlook trait",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Children of Lilith",
+        "level": 1,
+        "active": false,
+        "description": "<p>Each Child of Lilith PC in the Cell may choose an additional Outlook trait.</p>",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 300,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!2IH5ABN7PJDGchd7.pAujdhoJAbWTHZnj"
+    },
+    {
+      "_id": "nMW8vfa28AWkjM66",
+      "name": "+2 Barter",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Children of Lilith",
+        "level": 2,
+        "active": false,
+        "description": "<p>The Cell gains 2 barter.</p>",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 400,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!2IH5ABN7PJDGchd7.nMW8vfa28AWkjM66"
+    },
+    {
+      "_id": "EwDAFAHvapZCUUaX",
+      "name": "Learn the Rage Aspect",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Children of Lilith",
+        "level": 2,
+        "active": false,
+        "description": "<p>A Cell member who changes their Outlook to Child of Lilith can spend playbook XP to learn the Rage Aspect. <b>Locked</b> until the Rage Aspect milestone is complete.</p>",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 500,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!2IH5ABN7PJDGchd7.EwDAFAHvapZCUUaX"
+    },
+    {
+      "_id": "vBkERUbo2jXIaLBV",
+      "name": "+1d engagement on quests against the Z'bri",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Children of Lilith",
+        "level": 2,
+        "active": false,
+        "description": "",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 600,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!2IH5ABN7PJDGchd7.vBkERUbo2jXIaLBV"
+    },
+    {
+      "_id": "c2s5sscj3dz8TogY",
+      "name": "+3 Barter",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Children of Lilith",
+        "level": 3,
+        "active": false,
+        "description": "<p>The Cell gains 3 barter.</p>",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 700,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!2IH5ABN7PJDGchd7.c2s5sscj3dz8TogY"
+    },
+    {
+      "_id": "mI5aeIc48jKHg9QK",
+      "name": "Relocate the sanctuary to Haven",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Children of Lilith",
+        "level": 3,
+        "active": false,
+        "description": "<p>Cells with a Child of Lilith member can relocate their sanctuary to Haven. <b>Locked</b> until the Raising Haven milestone is complete.</p>",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 800,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!2IH5ABN7PJDGchd7.mI5aeIc48jKHg9QK"
+    },
+    {
+      "_id": "bTNGKJMaJIQ31YJU",
+      "name": "Gain a new raider cadre or a Joanite Cell contact",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Children of Lilith",
+        "level": 3,
+        "active": false,
+        "description": "",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 900,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!2IH5ABN7PJDGchd7.bTNGKJMaJIQ31YJU"
+    },
+    {
+      "_id": "vpDLvLF7BwCNVq2v",
+      "name": "+4 Barter",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Children of Lilith",
+        "level": 4,
+        "active": false,
+        "description": "<p>The Cell gains 4 barter.</p>",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 1000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!2IH5ABN7PJDGchd7.vpDLvLF7BwCNVq2v"
+    },
+    {
+      "_id": "8qs7h2Ymn08OVsVL",
+      "name": "Lilithian weapons",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Children of Lilith",
+        "level": 4,
+        "active": false,
+        "description": "<p>Cells with a Child of Lilith can obtain Lilithian weapons—fine weapons with potency against Z'bri. <b>Locked</b> until The Forge milestone is complete.</p>",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 1100,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!2IH5ABN7PJDGchd7.8qs7h2Ymn08OVsVL"
+    },
+    {
+      "_id": "dacwNioZiogHHism",
+      "name": "+1 Cell Tier against Z'bri when a Child of Lilith is present",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Children of Lilith",
+        "level": 4,
+        "active": false,
+        "description": "",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 1200,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!2IH5ABN7PJDGchd7.dacwNioZiogHHism"
+    }
+  ],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Children of Lilith",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/factions/children-of-lilith.png"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 500,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

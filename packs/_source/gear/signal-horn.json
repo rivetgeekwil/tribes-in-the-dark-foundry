@@ -1,0 +1,35 @@
+{
+  "_id": "PqrHVu23zS1EEBa2",
+  "name": "Signal Horn",
+  "type": "gear",
+  "img": "systems/titd/ui/gear/gear.svg",
+  "system": {
+    "type": "playbook",
+    "category": "gear",
+    "fine": false,
+    "loadout": 1,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "equipped": false,
+    "broken": false,
+    "description": "<p>Carved from horn or hollowed bone, its call carries for klicks across open country. Outlander bands use horns to coordinate hunts, warn of raiders, or rally scattered kin. <em>What calls do you make, and who taught you to make them?</em></p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 8000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!PqrHVu23zS1EEBa2"
+}

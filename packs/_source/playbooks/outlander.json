@@ -1,0 +1,210 @@
+{
+  "_id": "mLAgBEFaKRwV4ygH",
+  "name": "Outlander",
+  "type": "playbook",
+  "img": "systems/titd/ui/playbooks/outlander.png",
+  "system": {
+    "tribe": "outlander",
+    "actions": {
+      "fight": 1,
+      "finesse": 1,
+      "hunt": 1
+    },
+    "eminences": [],
+    "backgrounds": [
+      {
+        "name": "Eastern Hills Nomad",
+        "bonuses": "Hunt +2, Survey +1",
+        "ability": "Nature's Bounty",
+        "description": "The Eastern Hills Nomads wander the fertile valleys and rugged hill country east of Vimary, living lightly on the land. To them, movement is survival: always seeking new pastures, avoiding dangers, and adapting to whatever the Outlands bring."
+      },
+      {
+        "name": "Boarhead",
+        "bonuses": "Fight +2, Hunt +1",
+        "ability": "Robust",
+        "description": "You hail from the Boarhead Confederacy, a rising power forged by the warlord Luther Boarhead, bound by conquest, blood oaths, and a vision of power through strength. But you are no longer among them. To Tribals you remain a marauder; to other Outlanders, a dangerous unknown or a traitor."
+      },
+      {
+        "name": "Leox",
+        "bonuses": "Influence +2, Survey +1",
+        "ability": "Bridge Between Worlds",
+        "description": "River-bound traders whose permanent settlement south of Vimary is the heart of commerce in the Eastern Hills. The Leox value negotiation, networks of loyalty, and practical wealth."
+      },
+      {
+        "name": "Novohuron",
+        "bonuses": "Hunt +1, Lurk +1, Survey +1",
+        "ability": "Wild Spirit",
+        "description": "The sailors of the Outlands, navigating the vast western lakes to trade, raid, and ferry news. Called the \"Onta\" by the Tribes, the Novohuron are pragmatic survivors whose bond with wind and wave drives them ever onward."
+      }
+    ],
+    "abilities": [
+      {
+        "id": "avpuvm2hGbFYhR1J",
+        "uuid": "Compendium.titd.abilities.Item.avpuvm2hGbFYhR1J",
+        "name": "Awakened Dreamer",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "sLXJ625LyBUBIWu3",
+        "uuid": "Compendium.titd.abilities.Item.sLXJ625LyBUBIWu3",
+        "name": "Bridge Between Worlds",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "QHSHk9yj8bgDO0Dg",
+        "uuid": "Compendium.titd.abilities.Item.QHSHk9yj8bgDO0Dg",
+        "name": "Echoing Paths",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "K8EvcQsG84sUA1Bl",
+        "uuid": "Compendium.titd.abilities.Item.K8EvcQsG84sUA1Bl",
+        "name": "Nature's Bounty",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "ME8WK4ndGKWBc8ag",
+        "uuid": "Compendium.titd.abilities.Item.ME8WK4ndGKWBc8ag",
+        "name": "Robust",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "rCAJGF7eOljlXuRB",
+        "uuid": "Compendium.titd.abilities.Item.rCAJGF7eOljlXuRB",
+        "name": "Scavenger's Ingenuity",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "PGq2yAqtZ12OfjBH",
+        "uuid": "Compendium.titd.abilities.Item.PGq2yAqtZ12OfjBH",
+        "name": "Voice of the Sacred",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "dHoz5Qjwx1S6VbPh",
+        "uuid": "Compendium.titd.abilities.Item.dHoz5Qjwx1S6VbPh",
+        "name": "Wild Spirit",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      }
+    ],
+    "inventory": [
+      {
+        "id": "UwjkEwKpB0h2iNAM",
+        "uuid": "Compendium.titd.gear.Item.UwjkEwKpB0h2iNAM",
+        "name": "Bone and Ash Wards",
+        "type": "gear",
+        "title": "gear",
+        "docType": "Item"
+      },
+      {
+        "id": "rwSXkKFnHGZx9In2",
+        "uuid": "Compendium.titd.gear.Item.rwSXkKFnHGZx9In2",
+        "name": "Fine Hand Weapon (Outlander)",
+        "type": "gear",
+        "title": "gear",
+        "docType": "Item"
+      },
+      {
+        "id": "PqrHVu23zS1EEBa2",
+        "uuid": "Compendium.titd.gear.Item.PqrHVu23zS1EEBa2",
+        "name": "Signal Horn",
+        "type": "gear",
+        "title": "gear",
+        "docType": "Item"
+      },
+      {
+        "id": "0F4Sf4ci3qBShGLA",
+        "uuid": "Compendium.titd.gear.Item.0F4Sf4ci3qBShGLA",
+        "name": "Trade Goods",
+        "type": "gear",
+        "title": "gear",
+        "docType": "Item"
+      },
+      {
+        "id": "uA7hN7UcGam75H2K",
+        "uuid": "Compendium.titd.gear.Item.uA7hN7UcGam75H2K",
+        "name": "Trail Companion",
+        "type": "gear",
+        "title": "gear",
+        "docType": "Item"
+      }
+    ],
+    "contacts": [
+      {
+        "id": "ISwuNHQomTV65h3V",
+        "uuid": "Compendium.titd.npcs.Actor.ISwuNHQomTV65h3V",
+        "name": "Erihka the Troubled",
+        "type": "npc",
+        "title": "npc",
+        "docType": "Actor"
+      },
+      {
+        "id": "tgYF6nO7GuHxSotD",
+        "uuid": "Compendium.titd.npcs.Actor.tgYF6nO7GuHxSotD",
+        "name": "Gab",
+        "type": "npc",
+        "title": "npc",
+        "docType": "Actor"
+      },
+      {
+        "id": "NpsLqCq4N865Ft4b",
+        "uuid": "Compendium.titd.npcs.Actor.NpsLqCq4N865Ft4b",
+        "name": "Gi Jess'on",
+        "type": "npc",
+        "title": "npc",
+        "docType": "Actor"
+      },
+      {
+        "id": "PlFVrXdZsWfEz1Ai",
+        "uuid": "Compendium.titd.npcs.Actor.PlFVrXdZsWfEz1Ai",
+        "name": "Korr Ashwake",
+        "type": "npc",
+        "title": "npc",
+        "docType": "Actor"
+      },
+      {
+        "id": "o6Tfi8I8NwbI7BKO",
+        "uuid": "Compendium.titd.npcs.Actor.o6Tfi8I8NwbI7BKO",
+        "name": "Nev",
+        "type": "npc",
+        "title": "npc",
+        "docType": "Actor"
+      }
+    ],
+    "summary": "A hardy survivor and wanderer",
+    "exp": "You addressed a challenge by embracing your outsider's perspective, relying on hard-won survival skills, or navigating between clashing cultures.",
+    "description": "<p>You are a child of the Outlands, a descendant of the survivors of the Fall and those who escaped the Z'bri Camps. The Tribes see you as a primitive, dangerous outsider, but your people know truths they have forgotten: how to track game through primeval forests, read the omens in wind and water, and survive where the Fatimas cannot reach.</p><p>Like Keepers, Outlanders are generally accepted by the Fallen. Many find themselves drawn to Hom and may join a Fallen Cell out of shared exile, mutual need, or common enemies. Some seek vengeance, others seek refuge, and some are just looking for a place where their skills are valued and their voices are heard. In a Cell, they bring knowledge of the wilds and ways of thinking that Tribal-born Fallen rarely consider.</p><p><strong>Awakening:</strong> Outlanders only possess a primal connection to the River of Dream, so they natively have no Eminence and can only perform Synthesis through ritual. Living among the Fallen, they partially Awaken: choose an Outlook and one Outlook Eminence, but no Tribal Eminence and no Synthesis. The <b>Awakened Dreamer</b> special ability grants a second Outlook Eminence from the same Outlook (a second Outlook row appears on the sheet once the ability is ticked) and unlocks Synthesis.</p><p><strong>The Break:</strong> Instead of a Crime, record a Break: exile, defector, orphaned, refugee, wayfarer, or write in your own.</p><p><strong>XP trigger:</strong> When you play an Outlander, earn XP when you address a challenge by embracing your outsider's perspective, relying on hard-won survival skills, or navigating between clashing cultures.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 1100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!mLAgBEFaKRwV4ygH"
+}

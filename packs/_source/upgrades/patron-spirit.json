@@ -1,0 +1,33 @@
+{
+  "_id": "yo3TVHH7IlGXXs1X",
+  "name": "Patron Spirit",
+  "type": "upgrade",
+  "img": "systems/titd/ui/items/upgrade.svg",
+  "system": {
+    "focus": "vision",
+    "key": "",
+    "group": "",
+    "boxes": {
+      "value": 0,
+      "max": 1
+    },
+    "description": "<p>The Cell has a patron spirit who can lend assistance and guidance, typically a minor nature spirit. The spirit won't put itself in harm's way for the Cell unless it is also in danger. The spirit's and the Cell's fortunes are bound together, and as the Cell's tier improves, the spirit's quality does too.</p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 20,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!yo3TVHH7IlGXXs1X"
+}

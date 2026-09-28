@@ -1,0 +1,34 @@
+{
+  "_id": "bNH0poRCefATucr5",
+  "name": "Investigator",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/terashebans.png",
+  "system": {
+    "type": "special",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p>You have honed your ability to piece together and interpret evidence. <b>Increase your result level</b> (a 1-3 result becomes a 4-5, etc.) when you push yourself to gather information. If you have a long-term clock that involves an investigation, rolling a 6+ allows you to complete the clock, representing a major breakthrough.</p><p><em>What's the biggest mystery you've solved, or the one that still haunts you?</em></p>",
+    "variants": {
+      "challenge": "<p>You've developed a keen instinct for fitting evidence together. When you Gather Information, you can choose to: gain <b>+1d on a challenge</b> or reduce the cost when Tempting Fate related to the Gather Information attempt; automatically gain a lead; or add one extra tick to an investigating long-term project.</p><p><em>What's the biggest mystery you've solved, or the one that still haunts you?</em></p>"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 3800,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!bNH0poRCefATucr5"
+}

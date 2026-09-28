@@ -1,0 +1,32 @@
+{
+  "_id": "B97gnO4HYh3aE0cc",
+  "name": "Dreamer",
+  "type": "cadre",
+  "img": "systems/titd/ui/items/expert.svg",
+  "system": {
+    "type": "expert",
+    "cadreTypes": [],
+    "specialty": "Dreamer",
+    "edges": "",
+    "flaws": "",
+    "harm": 0,
+    "qualityBonus": 0,
+    "description": "<p>Knows how to navigate the currents of the River of Dream. (Vision: Adept.)</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 1400,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!B97gnO4HYh3aE0cc"
+}

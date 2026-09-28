@@ -1,0 +1,186 @@
+{
+  "_id": "VrhGfcQhAEZAT0fh",
+  "_key": "!actors!VrhGfcQhAEZAT0fh",
+  "name": "Evans",
+  "type": "faction",
+  "img": "systems/titd/ui/factions/ink/evans.png",
+  "system": {
+    "tier": {
+      "value": 3,
+      "max": 6
+    },
+    "hold": "strong",
+    "type": "tribe",
+    "summary": "The Tribe of Eva the Mother: farmers, healers, and midwives",
+    "status": 0,
+    "favor": {
+      "value": 0,
+      "max": 9
+    },
+    "isOutlook": false,
+    "countsForCellTier": true,
+    "tracks": [],
+    "requires": "",
+    "advancement": {
+      "tier1": 0,
+      "tier2": 0,
+      "tier3": 0,
+      "tier4": 0
+    },
+    "territory": {
+      "value": "",
+      "show": false
+    },
+    "assets": {
+      "value": "",
+      "show": false
+    },
+    "quirks": {
+      "value": "",
+      "show": false
+    },
+    "members": [
+      {
+        "id": "wXJ9s9nAToC5AARC",
+        "uuid": "Compendium.titd.npcs.Actor.wXJ9s9nAToC5AARC",
+        "name": "Wind-Chaser",
+        "show": false
+      },
+      {
+        "id": "TY3Lq6qaIq4B6CFP",
+        "uuid": "Compendium.titd.npcs.Actor.TY3Lq6qaIq4B6CFP",
+        "name": "Benjamin Ari'on",
+        "show": false
+      },
+      {
+        "id": "P7JoiCowAwH6Rf9F",
+        "uuid": "Compendium.titd.npcs.Actor.P7JoiCowAwH6Rf9F",
+        "name": "Shaman Storm Cry",
+        "show": false
+      },
+      {
+        "id": "moDHyoPAJWOMVqjQ",
+        "uuid": "Compendium.titd.npcs.Actor.moDHyoPAJWOMVqjQ",
+        "name": "Tera Venkin Pal'on",
+        "show": false
+      }
+    ],
+    "relatedFactions": [],
+    "goals": [],
+    "situation": "",
+    "description": "<p>Evans are the farmers, healers, and midwives of the Tribes, connected to their Eminences of Empathy and Life through Eva the Mother and their way of life. Hard workers and very sociable, they are often seen as busybodies and meddlers by other Tribes. Eva demands obedience from her children.</p>"
+  },
+  "items": [
+    {
+      "_id": "EOl543ghpIkMeqoh",
+      "name": "+1d to obtain the services of a healer during downtime",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Evans",
+        "level": 1,
+        "active": false,
+        "description": "",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!VrhGfcQhAEZAT0fh.EOl543ghpIkMeqoh"
+    },
+    {
+      "_id": "EnuHwrjgUqXJr99Q",
+      "name": "Barter equal to Cell tier +1",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Evans",
+        "level": 1,
+        "active": false,
+        "description": "",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 200,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!VrhGfcQhAEZAT0fh.EnuHwrjgUqXJr99Q"
+    },
+    {
+      "_id": "pPHuykZhsSWl3rU7",
+      "name": "-1 leader stress on group actions within Tribal lands",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Evans",
+        "level": 1,
+        "active": false,
+        "description": "",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 300,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!VrhGfcQhAEZAT0fh.pPHuykZhsSWl3rU7"
+    }
+  ],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Evans",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/factions/evans.png"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 800,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

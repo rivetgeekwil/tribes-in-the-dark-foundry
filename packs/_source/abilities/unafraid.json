@@ -1,0 +1,34 @@
+{
+  "_id": "uNcRTHCG26s8vhwe",
+  "name": "Unafraid",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/yagans.png",
+  "system": {
+    "type": "special",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p>You don't feel fear when facing spirits or supernatural entities. Take <b>+1d to resistance rolls with Resolve</b>. Your immunity does not extend to automatically resisting Z'bri Atmosphere, but you do gain the bonus die when resisting a consequence of Z'bri Atmosphere with Resolve.</p><p><em>When did you realize fear could no longer touch you? Have you ever wished you could feel it again?</em></p>",
+    "variants": {
+      "challenge": "<p>You don't feel fear when facing spirits or supernatural entities. When you push yourself with Resolve, take a <b>+1d bonus</b>, including pushing yourself to resist the influence of Z'bri Atmosphere.</p><p><em>When did you realize fear could no longer touch you? Have you ever wished you could feel it again?</em></p>"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 5000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!uNcRTHCG26s8vhwe"
+}

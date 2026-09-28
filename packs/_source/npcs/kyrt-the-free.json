@@ -1,0 +1,52 @@
+{
+  "_id": "srqYUpF3n0Y9xz0E",
+  "_key": "!actors!srqYUpF3n0Y9xz0E",
+  "name": "Kyrt the Free",
+  "type": "npc",
+  "img": "systems/titd/ui/npcs/ink/kyrt-the-free.png",
+  "system": {
+    "summary": "Kyrt is the vivacious and likable ex-Agnite leader of the moderate Unchained Cell. Kyrt has been negotiating with Keepers for weapons, and he sees them as powerful allies against the Tribes.",
+    "highlights": "Driven, charming, crafty",
+    "category": "fallen",
+    "tribe": "",
+    "outlook": "herite",
+    "faction": "",
+    "affiliation": "",
+    "factions": [
+      {
+        "id": "1VDhXQRgSkfafXge",
+        "uuid": "Compendium.titd.factions.Actor.1VDhXQRgSkfafXge",
+        "name": "Herites"
+      }
+    ],
+    "pcs": [],
+    "cells": [],
+    "cellContact": true,
+    "description": "<p>A Cell contact: +1 status with Herites, -1 status with Lightbringers.</p>"
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Kyrt the Free",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/npcs/kyrt-the-free.png"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 300,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

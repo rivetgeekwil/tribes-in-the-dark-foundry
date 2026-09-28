@@ -1,0 +1,52 @@
+{
+  "_id": "kML6akt5FVmtW4f3",
+  "_key": "!actors!kML6akt5FVmtW4f3",
+  "name": "Hespirrin",
+  "type": "npc",
+  "img": "systems/titd/ui/actors/character.svg",
+  "system": {
+    "summary": "One of Agnes' longest-running Favorites, Hespirrin maintains her position by ensuring Agnes is never disappointed or bored with her. Often this is accomplished through her Clique bullying and abusing other Agnites.",
+    "highlights": "Spoiled, deceitful, vengeful",
+    "category": "tribal",
+    "tribe": "agnite",
+    "outlook": "",
+    "faction": "",
+    "affiliation": "",
+    "factions": [
+      {
+        "id": "PnBOBS4pOG6c7OJG",
+        "uuid": "Compendium.titd.factions.Actor.PnBOBS4pOG6c7OJG",
+        "name": "Agnites"
+      }
+    ],
+    "pcs": [],
+    "cells": [],
+    "cellContact": false,
+    "description": ""
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Hespirrin",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/actors/character-token.svg"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 4100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "_id": "NTKhsHct8xd97L7D",
+  "name": "Marian",
+  "type": "playbook",
+  "img": "systems/titd/ui/playbooks/marian.png",
+  "system": {
+    "tribe": "marian",
+    "actions": {},
+    "eminences": [
+      "purity",
+      "recognition"
+    ],
+    "backgrounds": [
+      {
+        "name": "Wreathed",
+        "bonuses": "",
+        "ability": "",
+        "description": "The bulk of Marians are Wreathed, serving as teachers, guides, and quiet shepherds. You lived inside your Tribe, did your duty to their Fatima, and kept Mary's memory alive while watching for the signs of others on the verge of Awakening as a Marian."
+      },
+      {
+        "name": "Black Marian",
+        "bonuses": "",
+        "ability": "",
+        "description": "You could not carry your grief quietly, but instead internalized Mary's loss as a fatalistic willingness to stand between the helpless and what threatens them, whatever the cost."
+      },
+      {
+        "name": "Silent One",
+        "bonuses": "",
+        "ability": "",
+        "description": "In a game with Marians, this is a background option for other Fallen playbooks. You are not a Marian, but were brought into the fold either through blood or circumstance. You have spent years serving and protecting the Tribe."
+      }
+    ],
+    "abilities": [
+      {
+        "id": "ajVZxJfwQJs0VBeU",
+        "uuid": "Compendium.titd.abilities.Item.ajVZxJfwQJs0VBeU",
+        "name": "Hands of Forgiveness",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "QQpn1EBIIQRwTCP9",
+        "uuid": "Compendium.titd.abilities.Item.QQpn1EBIIQRwTCP9",
+        "name": "Mary's Sight",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "01KpyWlya1vmGdKX",
+        "uuid": "Compendium.titd.abilities.Item.01KpyWlya1vmGdKX",
+        "name": "Mary's Vigil",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "nBKhhzao3IJEL4L0",
+        "uuid": "Compendium.titd.abilities.Item.nBKhhzao3IJEL4L0",
+        "name": "The Network",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "LbmWsYCLLpDlS1o3",
+        "uuid": "Compendium.titd.abilities.Item.LbmWsYCLLpDlS1o3",
+        "name": "Walk Without Stain",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      },
+      {
+        "id": "zMSBhUmqCIbCR6lJ",
+        "uuid": "Compendium.titd.abilities.Item.zMSBhUmqCIbCR6lJ",
+        "name": "Synthesis",
+        "type": "ability",
+        "title": "ability",
+        "docType": "Item"
+      }
+    ],
+    "inventory": [
+      {
+        "id": "i4PEflSjGOxUtbf3",
+        "uuid": "Compendium.titd.gear.Item.i4PEflSjGOxUtbf3",
+        "name": "Mary's Mark",
+        "type": "gear",
+        "title": "gear",
+        "docType": "Item"
+      }
+    ],
+    "contacts": [
+      {
+        "id": "XWvdZh2GadtOBatG",
+        "uuid": "Compendium.titd.npcs.Actor.XWvdZh2GadtOBatG",
+        "name": "Cana Nan'on",
+        "type": "npc",
+        "title": "npc",
+        "docType": "Actor"
+      },
+      {
+        "id": "L2OCQSivP5A99K4z",
+        "uuid": "Compendium.titd.npcs.Actor.L2OCQSivP5A99K4z",
+        "name": "Halos",
+        "type": "npc",
+        "title": "npc",
+        "docType": "Actor"
+      },
+      {
+        "id": "2dsPzplZvpADN8ey",
+        "uuid": "Compendium.titd.npcs.Actor.2dsPzplZvpADN8ey",
+        "name": "Lior Rutkin",
+        "type": "npc",
+        "title": "npc",
+        "docType": "Actor"
+      },
+      {
+        "id": "4kCcEhlldfXfNtfM",
+        "uuid": "Compendium.titd.npcs.Actor.4kCcEhlldfXfNtfM",
+        "name": "Micha Avek",
+        "type": "npc",
+        "title": "npc",
+        "docType": "Actor"
+      },
+      {
+        "id": "YDmroUpafG6a67af",
+        "uuid": "Compendium.titd.npcs.Actor.YDmroUpafG6a67af",
+        "name": "Sable Rivka'on",
+        "type": "npc",
+        "title": "npc",
+        "docType": "Actor"
+      }
+    ],
+    "summary": "A keeper of forgotten grace",
+    "exp": "You addressed a challenge with compassion or quiet guidance.",
+    "description": "<p>Three generations after Mary's death, fewer than two hundred Marians remain. There are a small number of Marians among the Fallen, who either were Banished from their birth Tribe or came to Hom on their own to try to help the nascent Eighth Tribe. In some ways, a Marian's life among the outcasts is not much different from within the Tribes, as they still need to keep their true nature hidden and struggle to connect with their brethren.</p><p><em>You have spent your life inside another Tribe—honoring their Fatima, learning their customs, and keeping their company—while hiding your heritage. What is different about life among the Fallen, and what has stayed the same?</em></p><p><strong>A Tribe within a Tribe:</strong> The Marian playbook is a hybrid. Choose the Tribe you were born into: you have that Tribe's backgrounds, special abilities, allies and rivals, and playbook items to choose from, and may take its suggested starting actions. Your birth Tribe's XP trigger is replaced with the Marian trigger, and you select a Marian background in addition to a birth-Tribe background—giving you a dual background such as a Wreathed Dahlian caravan handler or a Black Marian Joanite Blade. You also have access to the Marian special abilities. <em>In Foundry, this playbook brings the Marian abilities, backgrounds, Mary's Mark and the Marian allies &amp; rivals; drag the abilities, items and allies you want from your birth Tribe's playbook in the compendium onto your sheet, and set your starting action dots from that playbook.</em></p><p><em>How did you fit into your Tribe? What parts resonated with you, and what didn't? How did you Awaken? Was another Marian pivotal or were you on your own? What was your reaction to discovering your true heritage? Was your identity as a Marian ever discovered? Who knows or suspects it? Do you feel Mary's absence as grief, as a purpose, or as something you can't name?</em></p><p><strong>Eminences:</strong> Before a Marian leaves the Tribes, they have one Eminence from their birth Tribe and one Marian Eminence. When they join the Fallen, they lose their Tribal Eminence and choose an Outlook Eminence, keeping their Marian Eminence. <b>Purity:</b> Mary's greatest lesson was the abandonment of corruption, sin, spiritual decay, and even the taint of Z'bri contact; Purity lets you perceive, resist, and overcome spiritual, moral, and physical corruption. <b>Recognition:</b> Mary saw people as they truly were—not their crimes, status, or titles, but the soul beneath. Recognition opens the eyes to hidden truths: the Z'bri concealed in Tribal skin, the liar who has come to believe their own words, the broken person who can yet be saved.</p><p><strong>XP trigger:</strong> When you play a Marian, you earn XP when you address a challenge with compassion or quiet guidance. Hold back when others press forward. When you must confront someone, find what they need to hear rather than what you need to say.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 1000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!NTKhsHct8xd97L7D"
+}

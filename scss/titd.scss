@@ -1,0 +1,51 @@
+@use "utils/variables" as vars;
+
+@use "global/apps";
+@use "global/flex";
+@use "global/grid";
+@use "global/window";
+
+@use "components/forms";
+@use "components/item-list";
+@use "components/actor";
+@use "components/actors/fallen";
+@use "components/actors/cell";
+@use "components/actors/faction";
+@use "components/actors/npc";
+@use "components/actors/clock";
+@use "components/item";
+@use "components/theme";
+
+.titd {
+  font-family: vars.$font-primary;
+
+  font-weight: 500;
+
+  --color-text-dark-primary: #{vars.$ink-text};
+  --color-text-dark-header: #{vars.$ink};
+  --color-text-dark-secondary: #{vars.$ash};
+  --color-text-dark-inactive: #4a4338;
+
+  input,
+  select,
+  textarea,
+  button {
+    font-weight: inherit;
+  }
+
+  @include forms.styles;
+  @include item-list.styles;
+}
+
+.titd.actor {
+  @include actor.styles;
+  @include fallen.styles;
+  @include cell.styles;
+  @include faction.styles;
+  @include npc.styles;
+  @include clock.styles;
+}
+
+.titd.item {
+  @include item.styles;
+}

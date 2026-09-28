@@ -1,0 +1,46 @@
+{
+  "_id": "L2OCQSivP5A99K4z",
+  "_key": "!actors!L2OCQSivP5A99K4z",
+  "name": "Halos",
+  "type": "npc",
+  "img": "systems/titd/ui/npcs/ink/halos.png",
+  "system": {
+    "summary": "Some say Halos is a former Sheban named Simon Purdue, cast out for heresy and the first to be Banished. He was already living on Hom when the first Fallen arrived, and he told them that he had been waiting for them. Halos refuses to talk about his past life, and will fly into a rage if pressed. He claims to hear the voices of the dead, including Joshua's, who has told him the name of every past, present, and future Fallen. One of Halos' arms is a stump, the result of a birth defect; Halos claims he can still feel his arm, and even pleasure himself with it.",
+    "highlights": "Haunted, wise, despairing",
+    "category": "other",
+    "tribe": "",
+    "outlook": "",
+    "faction": "Guides",
+    "affiliation": "",
+    "factions": [],
+    "pcs": [],
+    "cells": [],
+    "cellContact": false,
+    "description": ""
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Halos",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/npcs/halos.png"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 3100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

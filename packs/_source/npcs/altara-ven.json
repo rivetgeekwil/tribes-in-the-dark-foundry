@@ -1,0 +1,52 @@
+{
+  "_id": "ODXGjI4rAR2wnV79",
+  "_key": "!actors!ODXGjI4rAR2wnV79",
+  "name": "Altara Ven",
+  "type": "npc",
+  "img": "systems/titd/ui/actors/character.svg",
+  "system": {
+    "summary": "An ex-Agnite, Altara Ven is rare among the Fallen: young in mind and spirit, idealistic, and dedicated to uniting the Fallen without ulterior motives. Despite—or possibly because of—her selfless efforts to improve the life of the Fallen, there have been two attempts on her life, one of which cost her right eye.",
+    "highlights": "Vibrant, captivating",
+    "category": "fallen",
+    "tribe": "",
+    "outlook": "lightbringer",
+    "faction": "",
+    "affiliation": "",
+    "factions": [
+      {
+        "id": "m669HvxW5puAL6uJ",
+        "uuid": "Compendium.titd.factions.Actor.m669HvxW5puAL6uJ",
+        "name": "Lightbringers"
+      }
+    ],
+    "pcs": [],
+    "cells": [],
+    "cellContact": false,
+    "description": ""
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Altara Ven",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/actors/character-token.svg"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 6200,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

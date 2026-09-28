@@ -1,0 +1,29 @@
+{
+  "_id": "xd12ByXhTHJBIAhi",
+  "name": "Gain a new Cell contact (Lightbringers)",
+  "type": "boon",
+  "img": "systems/titd/ui/items/boon.svg",
+  "system": {
+    "faction": "Lightbringers",
+    "level": 2,
+    "active": false,
+    "description": "",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 405,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!xd12ByXhTHJBIAhi"
+}

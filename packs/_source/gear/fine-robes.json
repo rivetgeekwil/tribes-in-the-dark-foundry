@@ -1,0 +1,35 @@
+{
+  "_id": "TQtI25kGwuoEyQ4M",
+  "name": "Fine Robes",
+  "type": "gear",
+  "img": "systems/titd/ui/gear/gear.svg",
+  "system": {
+    "type": "playbook",
+    "category": "gear",
+    "fine": true,
+    "loadout": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "equipped": false,
+    "broken": false,
+    "description": "<p>Heavy-duty, voluminous robe with a hood and plenty of pockets to hold objects. 0 load when worn, 2 load carried. <em>If you reached into one of the pockets, what would you most likely find?</em></p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 4500,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!TQtI25kGwuoEyQ4M"
+}

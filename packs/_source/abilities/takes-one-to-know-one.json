@@ -1,0 +1,32 @@
+{
+  "_id": "KhdObbxR1adB4I9V",
+  "name": "Takes One to Know One",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/dahlians.png",
+  "system": {
+    "type": "special",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p>You can always tell when someone is lying to you. You won't know the specifics of the lie, only that you are being lied to. Except when supernatural influences are involved, this is always effective and accurate. It is a blessing and a curse as it works with any lie, no matter how small or well-intentioned.</p><p><em>How do you handle knowing when someone is lying? Do you call them out, play along, or use it to your advantage?</em></p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 1300,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!KhdObbxR1adB4I9V"
+}

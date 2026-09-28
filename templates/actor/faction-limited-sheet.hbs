@@ -1,0 +1,112 @@
+<form class="{{cssClass}} {{actor.type}}" autocomplete="off">
+  <header class="sheet-header">
+    {{#if actor.img}}<img class="profile-img" src="{{actor.img}}" title="{{actor.name}}" />{{/if}}
+    <div class="header-fields">
+      <h1 class="character-name">{{actor.name}}</h1>
+      <div class="brief-info">
+        <div class="prop">
+          <label class="prop-label">{{localize "TITD.Actor.Tier"}}:</label>
+          <span>{{roman system.tier.value}}</span>
+          <span>({{localize (getValue config.holdTypes system.hold)}})</span>
+        </div>
+        <div class="prop">
+          <label class="prop-label">{{localize "TITD.Faction.Status.Title"}}:</label>
+          <span>{{statusLabel system.status}}</span>
+        </div>
+        <p class="summary">{{system.summary}}</p>
+      </div>
+    </div>
+  </header>
+
+  <div class="standing">
+    <div class="favor">
+      <label class="prop-label">{{localize 'TITD.Faction.Favor'}}</label>
+      <div class="value-step-block" data-value="{{system.favor.value}}">
+        {{#numLoop system.favor.max}}<span class="value-step value-tooth simple-red-tooth"></span>{{/numLoop}}
+      </div>
+    </div>
+    {{#if system.isOutlook}}
+      <div class="advancement">
+        <label class="prop-label">{{localize 'TITD.Faction.Advancement'}}</label>
+        {{#each system.advancementTracks as |track|}}
+          <div class="advancement-track{{#if track.current}} current{{/if}}">
+            <span class="track-label">{{localize 'TITD.Actor.Tier'}} {{roman track.tier}}</span>
+            <div class="value-step-block" data-value="{{track.value}}">
+              {{#numLoop track.max}}<span class="value-step value-box"></span>{{/numLoop}}
+            </div>
+          </div>
+        {{/each}}
+      </div>
+    {{/if}}
+  </div>
+
+  <nav class="sheet-tabs tabs flexrow" data-group="primary">
+    <a class="item" data-tab="general">{{localize "TITD.General"}}</a>
+    <a class="item" data-tab="boons">{{localize "TITD.Faction.Boons"}}</a>
+  </nav>
+
+  <section class="sheet-body">
+    <div class="tab general" data-group="primary" data-tab="general">
+      <div class="goals prop-field items-block full-size">
+        <h3 class="titd-header">{{localize "TITD.Faction.Goals"}}</h3>
+        <ol class="items-list" data-array="goals">
+          {{#each system.goals as |goal|}}
+            {{#if goal.show}}
+              <li class="item link goal" data-id="{{goal.id}}">
+                <img class="clock-img" src="{{goal.img}}" />
+                <div class="item-description"><a class="clock-name actor-open" data-uuid="{{goal.uuid}}">{{goal.name}}</a></div>
+              </li>
+            {{/if}}
+          {{/each}}
+        </ol>
+      </div>
+
+      {{#if system.territory.show}}
+        <div class="prop-field full-size"><h3 class="titd-header">{{localize "TITD.Faction.Territory"}}</h3><span>{{system.territory.value}}</span></div>
+      {{/if}}
+      {{#if system.assets.show}}
+        <div class="prop-field full-size"><h3 class="titd-header">{{localize "TITD.Faction.NotableAssets"}}</h3><span>{{system.assets.value}}</span></div>
+      {{/if}}
+      {{#if system.quirks.show}}
+        <div class="prop-field full-size"><h3 class="titd-header">{{localize "TITD.Faction.Quirks"}}</h3><span>{{system.quirks.value}}</span></div>
+      {{/if}}
+
+      <div class="members items-block prop-field">
+        <h3 class="titd-header">{{localize "TITD.Faction.Members"}}</h3>
+        <ol class="items-list" data-array="members">
+          {{#each system.members as |member|}}
+            {{#if member.show}}
+              <li class="item npc" data-id="{{member.id}}">
+                <div class="item-description"><span class="item-name">{{member.name}}</span></div>
+                <div class="item-controls">
+                  <a class="item-control actor-open" title="{{localize 'TITD.Link.Open'}}" data-uuid="{{member.uuid}}"><i class="fa fa-external-link"></i></a>
+                </div>
+              </li>
+            {{/if}}
+          {{/each}}
+        </ol>
+      </div>
+
+      <div class="related-faction prop-field items-block">
+        <h3 class="titd-header">{{localize "TITD.Faction.Factions"}}</h3>
+        <ol class="items-list" data-array="relatedFactions">
+          {{#each system.relatedFactions as |faction|}}
+            {{#if faction.show}}
+              <li class="item faction" data-id="{{faction.id}}">
+                <div class="item-description">
+                  <span class="item-name">{{faction.name}}</span>
+                  <span class="tier">{{roman faction.tier}}</span>
+                  <span>{{statusLabel faction.status}}</span>
+                </div>
+              </li>
+            {{/if}}
+          {{/each}}
+        </ol>
+      </div>
+    </div>
+
+    <div class="tab boons-tab" data-group="primary" data-tab="boons">
+      {{> "systems/titd/templates/actor/parts/boons.hbs" isFaction=true}}
+    </div>
+  </section>
+</form>

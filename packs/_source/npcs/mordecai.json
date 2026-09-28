@@ -1,0 +1,46 @@
+{
+  "_id": "FImg8Wrtcgg1KnkV",
+  "_key": "!actors!FImg8Wrtcgg1KnkV",
+  "name": "Mordecai",
+  "type": "npc",
+  "img": "systems/titd/ui/npcs/ink/mordecai.png",
+  "system": {
+    "summary": "",
+    "highlights": "",
+    "category": "fallen",
+    "tribe": "",
+    "outlook": "",
+    "faction": "",
+    "affiliation": "",
+    "factions": [],
+    "pcs": [],
+    "cells": [],
+    "cellContact": false,
+    "description": ""
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Mordecai",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/npcs/mordecai.png"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 2800,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

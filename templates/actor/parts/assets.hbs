@@ -1,0 +1,44 @@
+<div class="assets items-block">
+  <div class="item-header titd-header assets-header">
+    <a class="item-control add-asset" title="{{localize 'TITD.Cell.Assets.Add'}}"><i class="fas fa-plus"></i></a>
+    <h3 data-tooltip="{{localize 'TITD.Cell.Assets.Hint'}}">{{localize 'TITD.Cell.Assets.Title'}}</h3>
+  </div>
+  {{#if assets.length}}
+    <div class="asset-table">
+      <div class="asset-head">{{localize 'TITD.Cell.Assets.Name'}}</div>
+      <div class="asset-head" data-tooltip="{{localize 'TITD.Cell.Assets.FocusHint'}}">{{localize 'TITD.Cell.Assets.Focus'}}</div>
+      <div class="asset-head" data-tooltip="{{localize 'TITD.Cell.Assets.QualityHint'}}">{{localize 'TITD.Cell.Assets.Quality'}}</div>
+      <div class="asset-head" data-tooltip="{{localize 'TITD.Cell.Assets.SupplyHint'}}">{{localize 'TITD.Cell.Assets.Supply'}}</div>
+      <div class="asset-head">{{localize 'TITD.Cell.Assets.Notes'}}</div>
+      <div class="asset-head"></div>
+      {{#each assets as |asset|}}
+        <div class="asset-cell"><input class="clear-input asset-field" type="text" data-index="{{asset.index}}" data-field="name" value="{{asset.name}}" placeholder="{{localize 'TITD.Cell.Assets.DefaultName'}}" /></div>
+        <div class="asset-cell">
+          <select class="clear-select asset-field" data-index="{{asset.index}}" data-field="focus">
+            <option value=""{{#unless asset.focus}} selected{{/unless}}>{{localize 'TITD.Cell.Assets.NoFocus'}}</option>
+            {{#each @root.focusOptions as |f|}}
+              <option value="{{f.key}}"{{#iff f.key "===" asset.focus}} selected{{/iff}}>{{f.label}}</option>
+            {{/each}}
+          </select>
+        </div>
+        <div class="asset-cell">
+          {{#if asset.focus}}
+            <span class="asset-quality derived" data-tooltip="{{localize 'TITD.Cell.Assets.QualityDerived'}}">{{asset.quality}}</span>
+          {{else}}
+            <input class="clear-input asset-field asset-quality" type="number" min="0" max="9" step="1" data-index="{{asset.index}}" data-field="quality" value="{{asset.quality}}" />
+          {{/if}}
+        </div>
+        <div class="asset-cell">
+          <div class="supply-block" data-index="{{asset.index}}">
+            <a class="asset-supply-clear" data-index="{{asset.index}}" title="{{localize 'TITD.Track.Clear'}}"><i class="fas fa-rotate-left"></i></a>
+            {{#numLoop asset.supply.max}}<span class="supply-step value-box{{#iff this "<" asset.supply.value}} active{{/iff}}" data-index="{{this}}"></span>{{/numLoop}}
+          </div>
+        </div>
+        <div class="asset-cell"><input class="clear-input asset-field" type="text" data-index="{{asset.index}}" data-field="notes" value="{{asset.notes}}" /></div>
+        <div class="asset-cell"><a class="item-control asset-delete" data-index="{{asset.index}}" title="{{localize 'TITD.Cell.Assets.Delete'}}"><i class="fas fa-trash"></i></a></div>
+      {{/each}}
+    </div>
+  {{else}}
+    <p class="hint">{{localize 'TITD.Cell.Assets.Empty'}}</p>
+  {{/if}}
+</div>

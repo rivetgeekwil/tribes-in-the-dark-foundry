@@ -1,0 +1,192 @@
+{
+  "_id": "MVwcpwQQtiMBOVDS",
+  "_key": "!actors!MVwcpwQQtiMBOVDS",
+  "name": "Dahlians",
+  "type": "faction",
+  "img": "systems/titd/ui/factions/ink/dahlians.png",
+  "system": {
+    "tier": {
+      "value": 3,
+      "max": 6
+    },
+    "hold": "strong",
+    "type": "tribe",
+    "summary": "The Tribe of Dahlia the Trickster: entertainers, merchants, and explorers travelling in Caravans",
+    "status": 0,
+    "favor": {
+      "value": 0,
+      "max": 9
+    },
+    "isOutlook": false,
+    "countsForCellTier": true,
+    "tracks": [],
+    "requires": "",
+    "advancement": {
+      "tier1": 0,
+      "tier2": 0,
+      "tier3": 0,
+      "tier4": 0
+    },
+    "territory": {
+      "value": "",
+      "show": false
+    },
+    "assets": {
+      "value": "",
+      "show": false
+    },
+    "quirks": {
+      "value": "",
+      "show": false
+    },
+    "members": [
+      {
+        "id": "Y1BbLKK6uQ0f5YbM",
+        "uuid": "Compendium.titd.npcs.Actor.Y1BbLKK6uQ0f5YbM",
+        "name": "Theren",
+        "show": false
+      },
+      {
+        "id": "N5yU5CDSY1iUIhXq",
+        "uuid": "Compendium.titd.npcs.Actor.N5yU5CDSY1iUIhXq",
+        "name": "Whimsy",
+        "show": false
+      },
+      {
+        "id": "LxK5FJHl0FokEb6e",
+        "uuid": "Compendium.titd.npcs.Actor.LxK5FJHl0FokEb6e",
+        "name": "Raleigh",
+        "show": false
+      },
+      {
+        "id": "zNuS5Dvxr0lwj6Kf",
+        "uuid": "Compendium.titd.npcs.Actor.zNuS5Dvxr0lwj6Kf",
+        "name": "Anaky",
+        "show": false
+      },
+      {
+        "id": "o6Tfi8I8NwbI7BKO",
+        "uuid": "Compendium.titd.npcs.Actor.o6Tfi8I8NwbI7BKO",
+        "name": "Nev",
+        "show": false
+      }
+    ],
+    "relatedFactions": [],
+    "goals": [],
+    "situation": "",
+    "description": "<p>Devious, beautiful, and always flashy, the followers of Dahlia the Trickster are the entertainers, merchants, and explorers of the Seven Tribes. They travel Vimary in Caravans, bringing entertainment, news, and trade goods to Tribal settlements, along with tricks and outright cons. Dahlia holds Eminence over Illusion and Motion.</p>"
+  },
+  "items": [
+    {
+      "_id": "eDIIEU8KYWowZyXV",
+      "name": "+1d on journey rolls in the Emporiums",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Dahlians",
+        "level": 1,
+        "active": false,
+        "description": "",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!MVwcpwQQtiMBOVDS.eDIIEU8KYWowZyXV"
+    },
+    {
+      "_id": "GFOs1TrHB2ADE6CF",
+      "name": "Barter equal to Cell tier +1",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Dahlians",
+        "level": 1,
+        "active": false,
+        "description": "",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 200,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!MVwcpwQQtiMBOVDS.GFOs1TrHB2ADE6CF"
+    },
+    {
+      "_id": "TpxWayjPSxEZwCld",
+      "name": "+1d to Acquire Asset",
+      "type": "boon",
+      "img": "systems/titd/ui/items/boon.svg",
+      "system": {
+        "faction": "Dahlians",
+        "level": 1,
+        "active": false,
+        "description": "",
+        "variants": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 300,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "titd",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1760000000000,
+        "modifiedTime": 1760000000000,
+        "lastModifiedBy": "titdbuild00000000"
+      },
+      "_key": "!actors.items!MVwcpwQQtiMBOVDS.TpxWayjPSxEZwCld"
+    }
+  ],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Dahlians",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/factions/dahlians.png"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 700,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

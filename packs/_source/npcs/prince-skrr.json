@@ -1,0 +1,52 @@
+{
+  "_id": "0NqzC6HRzeH8QXR4",
+  "_key": "!actors!0NqzC6HRzeH8QXR4",
+  "name": "Prince Skrr",
+  "type": "npc",
+  "img": "systems/titd/ui/actors/character.svg",
+  "system": {
+    "summary": "Skrr is the dominant mind within the Flemis Collective and the ruler of the Skkr hive. Skrr is currently engaged in a war with the Rakh Flemis hive, which has broken away from the Baron's rule and the rest of the Flemis Collective.",
+    "highlights": "Calculating, patient",
+    "category": "other",
+    "tribe": "",
+    "outlook": "",
+    "faction": "House Flemis",
+    "affiliation": "Skkr hive",
+    "factions": [
+      {
+        "id": "vikm54Nt0lIhAQFU",
+        "uuid": "Compendium.titd.factions.Actor.vikm54Nt0lIhAQFU",
+        "name": "House Flemis"
+      }
+    ],
+    "pcs": [],
+    "cells": [],
+    "cellContact": false,
+    "description": ""
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Prince Skrr",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/titd/ui/actors/character-token.svg"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 6700,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  }
+}

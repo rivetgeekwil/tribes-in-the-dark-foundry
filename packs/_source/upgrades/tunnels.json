@@ -1,0 +1,33 @@
+{
+  "_id": "4niTej00IwBEe5Sx",
+  "name": "Tunnels",
+  "type": "upgrade",
+  "img": "systems/titd/ui/items/upgrade.svg",
+  "system": {
+    "focus": "sanctuary",
+    "key": "",
+    "group": "",
+    "boxes": {
+      "value": 0,
+      "max": 3
+    },
+    "description": "<p>Your sanctuary has secure, easy access to the underground network of tunnels beneath Hom and Vimary. You can use the Cell's Sanctuary rating in place of action rolls or gain +1d to an action relevant to leaving or exiting a tunnel bolthole, including preparation or engagement rolls (one roll or the other per quest, not both). Upgrading the tunnels a second and third time adds additional exits; the third upgrade grants an additional die for preparation and journey rolls.</p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 60,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!4niTej00IwBEe5Sx"
+}

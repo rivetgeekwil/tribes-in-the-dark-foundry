@@ -1,0 +1,35 @@
+{
+  "_id": "EQRRTpi9hhhrI2yA",
+  "name": "Farming Implements",
+  "type": "gear",
+  "img": "systems/titd/ui/gear/tool.svg",
+  "system": {
+    "type": "playbook",
+    "category": "tool",
+    "fine": false,
+    "loadout": 1,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "equipped": false,
+    "broken": false,
+    "description": "<p>A sickle or hatchet, hand plow, trowel, rake, or scythe. A bag of seeds or a basket for harvesting. The tools are serviceable as decent weapons in a pinch, but not for prolonged fighting. <em>What was the last thing you harvested using your tools?</em></p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 3000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!EQRRTpi9hhhrI2yA"
+}

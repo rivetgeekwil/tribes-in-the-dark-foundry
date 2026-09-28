@@ -1,0 +1,32 @@
+{
+  "_id": "bKOifuUibJ7NnAVh",
+  "name": "Tradition",
+  "type": "ability",
+  "img": "systems/titd/ui/factions/ink/terashebans.png",
+  "system": {
+    "type": "aspect",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "description": "<p><b>Sheban Aspect.</b> You enter a trance and listen to what a place, an object, or a person remembers. Stones tell you who walked across them. A knife tells you whose blood is dried on it. A person reveals secrets they would never reveal (and may not even be aware that they know).</p><p>Tradition costs <b>4 stress</b> to activate and lasts for one scene of questioning.</p><p>A successful Synthesis roll acts as a <b>Gather Information</b> roll, allowing you to ask questions about significant truths regarding the target—history, witnessed events, buried secrets, or hidden failings. On a critical success, it can yield forgotten information from years past or provide more details than the subject might be aware of.</p>",
+    "variants": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 9900,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "titd",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1760000000000,
+    "modifiedTime": 1760000000000,
+    "lastModifiedBy": "titdbuild00000000"
+  },
+  "_key": "!items!bKOifuUibJ7NnAVh"
+}
