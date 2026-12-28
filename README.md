@@ -7,6 +7,33 @@ An unofficial game system for [Foundry Virtual Tabletop](https://foundryvtt.com)
 
 The system is derived from the GNU GPL v3 licensed [Blades in the Dark system by GMonline-ua](https://github.com/GMonlineua/blades-in-the-dark-fvtt) and keeps that license (see `LICENSE.md`).
 
+## Installation
+
+### From the manifest URL (recommended)
+
+1. In Foundry's setup screen, open **Game Systems** and click **Install System**.
+2. Paste this into the **Manifest URL** field and click **Install**:
+
+   ```
+   https://raw.githubusercontent.com/rivetgeekwil/tribes-in-the-dark-foundry/main/system.json
+   ```
+
+Foundry downloads the system into a folder named `titd` for you.
+
+### Manually
+
+The system's folder **must be named `titd`**, matching the system id. Foundry will not load it correctly under any other name, including the default folder names GitHub produces (`tribes-in-the-dark-foundry` from a clone, `tribes-in-the-dark-foundry-main` from **Download ZIP**).
+
+- **With git:** from the `Data/systems/` folder of your Foundry user data, run:
+
+  ```
+  git clone https://github.com/rivetgeekwil/tribes-in-the-dark-foundry.git titd
+  ```
+
+- **From a ZIP:** extract it into `Data/systems/`, then rename the extracted folder to `titd`. `system.json` should sit directly inside `Data/systems/titd/`.
+
+Restart Foundry afterwards. No build step is needed; the compiled compendium packs and stylesheet are included in the repository.
+
 ## What is included
 
 This system includes everything needed to play, including dice rolling, all playbooks from both the main rulebook and the Compendium, gear, special abilities, factions and faction boons, etc.

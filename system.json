@@ -254,8 +254,8 @@
     "units": "ft"
   },
   "primaryTokenAttribute": "stress",
-  "url": "https://github.com/wilhutton/tribes-in-the-dark-fvtt",
-  "manifest": "https://raw.githubusercontent.com/wilhutton/tribes-in-the-dark-fvtt/main/system.json",
-  "download": "https://github.com/wilhutton/tribes-in-the-dark-fvtt/releases/download/v0.1.0/titd.zip",
+  "url": "https://github.com/rivetgeekwil/tribes-in-the-dark-foundry",
+  "manifest": "https://raw.githubusercontent.com/rivetgeekwil/tribes-in-the-dark-foundry/main/system.json",
+  "download": "https://github.com/rivetgeekwil/tribes-in-the-dark-foundry/releases/download/v0.1.0/titd.zip",
   "license": "LICENSE.md"
 }
